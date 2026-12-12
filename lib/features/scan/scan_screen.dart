@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -393,20 +393,26 @@ class _ScanScreenState extends ConsumerState<ScanScreen> {
       if (!mounted) return;
       final done = await runHostedCheckout(context, co.url);
       if (!mounted) return;
-      final status = done && co.code.isNotEmpty ? await repo.verify(co.code) : 'cancelled';
+      // Null: the checkout was closed without paying — nothing to say. (This
+      // used to be the word 'cancelled', which also swallowed the server's own
+      // `cancelled` answer.)
+      final v = done && co.code.isNotEmpty ? await repo.verify(co.code) : null;
       if (!mounted) return;
       ref.invalidate(myTicketsProvider);
       ref.invalidate(eventDetailProvider);
-      if (status == 'paid') {
+      if (v != null && v.paid) {
         HapticFeedback.mediumImpact();
         await _showSheet(
           tone: _Tone.success,
           head: l10n.checkin_paid,
-          body: l10n.checkin_yourTicketIsPaidScan,
+          // Lines of a pay-all that couldn't become tickets are said, not
+          // covered by "your ticket is paid".
+          body: v.note ?? l10n.checkin_yourTicketIsPaidScan,
         );
-      } else if (status != 'cancelled') {
-        ScaffoldMessenger.of(context).showSnackBar(
-            SnackBar(content: Text(l10n.checkin_paymentTryScanningAgainIn(status))));
+      } else if (v != null) {
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+            content:
+                Text(v.note ?? l10n.checkin_paymentTryScanningAgainIn(v.status))));
       }
     } catch (e) {
       if (mounted) {

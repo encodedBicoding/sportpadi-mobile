@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:sportpadi_mobile/core/theme/app_colors.dart';
@@ -52,14 +52,16 @@ class _OutstandingTicketsScreenState
       if (!mounted) return;
       final done = await runHostedCheckout(context, co.url);
       if (done && co.code.isNotEmpty) {
-        final status = await repo.verify(co.code);
+        final v = await repo.verify(co.code);
+        final status = v.status;
         if (!mounted) return;
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-            content: Text(status == 'paid'
-                ? (wardName == null
-                    ? l10n.wallet_paymentConfirmed
-                    : l10n.wallet_paymentConfirmedHoldsTheTickets(wardName))
-                : l10n.wallet_paymentPullToRefreshIn(status))));
+            content: Text(v.note ??
+                (status == 'paid'
+                    ? (wardName == null
+                        ? l10n.wallet_paymentConfirmed
+                        : l10n.wallet_paymentConfirmedHoldsTheTickets(wardName))
+                    : l10n.wallet_paymentPullToRefreshIn(status)))));
         ref.invalidate(outstandingTicketsProvider(key));
         ref.invalidate(myTicketsProvider);
       }

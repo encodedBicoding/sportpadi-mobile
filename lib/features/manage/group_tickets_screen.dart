@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
@@ -8,11 +8,13 @@ import 'package:intl/intl.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'package:sportpadi_mobile/core/env/app_config.dart';
+import 'package:sportpadi_mobile/core/network/api_exception.dart';
 import 'package:sportpadi_mobile/core/theme/app_colors.dart';
 import 'package:sportpadi_mobile/data/events/events_repository.dart';
 import 'package:sportpadi_mobile/data/manage/manage_repository.dart';
 import 'package:sportpadi_mobile/data/payments/payment_models.dart'
     show formatMoney;
+import 'package:sportpadi_mobile/data/payments/refund_requests.dart';
 import 'package:sportpadi_mobile/data/tickets/ticket_models.dart';
 import 'package:sportpadi_mobile/data/tickets/tickets_repository.dart';
 import 'package:sportpadi_mobile/data/tournaments/tournaments_repository.dart';
@@ -279,6 +281,9 @@ class _GroupTicketsScreenState extends ConsumerState<GroupTicketsScreen> {
                           ]),
                     ),
                     const SizedBox(height: 14),
+                    // Buyers' refund requests to SportPadi (payments 2A) —
+                    // shown once the group has one.
+                    _RefundRequestsLink(groupId: widget.groupId),
                     if (wallet != null && !walletOk)
                       Padding(
                         padding: const EdgeInsets.only(bottom: 14),
@@ -396,6 +401,69 @@ class _GroupTicketsScreenState extends ConsumerState<GroupTicketsScreen> {
           ]),
         ),
       );
+}
+
+/// The one entry to the group's refund requests (the web's
+/// `RefundRequestsLink`): only once the group has a request — open, or decided
+/// in the last 30 days. While buyer requests are switched off there are none,
+/// so the page shows nothing new.
+class _RefundRequestsLink extends ConsumerWidget {
+  const _RefundRequestsLink({required this.groupId});
+  final String groupId;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final p = context.palette;
+    final open = ref
+        .watch(groupRefundRequestsProvider((groupId: groupId, status: 'open')))
+        .valueOrNull;
+    final decided = ref
+        .watch(
+            groupRefundRequestsProvider((groupId: groupId, status: 'decided')))
+        .valueOrNull;
+    final openCount = open?.length ?? 0;
+    if (openCount == 0 && (decided?.length ?? 0) == 0) {
+      return const SizedBox.shrink();
+    }
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 14),
+      child: GlassCard(
+        padding: const EdgeInsets.all(14),
+        onTap: () async {
+          await context.push('/groups/$groupId/refund-requests');
+          // Back from the page: read the count again (a request may have
+          // been decided meanwhile).
+          if (!context.mounted) return;
+          ref.invalidate(
+              groupRefundRequestsProvider((groupId: groupId, status: 'open')));
+          ref.invalidate(groupRefundRequestsProvider(
+              (groupId: groupId, status: 'decided')));
+        },
+        child: Row(children: [
+          SpIconTile(Icons.undo_rounded,
+              bg: openCount > 0 ? p.orangeTint : p.surface2,
+              fg: openCount > 0 ? p.orangeInk : p.muted),
+          const SizedBox(width: 12),
+          Expanded(
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(context.l10n.wallet_refundRequestsTitle,
+                  style: TextStyle(
+                      color: p.ink, fontSize: 14, fontWeight: FontWeight.w700)),
+              const SizedBox(height: 2),
+              Text(context.l10n.wallet_refundRequestsLinkSub(openCount),
+                  style: TextStyle(
+                      color: openCount > 0 ? p.orangeInk : p.muted,
+                      fontSize: 11.5,
+                      fontWeight:
+                          openCount > 0 ? FontWeight.w700 : FontWeight.w400)),
+            ]),
+          ),
+          Icon(Icons.chevron_right_rounded, color: p.muted, size: 20),
+        ]),
+      ),
+    );
+  }
 }
 
 /// One row of the list — thumbnail, title, price · sold · recurrence.
@@ -897,6 +965,33 @@ class _TicketDetailSheet extends ConsumerWidget {
                                                   fontSize: 14,
                                                   fontWeight: FontWeight.w800)),
                                           const SizedBox(height: 2),
+                                          // Where a refund of this payment
+                                          // stands (1.4-R7): requested and
+                                          // failed always; sent only on a part
+                                          // refund — a refunded row already
+                                          // says REFUNDED.
+                                          if (r.refundState == 'requested' ||
+                                              r.refundState == 'failed' ||
+                                              (r.refundState == 'sent' &&
+                                                  r.status == 'paid'))
+                                            Text(
+                                              r.refundState == 'requested'
+                                                  ? context.l10n
+                                                      .wallet_refundRequested
+                                                  : r.refundState == 'failed'
+                                                      ? context.l10n
+                                                          .wallet_refundFailed
+                                                      : context.l10n
+                                                          .wallet_refundSent,
+                                              style: TextStyle(
+                                                color: r.refundState == 'failed'
+                                                    ? p.danger
+                                                    : p.orangeInk,
+                                                fontSize: 10.5,
+                                                fontWeight: FontWeight.w800,
+                                              ),
+                                            )
+                                          else
                                           Text(
                                             (r.redeemedAt != null
                                                     ? 'USED'
@@ -1156,6 +1251,41 @@ class _RefundSheetState extends ConsumerState<_RefundSheet> {
               Text(l10n.manage_refunded(_money(refunded > 0 ? refunded : asked)))));
     } catch (e) {
       messenger.showSnackBar(SnackBar(content: Text('$e')));
+      if (e is ApiException && e.statusCode == 409) {
+        // Not a failure. The refund route answers CONFLICT when the refund
+        // was sent and is being checked ("you don't need to try again"),
+        // "already in progress" (an open refund on this payment, or the
+        // group's payment lock busy for a moment), or held while SportPadi
+        // checks the payment. The list is read again: if this payment's
+        // refund has BECOME requested since the sheet opened, or less is left
+        // to refund, the refund is on its way and the sheet closes — left
+        // open it would offer a refund the server can only refuse. Otherwise
+        // it stays open with what was typed, so a retry is one tap (the web
+        // dialog's rule).
+        final before = widget.sale;
+        ref.invalidate(ticketSalesProvider(key));
+        ref.invalidate(managedTicketsProvider(widget.groupId));
+        TicketSale? fresh;
+        try {
+          final s = await ref.read(ticketSalesProvider(key).future);
+          for (final x in s.sales) {
+            if (x.id == before.id) fresh = x;
+          }
+        } catch (_) {
+          // The list shows its own error; the sheet stays.
+        }
+        if (!mounted) return;
+        if (fresh != null &&
+            ((fresh.refundState == 'requested' &&
+                    before.refundState != 'requested') ||
+                fresh.refundableMinor < before.refundableMinor)) {
+          nav.pop();
+          return;
+        }
+      } else {
+        // A failed attempt is recorded on the payment — show it on the row.
+        ref.invalidate(ticketSalesProvider(key));
+      }
       if (mounted) setState(() => _busy = false);
     }
   }
@@ -1366,6 +1496,12 @@ class _PaymentCheckSheetState extends ConsumerState<_PaymentCheckSheet> {
                 : res.applied == 'mark_paid'
                     ? l10n.manage_reconciledMarkedPaid
                     : l10n.manage_reconciledMarkedUnpaid)));
+        for (final w in res.warnings) {
+          messenger.showSnackBar(SnackBar(content: Text(w)));
+        }
+      } else if (res.warnings.isNotEmpty) {
+        // E.g. "the amount paid doesn't match" — it arrives with nothing
+        // applied, and is the reason why.
         for (final w in res.warnings) {
           messenger.showSnackBar(SnackBar(content: Text(w)));
         }

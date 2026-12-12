@@ -160,6 +160,12 @@ LinkTarget resolveLink(String? url) {
   m = RegExp(r'^/groups/([^/]+)/wallet').firstMatch(path);
   if (m != null) return _route('/groups/${m[1]}/wallet');
 
+  // Buyers' refund requests to SportPadi (payments 2A): the organiser's
+  // notice carries `/groups/<id>/refund-requests`, the web page is
+  // `/groups/<id>/tickets/refund-requests`; one app screen for both.
+  m = RegExp(r'^/groups/([^/]+)/(tickets/)?refund-requests/?$').firstMatch(path);
+  if (m != null) return _route('/groups/${m[1]}/refund-requests');
+
   // Everything the app has a dedicated group sub-screen for, one to one
   // (`requests`: the owner's membership requests — "X asked to join").
   m = RegExp(

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:sportpadi_mobile/core/theme/app_colors.dart';
@@ -526,16 +526,18 @@ class _CheckinResultsSheetState extends ConsumerState<_CheckinResultsSheet> {
       if (!mounted) return;
       final done = await runHostedCheckout(context, co.url);
       if (!done || co.code.isEmpty) return;
-      final status = await repo.verify(co.code);
+      final v = await repo.verify(co.code);
+      final status = v.status;
       if (!mounted) return;
       if (status == 'paid') {
         setState(() => _paid.add(i));
         ref.invalidate(myTicketsProvider);
       }
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-          content: Text(status == 'paid'
-              ? l10n.ward_paidScanAgainToCheck(o.name)
-              : l10n.ward_paymentTryScanningAgainIn(status))));
+          content: Text(v.note ??
+              (status == 'paid'
+                  ? l10n.ward_paidScanAgainToCheck(o.name)
+                  : l10n.ward_paymentTryScanningAgainIn(status)))));
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context)

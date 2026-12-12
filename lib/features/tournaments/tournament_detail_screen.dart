@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -927,7 +927,9 @@ class _MatchupCard extends ConsumerWidget {
         ? ' · paid'
         : guestFeeStatus == 'refunded'
             ? ' · refunded'
-            : guestFeeStatus == 'pending'
+            // `none` with a fee set = owed too (a fee checkout that failed
+            // to start goes back to `none`; payments step 3).
+            : guestFeeStatus == 'pending' || guestFeeStatus == 'none'
                 ? ' · unpaid'
                 : '';
 
@@ -1954,7 +1956,9 @@ class _TeamsCard extends ConsumerWidget {
                     ? context.l10n.tournament_paid2
                     : feeStatus == 'refunded'
                         ? context.l10n.tournament_refunded2
-                        : feeStatus == 'pending'
+                        // `none` with a fee set = owed too (a failed fee
+                        // checkout goes back to `none`; payments step 3).
+                        : feeStatus == 'pending' || feeStatus == 'none'
                             ? context.l10n.tournament_unpaid2
                             : '',
                 style: TextStyle(color: p.muted, fontSize: 10.5),

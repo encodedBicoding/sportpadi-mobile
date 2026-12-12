@@ -16,6 +16,7 @@ class PaymentAccount {
     this.holderName,
     this.bankName,
     this.accountLast4,
+    this.bankAccountName,
   });
   final String id;
   final String provider; // stripe | paystack | flutterwave
@@ -29,6 +30,9 @@ class PaymentAccount {
   final String? holderName;
   final String? bankName;
   final String? accountLast4;
+
+  /// The account's name as the bank returned it (the provider's account lookup); null when unknown.
+  final String? bankAccountName;
 
   bool get isStripe => provider == 'stripe';
   String get providerLabel => switch (provider) {
@@ -51,6 +55,7 @@ class PaymentAccount {
         holderName: parseStr(j['holderName']),
         bankName: parseStr(j['bankName']),
         accountLast4: parseStr(j['accountLast4']),
+        bankAccountName: parseStr(j['bankAccountName']),
       );
 }
 
@@ -128,6 +133,21 @@ class WithdrawalPolicy {
     this.providerAvailableMinor,
     this.payableNowMinor,
     this.settlingAtProviderMinor = 0,
+    this.disputedMinor = 0,
+    this.ownerReviewPendingMinor = 0,
+    this.sellerModel,
+    this.payoutTrigger,
+    this.blockedReason,
+    this.blockedUntil,
+    this.frozenCanWithdraw = false,
+    this.bankChange,
+    this.wording,
+    this.nextPayoutAt,
+    this.nextPayoutMinor,
+    this.payoutState,
+    this.payoutStateReason,
+    this.openPayout,
+    this.payoutMinimumMinor,
   });
   final int maturationDays;
   final int heldMinor;
@@ -158,6 +178,83 @@ class WithdrawalPolicy {
 
   /// Matured on SportPadi but still settling with the provider.
   final int settlingAtProviderMinor;
+
+  // ── Payments Phase 1 (docs/wiki/api.md "Payments — Phase 1"). Every one of
+  // these is absent on an older server and may carry a value this build does
+  // not know: absent or unknown reads as today's screen.
+
+  /// Held by open disputes (a buyer disputed a payment with their bank).
+  /// Already taken off [withdrawableMinor] and [payableNowMinor].
+  final int disputedMinor;
+
+  /// Waiting for SportPadi's review — PART of [pendingApprovalMinor], never
+  /// a second sum.
+  final int ownerReviewPendingMinor;
+
+  /// `organiser` | `platform` (who sells: the group, or SportPadi).
+  final String? sellerModel;
+
+  /// `request` | `schedule` — `schedule` = SportPadi pays out on its own.
+  final String? payoutTrigger;
+
+  /// `scheduled_payouts` | `bank_change_freeze` | `payouts_unavailable` |
+  /// `owner_review` | null — the first that holds, in that order.
+  final String? blockedReason;
+
+  /// End of the freeze after a change of payout account.
+  final DateTime? blockedUntil;
+
+  /// A frozen wallet (plan without payments) that may still be paid what was
+  /// released: keep the payout control.
+  final bool frozenCanWithdraw;
+
+  /// A change of payout account waiting for a second admin.
+  final BankChange? bankChange;
+
+  // ── Payments Phase 2A (api.md "Payments — Phase 2A: supplier payouts").
+  // Absent on an older server: absent reads as today's screen.
+
+  /// `wallet` | `earnings` — the server's one Earnings rule (`walletWording`).
+  /// The app never works it out itself.
+  final String? wording;
+
+  /// The next payout slot (only while the run is on, for an Earnings group).
+  final DateTime? nextPayoutAt;
+
+  /// What the next run would send (the server's figure; null with the run off).
+  final int? nextPayoutMinor;
+
+  /// `scheduled` | `in_review` | `delayed` | `on_hold` | `bank_problem` |
+  /// `carried` | `no_account` | `in_debt` | `paused` | `bank_change_pause`;
+  /// null for a group that asks for its payouts. Its precedence is the
+  /// server's; the app shows the state it is given.
+  final String? payoutState;
+
+  /// SportPadi's reason, only for `on_hold` (null for the legacy pause).
+  final String? payoutStateReason;
+
+  /// The payout being prepared or sent right now, if any.
+  final OpenPayout? openPayout;
+
+  /// The least SportPadi sends in one payout, in this wallet's currency (the
+  /// server's `PAYOUT_MINIMUM_MINOR`: NGN 100000 = ₦1,000); null = none, or
+  /// an older server. Added 2026-12-05 (2A step 6).
+  final int? payoutMinimumMinor;
+
+  /// The server said this group is paid automatically: the Earnings words.
+  bool get earnings => wording == 'earnings';
+
+  /// Payouts are made by SportPadi on a schedule: no withdraw action at all.
+  bool get payoutsAutomatic =>
+      payoutTrigger == 'schedule' || blockedReason == 'scheduled_payouts';
+
+  /// Paused after a change of payout account, until [blockedUntil].
+  DateTime? get frozenUntil =>
+      blockedReason == 'bank_change_freeze' ? blockedUntil : null;
+
+  /// The provider cannot pay now (SportPadi is arranging it); nothing is
+  /// "settling" then.
+  bool get payoutsUnavailable => blockedReason == 'payouts_unavailable';
 
   bool get hasProviderFigure => providerAvailableMinor != null;
 
@@ -207,7 +304,123 @@ class WithdrawalPolicy {
         providerAvailableMinor: parseInt(j['providerAvailableMinor']),
         payableNowMinor: parseInt(j['payableNowMinor']),
         settlingAtProviderMinor: parseInt(j['settlingAtProviderMinor']) ?? 0,
+        disputedMinor: parseInt(j['disputedMinor']) ?? 0,
+        ownerReviewPendingMinor: parseInt(j['ownerReviewPendingMinor']) ?? 0,
+        sellerModel: parseStr(j['sellerModel']),
+        payoutTrigger: parseStr(j['payoutTrigger']),
+        blockedReason: parseStr(j['blockedReason']),
+        blockedUntil: parseDate(j['blockedUntil']),
+        frozenCanWithdraw: j['frozenCanWithdraw'] == true,
+        bankChange: BankChange.fromJson(j['bankChange']),
+        wording: parseStr(j['wording']),
+        nextPayoutAt: parseDate(j['nextPayoutAt']),
+        nextPayoutMinor: parseInt(j['nextPayoutMinor']),
+        payoutState: parseStr(j['payoutState']),
+        payoutStateReason: parseStr(j['payoutStateReason']),
+        openPayout: OpenPayout.fromJson(j['openPayout']),
+        payoutMinimumMinor: parseInt(j['payoutMinimumMinor']),
       );
+}
+
+/// `withdrawalPolicy.openPayout` — the newest waiting / sending payout.
+class OpenPayout {
+  const OpenPayout(
+      {required this.id,
+      required this.reference,
+      this.waitingFor,
+      this.createdAt});
+  final String id;
+  final String reference;
+
+  /// `review` | `freeze` | `funding` | `owner_hold` | `bank_problem` |
+  /// `account`, or null (the next tick sends it).
+  final String? waitingFor;
+  final DateTime? createdAt;
+
+  static OpenPayout? fromJson(dynamic v) {
+    if (v is! Map) return null;
+    final id = parseStr(v['id']);
+    if (id == null) return null;
+    return OpenPayout(
+      id: id,
+      reference: parseStr(v['reference']) ?? '',
+      waitingFor: parseStr(v['waitingFor']),
+      createdAt: parseDate(v['createdAt']),
+    );
+  }
+}
+
+/// A change of payout account another admin must confirm (`policy.bankChange`).
+class BankChange {
+  const BankChange({
+    required this.changeId,
+    required this.requestedByName,
+    required this.canDecide,
+    this.requestedById,
+    this.bankName,
+    this.accountLast4,
+    this.holderName,
+    this.bankAccountName,
+    this.nameMismatch = false,
+    this.changes = const [],
+    this.holderEmail,
+    this.requestedAt,
+    this.expiresAt,
+  });
+  final String changeId;
+  final String requestedByName;
+
+  /// Who asked: tells the requester apart from an admin made admin since, who may not confirm either.
+  final String? requestedById;
+
+  /// The viewer is not the admin who asked and was an admin already when it was asked for: Confirm / Reject are theirs.
+  final bool canDecide;
+  final String? bankName;
+  final String? accountLast4;
+
+  /// The holder name the admin typed for the new account.
+  final String? holderName;
+
+  /// The account's name as the bank returned it; null when the provider gave none.
+  final String? bankAccountName;
+
+  /// Both names are known and differ: the admin deciding is told to look twice (a prompt, not a verdict).
+  final bool nameMismatch;
+
+  /// What the change changes: `destination` and / or `holderName`, `holderEmail`, `holderPhone`.
+  final List<String> changes;
+
+  /// The new contact e-mail, only when [changes] names it.
+  final String? holderEmail;
+  final DateTime? requestedAt;
+  final DateTime? expiresAt;
+
+  /// Rows written before the change list existed changed the destination.
+  bool get changesDestination =>
+      changes.isEmpty || changes.contains('destination');
+
+  static BankChange? fromJson(dynamic v) {
+    if (v is! Map) return null;
+    final id = parseStr(v['changeId']);
+    if (id == null) return null;
+    final by = v['requestedBy'];
+    return BankChange(
+      changeId: id,
+      requestedByName: (by is Map ? parseStr(by['displayName']) : null) ??
+          l10n.common_unknown,
+      canDecide: v['canDecide'] == true,
+      requestedById: by is Map ? parseStr(by['userId']) : null,
+      bankName: parseStr(v['bankName']),
+      accountLast4: parseStr(v['accountLast4']),
+      holderName: parseStr(v['holderName']),
+      bankAccountName: parseStr(v['bankAccountName']),
+      nameMismatch: v['nameMismatch'] == true,
+      changes: parseStrList(v['changes']),
+      holderEmail: parseStr(v['holderEmail']),
+      requestedAt: parseDate(v['requestedAt']),
+      expiresAt: parseDate(v['expiresAt']),
+    );
+  }
 }
 
 /// Everything the wallet screen needs, in one call.
@@ -227,6 +440,8 @@ class WalletOverview {
     this.policy,
     this.progress,
     this.holdsFunds,
+    this.wording,
+    this.payoutTrigger,
   });
   final bool exists;
   final String? status; // pending | active | frozen | closed …
@@ -244,8 +459,21 @@ class WalletOverview {
 
   /// Does SportPadi hold this group's money (ledger balance, maturation,
   /// in-app withdrawals)? The server decides per provider (Stripe and
-  /// Paystack yes; Flutterwave settles to the bank itself).
+  /// Paystack yes; Flutterwave settles to the bank itself). The REST overview
+  /// sends it inside `policy`, not on `wallet` (see [WalletOverview.fromJson]).
   final bool? holdsFunds;
+
+  /// `wallet` | `earnings` from `groupWallet.get` (2A §4.5 R4), before the
+  /// policy is read; null on an older server.
+  final String? wording;
+
+  /// `request` | `schedule` — the same call's effective trigger.
+  final String? payoutTrigger;
+
+  /// The server's Earnings answer — the wallet's, else the policy's (both are
+  /// the same rule on the server, `walletWording`). Anything else, a missing
+  /// field from an older server included, is today's Wallet screen.
+  bool get earnings => (wording ?? policy?.wording) == 'earnings';
 
   bool get isActive => status == 'active';
   bool get isFrozen => status == 'frozen';
@@ -264,7 +492,13 @@ class WalletOverview {
     return null;
   }
 
-  bool get isStripe => holdsFunds ?? (settlementAccount?.isStripe ?? false);
+  /// The app drives this group's payouts (balance, Withdraw, the payout
+  /// lines). The name is historical: Paystack groups are held too, and keep
+  /// Withdraw (D32). The server's flag wins; the provider table below is only
+  /// for a server that sends no flag at all, and matches the server's.
+  bool get isStripe =>
+      holdsFunds ??
+      const {'stripe', 'paystack'}.contains(settlementAccount?.provider);
 
   factory WalletOverview.fromJson(Map<String, dynamic> j) {
     final w = j['wallet'] is Map
@@ -279,10 +513,19 @@ class WalletOverview {
               PaymentAccount.fromJson(Map<String, dynamic>.from(a as Map)),
           ]
         : <PaymentAccount>[];
+    // The REST `wallet` object is built by hand and has no `holdsFunds`; the
+    // withdrawal policy carries the server's answer (`policy.holdsFunds`).
+    // Reading only `wallet` made every Paystack group look "settled straight
+    // to your bank": no Withdraw, and none of the payout lines.
+    final pol = j['policy'] is Map ? j['policy'] as Map : null;
     return WalletOverview(
       exists: w != null,
       status: parseStr(w?['status']),
-      holdsFunds: w?['holdsFunds'] is bool ? w!['holdsFunds'] as bool : null,
+      holdsFunds: w?['holdsFunds'] is bool
+          ? w!['holdsFunds'] as bool
+          : pol?['holdsFunds'] is bool
+              ? pol!['holdsFunds'] as bool
+              : null,
       currency: parseStr(w?['currency']) ?? parseStr(summary['currency']) ?? '',
       currencyExponent: parseInt(w?['currencyExponent']) ??
           parseInt(summary['currencyExponent']) ??
@@ -302,6 +545,8 @@ class WalletOverview {
           ? OnboardingProgress.fromJson(
               Map<String, dynamic>.from(j['progress'] as Map))
           : null,
+      wording: parseStr(w?['wording']),
+      payoutTrigger: parseStr(w?['payoutTrigger']),
     );
   }
 }
@@ -378,6 +623,14 @@ class Withdrawal {
     this.reason,
     this.createdAt,
     this.resolvedAt,
+    this.ownerReview,
+    this.ownerReviewNote,
+    this.destination,
+    this.cancelReason,
+    this.attention,
+    this.origin,
+    this.supplierPayoutId,
+    this.supplierPayoutReference,
   });
   final String id;
   final int amount;
@@ -396,7 +649,52 @@ class Withdrawal {
   final DateTime? createdAt;
   final DateTime? resolvedAt;
 
+  // ── Payments Phase 1 (api.md "Payments — Phase 1"); null on older servers.
+
+  /// SportPadi's review: `pending` | `approved` | `rejected`. Means something
+  /// only while the payout can still be sent — a row the group rejected or a
+  /// bank change cancelled keeps `pending` (see [sportpadiReviewing]).
+  final String? ownerReview;
+
+  /// SportPadi's note on a rejection.
+  final String? ownerReviewNote;
+
+  /// The account this payout was made for (older rows: the account now).
+  final WithdrawalDestination? destination;
+
+  /// Why a `cancelled` row was cancelled: `bank_change` | `not_processed`.
+  final String? cancelReason;
+
+  /// A `processing` row being checked with the provider: `outcome_unknown` |
+  /// `otp`.
+  final String? attention;
+
+  // ── Payments Phase 2A: `request` | `schedule`. A scheduled transfer has no
+  // requester ([requestedById] reads '') and nothing to approve or reject.
+  final String? origin;
+  final String? supplierPayoutId;
+  final String? supplierPayoutReference;
+
+  bool get scheduled => origin == 'schedule';
+
   bool get pendingApproval => status == 'pending_approval';
+
+  /// Still payable — the only time [ownerReview] means anything.
+  bool get live => status == 'pending_approval' || status == 'approved';
+
+  /// Waiting for SportPadi's review before it is sent.
+  bool get sportpadiReviewing => live && ownerReview == 'pending';
+
+  /// The group's own side is done: a sole admin's auto-approval, or an
+  /// approval by an admin other than the requester. SportPadi's decision is an
+  /// event, never an approval.
+  bool get groupApproved =>
+      events.any((e) => e.type == 'auto_approved') ||
+      approvals.any(
+          (a) => a.decision == 'approved' && a.approverId != requestedById);
+
+  /// Nothing left for an admin to do: it waits only for SportPadi.
+  bool get waitsOnlyForSportpadi => sportpadiReviewing && groupApproved;
 
   factory Withdrawal.fromJson(Map<String, dynamic> j) => Withdrawal(
         id: (j['id'] ?? '') as String,
@@ -425,7 +723,65 @@ class Withdrawal {
             : const [],
         createdAt: parseDate(j['createdAt']),
         resolvedAt: parseDate(j['resolvedAt']),
+        ownerReview: parseStr(j['ownerReview']),
+        ownerReviewNote: parseStr(j['ownerReviewNote']),
+        destination: WithdrawalDestination.fromJson(j['destination']) ??
+            WithdrawalDestination.fromJson(j['paymentAccount']),
+        cancelReason: parseStr(j['cancelReason']),
+        attention: parseStr(j['attention']),
+        origin: parseStr(j['origin']),
+        supplierPayoutId: parseStr(j['supplierPayoutId']),
+        supplierPayoutReference: parseStr(j['supplierPayoutReference']),
       );
+}
+
+/// Where a payout goes: provider, bank, last 4 digits — and, since the end of
+/// Phase 1, the name the bank returned for the account and whether it
+/// disagrees with the name typed for it (security review M3).
+class WithdrawalDestination {
+  const WithdrawalDestination(
+      {required this.provider,
+      this.bankName,
+      this.accountLast4,
+      this.bankAccountName,
+      this.nameMismatch = false});
+  final String provider;
+  final String? bankName;
+  final String? accountLast4;
+
+  /// The account's name as the bank returned it; null when the provider gave
+  /// none (Stripe), or from a server / a `paymentAccount` without it.
+  final String? bankAccountName;
+
+  /// Both names are known and do not match: whoever approves looks twice.
+  final bool nameMismatch;
+
+  String get providerLabel => switch (provider) {
+        'stripe' => 'Stripe',
+        'paystack' => l10n.common_paystack,
+        'flutterwave' => l10n.common_flutterwave,
+        _ => provider,
+      };
+
+  /// "Paystack · GTBank •••• 1234"
+  String get label => [
+        providerLabel,
+        if (bankName != null) bankName!,
+        if (accountLast4 != null) '•••• $accountLast4',
+      ].join(' · ');
+
+  static WithdrawalDestination? fromJson(dynamic v) {
+    if (v is! Map) return null;
+    final provider = parseStr(v['provider']);
+    if (provider == null) return null;
+    return WithdrawalDestination(
+      provider: provider,
+      bankName: parseStr(v['bankName']),
+      accountLast4: parseStr(v['accountLast4']),
+      bankAccountName: parseStr(v['bankAccountName']),
+      nameMismatch: v['nameMismatch'] == true,
+    );
+  }
 }
 
 class LedgerEntry {
@@ -470,6 +826,16 @@ class WithdrawalsPage {
   final List<Withdrawal> withdrawals;
   List<Withdrawal> get pending =>
       withdrawals.where((w) => w.pendingApproval).toList();
+
+  /// What an admin can act on: awaiting approval, less what waits only for
+  /// SportPadi (the web's tile and approvals header count the same way).
+  int get awaitingAdmins => withdrawals
+      .where((w) => w.pendingApproval && !w.waitsOnlyForSportpadi)
+      .length;
+
+  /// Approved by the group, waiting only for SportPadi's review.
+  int get withSportpadi =>
+      withdrawals.where((w) => w.waitsOnlyForSportpadi).length;
 
   factory WithdrawalsPage.fromJson(Map<String, dynamic> j) => WithdrawalsPage(
         viewerId: parseStr(j['viewerId']),
@@ -557,5 +923,186 @@ class FeeQuote {
         buyerPaysMinor: parseInt(j['buyerPaysMinor']) ?? 0,
         groupReceivesMinor: parseInt(j['groupReceivesMinor']) ?? 0,
         tooLow: j['tooLow'] == true,
+      );
+}
+
+// ── Payments Phase 2A: SportPadi's payouts to a group it pays automatically
+// (REST `…/wallet?view=payouts` / `view=payout&id=`; api.md "Payments —
+// Phase 2A: supplier payouts"). Money is the server's, never computed here.
+
+/// The bank a payout was made for — the snapshot (bank and last four only).
+class PayoutDestination {
+  const PayoutDestination(
+      {this.bankName,
+      this.accountLast4,
+      this.bankAccountName,
+      this.nameMismatch = false});
+  final String? bankName;
+  final String? accountLast4;
+  final String? bankAccountName;
+  final bool nameMismatch;
+
+  static PayoutDestination fromJson(dynamic v) => v is Map
+      ? PayoutDestination(
+          bankName: parseStr(v['bankName']),
+          accountLast4: parseStr(v['accountLast4']),
+          bankAccountName: parseStr(v['bankAccountName']),
+          nameMismatch: v['nameMismatch'] == true,
+        )
+      : const PayoutDestination();
+}
+
+/// One supplier payout (`GroupPayoutRow`).
+class SupplierPayout {
+  const SupplierPayout({
+    required this.id,
+    required this.reference,
+    required this.state,
+    required this.outcome,
+    required this.currency,
+    required this.currencyExponent,
+    required this.destination,
+    required this.createdAtRaw,
+    this.waitingFor,
+    this.amountMinor,
+    this.feesMinor,
+    this.netMinor,
+    this.transfers,
+    this.createdAt,
+    this.sentAt,
+    this.cancelReason,
+  });
+  final String id;
+  final String reference;
+
+  /// `waiting` | `sending` | `sent` | `cancelled`.
+  final String state;
+
+  /// `paid` | `sending` | `confirming` | `failed` | `partly_failed` |
+  /// `cancelled` | `waiting` — "Paid" only when the server says `paid`.
+  final String outcome;
+  final String? waitingFor;
+  final int? amountMinor;
+  final int? feesMinor;
+
+  /// Null until sent.
+  final int? netMinor;
+  final String currency;
+  final int currencyExponent;
+
+  /// How many transfers (null before any).
+  final int? transfers;
+  final DateTime? createdAt;
+
+  /// The row's `createdAt` exactly as the server sent it: the next page's
+  /// cursor (api.md: the last row's ISO time).
+  final String createdAtRaw;
+  final DateTime? sentAt;
+  final PayoutDestination destination;
+
+  /// `bank_change` | `nothing_due` | `below_minimum` | `owner_rejected` |
+  /// `pilot_undone`, or null.
+  final String? cancelReason;
+
+  factory SupplierPayout.fromJson(Map<String, dynamic> j) => SupplierPayout(
+        id: parseStr(j['id']) ?? '',
+        reference: parseStr(j['reference']) ?? '',
+        state: parseStr(j['state']) ?? '',
+        outcome: parseStr(j['outcome']) ?? 'waiting',
+        waitingFor: parseStr(j['waitingFor']),
+        amountMinor: parseInt(j['amountMinor']),
+        feesMinor: parseInt(j['feesMinor']),
+        netMinor: parseInt(j['netMinor']),
+        currency: parseStr(j['currency']) ?? '',
+        currencyExponent: parseInt(j['currencyExponent']) ?? 2,
+        transfers: j['transfers'] is List
+            ? (j['transfers'] as List).length
+            : parseInt(j['transfers']) ?? parseInt(j['transferCount']),
+        createdAt: parseDate(j['createdAt']),
+        createdAtRaw: parseStr(j['createdAt']) ?? '',
+        sentAt: parseDate(j['sentAt']),
+        destination: PayoutDestination.fromJson(j['destination']),
+        cancelReason: parseStr(j['cancelReason']),
+      );
+}
+
+/// One line of a payout's statement (`PayoutItemLine`): signed — plus adds,
+/// minus takes off. [label] is whitelisted by the server (never a buyer's
+/// name or contact).
+class PayoutItem {
+  const PayoutItem({
+    required this.seq,
+    required this.kind,
+    required this.amountMinor,
+    this.label,
+    this.occurredAt,
+  });
+  final int seq;
+
+  /// `brought_forward` | `sale` | `refund` | `returned` | `other` |
+  /// `dispute_held` | `transfer_fee` | `set_off` | `retention` | `tax`.
+  final String kind;
+  final int amountMinor;
+  final String? label;
+  final DateTime? occurredAt;
+
+  factory PayoutItem.fromJson(Map<String, dynamic> j) => PayoutItem(
+        seq: parseInt(j['seq']) ?? 0,
+        kind: parseStr(j['kind']) ?? 'other',
+        amountMinor: parseInt(j['amountMinor']) ?? 0,
+        label: parseStr(j['label']),
+        occurredAt: parseDate(j['occurredAt']),
+      );
+}
+
+/// One bank transfer of a payout (`group_withdrawals` status).
+class PayoutTransfer {
+  const PayoutTransfer({
+    required this.id,
+    required this.reference,
+    required this.status,
+    this.amountMinor,
+    this.feesMinor,
+    this.netMinor,
+  });
+  final String id;
+  final String reference;
+  final String status;
+  final int? amountMinor;
+  final int? feesMinor;
+  final int? netMinor;
+
+  factory PayoutTransfer.fromJson(Map<String, dynamic> j) => PayoutTransfer(
+        id: parseStr(j['id']) ?? '',
+        reference: parseStr(j['reference']) ?? '',
+        status: parseStr(j['status']) ?? '',
+        amountMinor: parseInt(j['amountMinor']),
+        feesMinor: parseInt(j['feesMinor']),
+        netMinor: parseInt(j['netMinor']),
+      );
+}
+
+/// A payout with what it paid for (`view=payout&id=`).
+class PayoutDetail {
+  const PayoutDetail(
+      {required this.payout, required this.items, required this.transfers});
+  final SupplierPayout payout;
+  final List<PayoutItem> items;
+  final List<PayoutTransfer> transfers;
+
+  factory PayoutDetail.fromJson(Map<String, dynamic> j) => PayoutDetail(
+        payout: SupplierPayout.fromJson(j),
+        items: j['items'] is List
+            ? [
+                for (final x in j['items'] as List)
+                  PayoutItem.fromJson(Map<String, dynamic>.from(x as Map)),
+              ]
+            : const [],
+        transfers: j['transfers'] is List
+            ? [
+                for (final x in j['transfers'] as List)
+                  PayoutTransfer.fromJson(Map<String, dynamic>.from(x as Map)),
+              ]
+            : const [],
       );
 }

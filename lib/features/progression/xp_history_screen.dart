@@ -2,7 +2,7 @@
 // the game or event it came from — grouped by day. The Home header's XP line
 // lands here; "Open progress" goes on to levels and achievements.
 // Web twin: app/profile/xp/page.tsx.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -53,38 +53,52 @@ class FeeTermsCard extends ConsumerWidget {
     return GlassCard(
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          SpIconTile(Icons.percent_rounded, size: 40, iconSize: 20, bg: p.accentTint, fg: p.greenText),
+          SpIconTile(Icons.percent_rounded,
+              size: 40, iconSize: 20, bg: p.accentTint, fg: p.greenText),
           const SizedBox(width: 12),
           Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            child:
+                Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(mainAxisSize: MainAxisSize.min, children: [
                 Text(context.l10n.wallet_yourFee,
-                    style: TextStyle(color: p.muted, fontSize: 10.5, fontWeight: FontWeight.w800, letterSpacing: 1.2)),
+                    style: TextStyle(
+                        color: p.muted,
+                        fontSize: 10.5,
+                        fontWeight: FontWeight.w800,
+                        letterSpacing: 1.2)),
                 const SizedBox(width: 4),
                 // The worked example, as a tooltip.
                 SpInfoTip(example, size: 13, color: p.muted),
               ]),
               const SizedBox(height: 2),
               Text(feePhrase(d.netBps),
-                  style: TextStyle(color: p.ink, fontSize: 16, fontWeight: FontWeight.w800)),
+                  style: TextStyle(
+                      color: p.ink, fontSize: 16, fontWeight: FontWeight.w800)),
               const SizedBox(height: 3),
               Text('${feeSourcePhrase(d.source, d.tierName)}$via · $who',
                   style: TextStyle(color: p.muted, fontSize: 12, height: 1.35)),
             ]),
           ),
-          if (d.tierName != null) SpBadge(d.tierName!, tone: d.source == 'tier' ? p.accent : null),
+          if (d.tierName != null)
+            SpBadge(d.tierName!, tone: d.source == 'tier' ? p.accent : null),
         ]),
         if (d.pending != null) ...[
           const SizedBox(height: 10),
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-            decoration: BoxDecoration(color: p.orangeTint, borderRadius: BorderRadius.circular(14)),
+            decoration: BoxDecoration(
+                color: p.orangeTint, borderRadius: BorderRadius.circular(14)),
             child: Row(children: [
               Icon(Icons.event_rounded, size: 14, color: p.orangeInk),
               const SizedBox(width: 6),
               Expanded(
-                child: Text(context.l10n.wallet_yourFeeNothingChangesBefore(d.pending!.phrase),
-                    style: TextStyle(color: p.orangeInk, fontSize: 12.5, fontWeight: FontWeight.w600)),
+                child: Text(
+                    context.l10n
+                        .wallet_yourFeeNothingChangesBefore(d.pending!.phrase),
+                    style: TextStyle(
+                        color: p.orangeInk,
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w600)),
               ),
             ]),
           ),
@@ -94,7 +108,8 @@ class FeeTermsCard extends ConsumerWidget {
           onPressed: () => context.push('/groups/$groupId/wallet/statement'),
           icon: const Icon(Icons.receipt_long_rounded, size: 16),
           label: Text(context.l10n.wallet_monthlyStatementEveryPaymentAnd),
-          style: TextButton.styleFrom(padding: EdgeInsets.zero, foregroundColor: p.greenText),
+          style: TextButton.styleFrom(
+              padding: EdgeInsets.zero, foregroundColor: p.greenText),
         ),
       ]),
     );

@@ -1194,7 +1194,7 @@
     }
   },
   "event_eventCancelled": "इवेंट रद्द",
-  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{{count} रिफ़ंड प्रोसेस नहीं हो सका — वॉलेट जाँचें।} other{{count} रिफ़ंड प्रोसेस नहीं हो सके — वॉलेट जाँचें।}}",
+  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{{count} रिफ़ंड प्रोसेस नहीं हो सका — ग्रुप के टिकट भुगतान देखें।} other{{count} रिफ़ंड प्रोसेस नहीं हो सके — ग्रुप के टिकट भुगतान देखें।}}",
   "@event_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -3169,7 +3169,7 @@
   "group_manage": "मैनेज करें",
   "group_following": "फ़ॉलो कर रहे हैं",
   "group_followGroup": "ग्रुप फ़ॉलो करें",
-  "group_unlockTheWalletToReceive": "भुगतान पाने के लिए वॉलेट अनलॉक करें",
+  "group_unlockTheWalletToReceive": "पैसा पाने के लिए ग्रुप भुगतान अनलॉक करें",
   "group_sellTicketsCollectDuesAnd": "टिकट बेचें, शुल्क इकट्ठा करें, और पैसा सीधे अपने बैंक में पाएँ।",
   "group_rankingsRecords": "रैंकिंग और रिकॉर्ड",
   "group_membershipRequests": "सदस्यता अनुरोध",
@@ -3209,7 +3209,7 @@
   "group_actionNeededVerifyYourIdentity": "कार्रवाई ज़रूरी — Stripe के साथ अपनी पहचान सत्यापित करें",
   "group_actionNeededFinishStripeSetup": "कार्रवाई ज़रूरी — Stripe सेटअप पूरा करें",
   "group_stripeIsReviewingYourDetails": "Stripe आपकी जानकारी की समीक्षा कर रहा है",
-  "group_collectWithdraw": "इकट्ठा करें और निकालें",
+  "group_collectWithdraw": "पैसा लें और भुगतान पाएँ",
   "group_plan": "प्लान",
   "group_upgradeUnlockMore": "अपग्रेड करें और ज़्यादा पाएँ",
   "group_tickets": "टिकट",
@@ -3238,7 +3238,7 @@
     }
   },
   "group_pastEvents": "पिछले इवेंट",
-  "group_getPaidWithTheGroup": "ग्रुप वॉलेट से भुगतान पाएँ",
+  "group_getPaidWithTheGroup": "अपने ग्रुप के ज़रिए भुगतान पाएँ",
   "group_upgradeToAPaidPlan": "अपने ग्रुप के लिए भुगतान चालू करने के लिए पेड प्लान पर अपग्रेड करें।",
   "group_maybeLater": "शायद बाद में",
   "group_proceed": "आगे बढ़ें",
@@ -3378,7 +3378,7 @@
   "group_confirm": "पुष्टि करें",
   "group_yourFee": "आपकी फ़ीस",
   "group_howTheFeeWorks": "फ़ीस कैसे काम करती है",
-  "group_yourWalletComesFromA": "— आपका वॉलेट एक प्रोमो कोड से मिला है, और फ़ीस आपके {name} प्लान के अनुसार है, कोड के नहीं",
+  "group_yourWalletComesFromA": "— आपके ग्रुप के भुगतान एक प्रोमो कोड से हैं, और फ़ीस आपके {name} प्लान के अनुसार है, कोड के नहीं",
   "@group_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -3481,7 +3481,7 @@
   "group_current": "मौजूदा",
   "group_planSportPadiKeeps": "प्लान पर, SportPadi रखता है",
   "group_ofEachPayment": "— हर भुगतान का (",
-  "group_theFeeFollowsYourPlan": ")। फ़ीस आपके प्लान के अनुसार है, प्रोमो कोड के नहीं — हर भुगतान पर यह दिखती है, और आपका वॉलेट स्टेटमेंट हर महीने इसका जोड़ बताता है।",
+  "group_theFeeFollowsYourPlan": ")। फ़ीस आपके प्लान के अनुसार है, प्रोमो कोड के नहीं — हर भुगतान पर यह दिखती है, और आपका मासिक स्टेटमेंट इसका जोड़ बताता है।",
   "group_yourCodes": "आपके कोड",
   "group_noPromoCodesActivatedYet": "अभी कोई प्रोमो कोड चालू नहीं।",
   "group_active": "चालू",
@@ -3868,11 +3868,11 @@
   "group_rulesWhatTeamsShouldKnow": "नियम और टीमों के लिए ज़रूरी बातें",
   "group_formatSquadSizeKitKick": "फ़ॉर्मेट, स्क्वॉड का आकार, किट, किक-ऑफ़, रिफ़ंड नीति…",
   "group_entryFee": "एंट्री फ़ीस",
-  "group_activateYourGroupWalletTo": "आमंत्रित टीमों से एंट्री फ़ीस लेने के लिए अपना ग्रुप वॉलेट चालू करें।",
-  "group_eachTeamPaysThisInto": "हर टीम रजिस्टर करते समय यह राशि आपके वॉलेट में भरती है।",
+  "group_activateYourGroupWalletTo": "आमंत्रित टीमों से एंट्री फ़ीस लेने के लिए अपने ग्रुप के भुगतान सेट अप करें।",
+  "group_eachTeamPaysThisInto": "हर टीम रजिस्टर करते समय यह रकम आपके ग्रुप को देती है।",
   "group_eachInvitedTeamPays": "हर आमंत्रित टीम",
   "group_theInvitedTeamPays": "आमंत्रित टीम",
-  "group_thisIntoYourWalletAs": "{value} स्वीकार करते समय यह राशि आपके वॉलेट में भरती है।",
+  "group_thisIntoYourWalletAs": "{value} स्वीकार करते समय यह रकम आपके ग्रुप को देती है।",
   "@group_thisIntoYourWalletAs": {
     "placeholders": {
       "value": {
@@ -3958,7 +3958,7 @@
   "group_gotACodeFromSportPadi": "SportPadi से कोड मिला है? इसे इस ग्रुप पर लगाएँ।",
   "group_applying": "लागू हो रहा है…",
   "group_applyCode": "कोड लगाएँ",
-  "group_onThePlanSportPadiKeeps": "{value} प्लान पर, SportPadi हर भुगतान का {value2} रखता है ({value3})। फ़ीस आपके प्लान के अनुसार है, प्रोमो कोड के नहीं — हर भुगतान पर यह दिखती है, और आपका वॉलेट स्टेटमेंट हर महीने इसका जोड़ बताता है।",
+  "group_onThePlanSportPadiKeeps": "{value} प्लान पर SportPadi हर भुगतान का {value2} रखता है ({value3})। फ़ीस आपके प्लान के अनुसार है, प्रोमो कोड के नहीं — हर भुगतान पर यह दिखती है, और आपका मासिक स्टेटमेंट इसका जोड़ बताता है।",
   "@group_onThePlanSportPadiKeeps": {
     "placeholders": {
       "value": {
@@ -4644,7 +4644,7 @@
   "group_sellTicketsForEvents": "इवेंट के टिकट बेचें",
   "group_chargeForEntryDuesOr": "एंट्री, फ़ीस या BBQ जैसी एक बार की चीज़ों के लिए पैसे लें।",
   "group_moneyLandsInYourBank": "पैसा आपके बैंक में आता है",
-  "group_paymentsCollectInYourGroup": "भुगतान आपके ग्रुप वॉलेट में जमा होते हैं और आप उन्हें अपने बैंक में निकाल लेते हैं।",
+  "group_paymentsCollectInYourGroup": "भुगतान आपके ग्रुप के लिए लिए जाते हैं और आपके बैंक में भेजे जाते हैं।",
   "group_qrCheckIn": "QR चेक-इन",
   "group_everyPaidTicketGetsA": "हर पेड टिकट के साथ एक QR रसीद मिलती है जिसे आप गेट पर स्कैन करते हैं।",
   "group_fullPaymentRecords": "भुगतान का पूरा रिकॉर्ड",
@@ -4753,6 +4753,7 @@
       }
     }
   },
+  "group_walletEarnings": "कमाई",
   "team_teamLogoUpdated": "टीम का लोगो अपडेट हो गया",
   "team_couldNotUpdateLogo": "लोगो अपडेट नहीं हो सका",
   "team_imageMustBeUnder5mb": "इमेज 5MB से छोटी होनी चाहिए",
@@ -5270,7 +5271,7 @@
     }
   },
   "tournament_tournamentCancelled": "टूर्नामेंट रद्द",
-  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{{count} रिफ़ंड प्रोसेस नहीं हो सका — वॉलेट जाँचें।} other{{count} रिफ़ंड प्रोसेस नहीं हो सके — वॉलेट जाँचें।}}",
+  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{{count} रिफ़ंड प्रोसेस नहीं हो सका — ग्रुप के टिकट भुगतान देखें।} other{{count} रिफ़ंड प्रोसेस नहीं हो सके — ग्रुप के टिकट भुगतान देखें।}}",
   "@tournament_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -7272,7 +7273,7 @@
   "auth_whatGetsDeleted": "क्या हटाया जाता है",
   "auth_immediatelyYourNameUsernameProfile": "तुरंत: आपका नाम, यूज़रनेम, प्रोफ़ाइल फ़ोटो, बायो, जन्म तिथि, ईमेल पता, साइन-इन जानकारी और सेशन, सहेजे गए पेमेंट कार्ड, ग्रुप सदस्यता और फ़ॉलो, इवेंट में रुचि, पुश टोकन और सूचनाएँ। गलती से हटाने की स्थिति के लिए 30 दिनों तक एक रिकवरी स्नैपशॉट रखा जाता है — अपना खाता वापस पाने के लिए इसी अवधि में सपोर्ट से संपर्क करें। 30 दिनों के बाद स्नैपशॉट नष्ट कर दिया जाता है और खाता हमेशा के लिए हट जाता है, जिसे वापस नहीं लाया जा सकता।",
   "auth_whatIsKept": "क्या रखा जाता है",
-  "auth_paymentAndAttendanceRecordsTicket": "भुगतान और हाज़िरी के रिकॉर्ड (टिकट खरीद, जुर्माने, निकासी) वित्तीय रिकॉर्ड हैं जिन्हें रखना उन ग्रुप के लिए ज़रूरी है जिन्हें आपने भुगतान किया; ये उन ग्रुप के खातों में “हटाया गया यूज़र” के नाम से रहते हैं, बिना किसी नाम, यूज़रनेम, फ़ोटो या ईमेल के।",
+  "auth_paymentAndAttendanceRecordsTicket": "भुगतान और हाज़िरी के रिकॉर्ड (टिकट खरीद, जुर्माने, पेआउट) वित्तीय रिकॉर्ड हैं जिन्हें रखना उन ग्रुप के लिए ज़रूरी है जिन्हें आपने भुगतान किया; ये उन ग्रुप के खातों में “हटाया गया यूज़र” के नाम से रहते हैं, बिना किसी नाम, यूज़रनेम, फ़ोटो या ईमेल के।",
   "auth_couldNotSendResetLink": "रीसेट लिंक नहीं भेजा जा सका",
   "auth_aNewLinkIsOn": "नया लिंक भेजा जा रहा है।",
   "auth_checkYourInbox": "अपना इनबॉक्स देखें",
@@ -7429,7 +7430,7 @@
   "auth_myTickets": "मेरे टिकट",
   "auth_myFines": "मेरे जुर्माने",
   "auth_planBilling": "प्लान और बिलिंग",
-  "auth_wallet": "वॉलेट",
+  "auth_wallet": "ग्रुप भुगतान",
   "auth_ticketSales": "टिकट बिक्री",
   "auth_promoCodes": "प्रोमो कोड",
   "auth_sportPadiNowLivesInThe": "SportPadi अब ऐप में है",
@@ -12244,7 +12245,7 @@
   "inbox_ticketsPayments": "टिकट और भुगतान",
   "inbox_purchaseConfirmationsRefundsAndCheck": "खरीद की पुष्टि, रिफ़ंड और चेक-इन अपडेट।",
   "inbox_groupAdminAlerts": "ग्रुप एडमिन अलर्ट",
-  "inbox_withdrawalApprovalsAndNewFollowers": "आपके चलाए ग्रुप के लिए निकासी की मंज़ूरी और नए फ़ॉलोअर।",
+  "inbox_withdrawalApprovalsAndNewFollowers": "आपके चलाए ग्रुप के पेआउट नोटिस और नए फ़ॉलोअर।",
   "inbox_openSettings": "सेटिंग्स खोलें",
   "inbox_turnOnNotifications": "सूचनाएँ चालू करें",
   "inbox_notNow": "अभी नहीं",
@@ -12564,9 +12565,9 @@
   "wallet_enterAnAmount": "रकम डालें",
   "wallet_addAtLeastOneUser": "कम से कम एक यूज़र जोड़ें",
   "wallet_fines": "जुर्माने",
-  "wallet_finesNeedTheWalletFeature": "जुर्मानों के लिए वॉलेट फ़ीचर चाहिए",
+  "wallet_finesNeedTheWalletFeature": "जुर्मानों के लिए ग्रुप भुगतान फ़ीचर चाहिए",
   "wallet_upgradePlan": "प्लान अपग्रेड करें",
-  "wallet_finesAreCollectedIntoThe": "जुर्माने ग्रुप वॉलेट में जमा होते हैं, इसलिए ये उन्हीं प्लान के साथ आते हैं जिनमें वॉलेट शामिल है। अपनी वॉलेट करेंसी में जुर्माने जारी करने के लिए ग्रुप प्लान अपग्रेड करें।",
+  "wallet_finesAreCollectedIntoThe": "जुर्माने आपके ग्रुप के भुगतानों के ज़रिए लिए जाते हैं, इसलिए वे उन्हीं प्लान के साथ आते हैं जिनमें ये शामिल हैं। अपने ग्रुप की मुद्रा में जुर्माने लगाने के लिए ग्रुप प्लान अपग्रेड करें।",
   "wallet_onlyGroupAdminsCanManage2": "सिर्फ़ ग्रुप एडमिन ही जुर्माने मैनेज कर सकते हैं।",
   "wallet_outstanding": "बकाया",
   "wallet_nothingOwed": "कुछ बकाया नहीं",
@@ -12577,7 +12578,7 @@
   "wallet_pardon": "माफ़ करें",
   "wallet_fineName": "जुर्माने का नाम",
   "wallet_eGMissedMatchLate": "जैसे, मैच छोड़ा, देर से पहुँचे",
-  "wallet_amountWalletCurrency": "रकम (वॉलेट करेंसी)",
+  "wallet_amountWalletCurrency": "रकम (ग्रुप की मुद्रा)",
   "wallet_whoToFine": "किस पर जुर्माना",
   "wallet_remove": "{displayName} को हटाएँ",
   "@wallet_remove": {
@@ -12676,7 +12677,7 @@
   "wallet_couldNotUpdateTicket": "टिकट अपडेट नहीं हो सका",
   "wallet_ticketDeleted": "टिकट हटा दिया गया",
   "wallet_couldNotDeleteTicket": "टिकट हटाया नहीं जा सका",
-  "wallet_activateYourGroupWalletFirst": "पहले अपना ग्रुप वॉलेट चालू करें — उसी से टिकट की करेंसी तय होती है।",
+  "wallet_activateYourGroupWalletFirst": "पहले अपने ग्रुप के भुगतान सेट अप करें — इससे टिकट की मुद्रा तय होती है।",
   "wallet_giveTheTicketATitle": "टिकट को एक शीर्षक दें",
   "wallet_enterAPriceGreaterThan": "शून्य से ज़्यादा कीमत डालें",
   "wallet_pickTheTournamentThisTicket": "चुनें कि यह टिकट किस टूर्नामेंट के लिए है",
@@ -12711,7 +12712,7 @@
   "wallet_event": "इवेंट",
   "wallet_tournament": "टूर्नामेंट",
   "wallet_nextCycleOnSale": "अगला चक्र · बिक्री जारी",
-  "wallet_pausedNeedsGroupWallet": "रुका हुआ · ग्रुप वॉलेट चाहिए",
+  "wallet_pausedNeedsGroupWallet": "रुका हुआ · ग्रुप भुगतान चाहिए",
   "wallet_endedCycle": "खत्म हुआ चक्र",
   "wallet_hidden": "छिपा हुआ",
   "wallet_tickets": "टिकट",
@@ -12719,9 +12720,9 @@
   "wallet_active": "चालू",
   "wallet_sold3": "बिके",
   "wallet_newTicket": "नया टिकट",
-  "wallet_activateYourWalletToSell": "टिकट बेचने के लिए अपना वॉलेट चालू करें",
-  "wallet_goToWallet": "वॉलेट पर जाएँ",
-  "wallet_ticketPricesUseYourWallets": "टिकट की कीमतें आपके वॉलेट की सेटलमेंट करेंसी में होती हैं, इसलिए टिकट बनाने से पहले वॉलेट चाहिए।",
+  "wallet_activateYourWalletToSell": "टिकट बेचने के लिए भुगतान सेट अप करें",
+  "wallet_goToWallet": "भुगतान सेट अप करें",
+  "wallet_ticketPricesUseYourWallets": "टिकट की कीमतें आपके ग्रुप की पेआउट मुद्रा में होती हैं, इसलिए टिकट बनाने से पहले भुगतान सेट अप होने चाहिए।",
   "wallet_noTicketsYet": "अभी कोई टिकट नहीं",
   "wallet_createAPaidTicketFor": "किसी इवेंट, फ़ीस या BBQ जैसी एक बार की चीज़ के लिए पेड टिकट बनाएँ।",
   "wallet_createYourFirstTicket": "अपना पहला टिकट बनाएँ",
@@ -12740,7 +12741,7 @@
   "wallet_uploadAFlier": "फ़्लायर अपलोड करें",
   "wallet_shownToPlayers169": "खिलाड़ियों को दिखता है · 16:9 सबसे अच्छा रहता है",
   "wallet_price": "कीमत",
-  "wallet_ticketsAreSoldInYour": "टिकट आपके वॉलेट की करेंसी ({walletCurrency}) में बिकते हैं।",
+  "wallet_ticketsAreSoldInYour": "टिकट आपके ग्रुप की मुद्रा ({walletCurrency}) में बिकते हैं।",
   "@wallet_ticketsAreSoldInYour": {
     "placeholders": {
       "walletCurrency": {
@@ -13070,7 +13071,7 @@
   "wallet_theFreePlanHasNo": "फ़्री प्लान में कोई बिलिंग नहीं — आप कभी भी इस पर स्विच कर सकते हैं।",
   "wallet_chooseABillingCycle": "बिलिंग चक्र चुनें",
   "wallet_secureCheckoutViaStripeCancel": "Stripe से सुरक्षित चेकआउट · कभी भी रद्द करें",
-  "wallet_upgradeYourPlanToEnable": "ग्रुप वॉलेट चालू करने के लिए अपना प्लान अपग्रेड करें",
+  "wallet_upgradeYourPlanToEnable": "ग्रुप भुगतान चालू करने के लिए अपना प्लान अपग्रेड करें",
   "wallet_enterABankAndAccount": "पहले बैंक और खाता नंबर डालें",
   "wallet_accountVerified": "खाता सत्यापित: {accountName}",
   "@wallet_accountVerified": {
@@ -13088,13 +13089,13 @@
   "wallet_selectABankAndEnter": "बैंक चुनें और खाता नंबर डालें",
   "wallet_enterTheOrganizersFirstAnd": "आयोजक का पहला नाम और सरनेम डालें",
   "wallet_accountSavedFinishingSetupWith": "खाता सहेजा गया — प्रोवाइडर के साथ सेटअप पूरा हो रहा है…",
-  "wallet_walletActivated": "वॉलेट चालू हो गया! 🎉",
-  "wallet_couldNotActivateWallet": "वॉलेट चालू नहीं हो सका",
+  "wallet_walletActivated": "भुगतान सेट अप हो गए! 🎉",
+  "wallet_couldNotActivateWallet": "भुगतान सेट अप नहीं हो सके",
   "wallet_addPayoutAccount": "पेआउट खाता जोड़ें",
   "wallet_loadingCountries": "देश लोड हो रहे हैं…",
   "wallet_noCountriesEnabledYet": "अभी कोई देश चालू नहीं",
-  "wallet_noCountriesAreEnabledFor": "वॉलेट चालू करने के लिए अभी कोई देश उपलब्ध नहीं है। प्लेटफ़ॉर्म एडमिन ओनर कंसोल में देश चालू कर सकते हैं।",
-  "wallet_whereThisGroupsMoneyIs": "इस ग्रुप का पैसा कहाँ निकाला जाता है। बैंक की जानकारी सीधे पेमेंट प्रोवाइडर को जाती है; कमाई आपके वॉलेट में जमा होती है और आप उसे यहाँ से निकालते हैं।",
+  "wallet_noCountriesAreEnabledFor": "ग्रुप भुगतान के लिए अभी कोई देश चालू नहीं है। प्लेटफ़ॉर्म एडमिन ओनर कंसोल में देश चालू कर सकता है।",
+  "wallet_whereThisGroupsMoneyIs": "इस ग्रुप का पैसा कहाँ भेजा जाता है। बैंक विवरण सीधे पेमेंट प्रोवाइडर को जाते हैं।",
   "wallet_payoutDetails": "पेआउट की जानकारी",
   "wallet_country": "देश",
   "wallet_selectCountry": "देश चुनें",
@@ -13121,7 +13122,7 @@
   "wallet_stateRegion": "राज्य/क्षेत्र",
   "wallet_postalCode": "पिन कोड",
   "wallet_wePreFillTheseInto": "हम ये जानकारी आपके Stripe खाते में पहले से भर देते हैं ताकि अगले कदम छोटे रहें। सबमिट करने के बाद Stripe दो हिस्सों में काम संभालता है: पहले उसका फ़ॉर्म (शर्तें स्वीकार करें, अपना बैंक जोड़ें), फिर पहचान जाँच — फ़ोटो ID और लाइव सेल्फ़ी। दोनों पूरे होने पर ही पेआउट चालू होते हैं; आपका वॉलेट पेज दिखाता है कि आप कहाँ तक पहुँचे हैं। पेआउट सीधे आपके बैंक में जाते हैं — SportPadi कभी आपका पैसा नहीं रखता।",
-  "wallet_activateWallet": "वॉलेट चालू करें",
+  "wallet_activateWallet": "भुगतान सेट अप करें",
   "wallet_createAccountContinue": "खाता बनाएँ और जारी रखें",
   "wallet_onlyGroupAdminsCanReview": "सिर्फ़ ग्रुप एडमिन ही निकासी की समीक्षा कर सकते हैं",
   "wallet_approvedProcessingThePayout": "मंज़ूर — पेआउट प्रोसेस हो रहा है।",
@@ -13182,7 +13183,7 @@
   "wallet_approved": "मंज़ूर",
   "wallet_rejected": "अस्वीकार",
   "wallet_by": "द्वारा:",
-  "wallet_walletActivated2": "वॉलेट चालू हो गया 🎉",
+  "wallet_walletActivated2": "भुगतान सेट अप हो गए 🎉",
   "wallet_stripeStillNeedsTakingYou": "Stripe को अब भी {value} चाहिए — आपको वहाँ ले जा रहे हैं…",
   "@wallet_stripeStillNeedsTakingYou": {
     "placeholders": {
@@ -13208,8 +13209,8 @@
   "wallet_addAPrimaryCard": "मुख्य कार्ड जोड़ें",
   "wallet_planRenewalsAreTakenFrom": "प्लान रिन्यूअल पहले इसी वॉलेट से लिया जाता है — लेकिन अगर बैलेंस कभी कम पड़े, तो हमें बैकअप के लिए एक कार्ड चाहिए। कार्ड न होने पर बार-बार रिन्यूअल नाकाम होने से ग्रुप फ़्री प्लान पर आ जाता है।",
   "wallet_loadingWallet": "वॉलेट लोड हो रहा है…",
-  "wallet_theWalletIsAPaid": "वॉलेट एक पेड फ़ीचर है",
-  "wallet_yourGroupsCurrentPlanDoesnt": "आपके ग्रुप के मौजूदा प्लान में ग्रुप वॉलेट शामिल नहीं है। टिकट बेचने और भुगतान लेने के लिए Basic या Pro पर अपग्रेड करें।",
+  "wallet_theWalletIsAPaid": "ग्रुप भुगतान एक पेड फ़ीचर है",
+  "wallet_yourGroupsCurrentPlanDoesnt": "आपके ग्रुप के मौजूदा प्लान में ग्रुप भुगतान शामिल नहीं हैं। टिकट बेचने और भुगतान लेने के लिए Basic या Pro पर अपग्रेड करें।",
   "wallet_seePlans": "प्लान देखें",
   "wallet_accountDetails": "खाते की जानकारी",
   "wallet_identityCheck": "पहचान जाँच",
@@ -13282,7 +13283,7 @@
   "wallet_checksAgainAutomatically": "अपने आप फिर से जाँचेगा",
   "wallet_orStartOverWithDifferent": "या अलग जानकारी के साथ फिर से शुरू करें",
   "wallet_setUpPaymentCollection": "भुगतान लेना सेट अप करें",
-  "wallet_connectYourGroupsBankOnce": "अपने ग्रुप का बैंक एक बार कनेक्ट करें। टिकट का पैसा आपके वॉलेट में जमा होता है, थोड़े समय होल्ड पर रहता है ताकि रिफ़ंड कवर रहें, और आप उसे उस बैंक में निकाल लेते हैं — SportPadi अपनी फ़ीस चेकआउट पर लेता है (आपके प्लान की दर और कार्ड प्रोसेसिंग, हर भुगतान पर दिखाई जाती है)।",
+  "wallet_connectYourGroupsBankOnce": "अपने ग्रुप का बैंक एक बार जोड़ें। टिकट का पैसा कुछ समय रोका जाता है ताकि रिफ़ंड कवर रहें, फिर उस बैंक में भेजा जाता है — SportPadi अपनी फ़ीस चेकआउट पर लेता है (आपके प्लान की दर और कार्ड प्रोसेसिंग, हर भुगतान पर दिखती है)।",
   "wallet_connectBank": "बैंक कनेक्ट करें",
   "wallet_testModeNoRealMoney": "टेस्ट मोड — कोई असली पैसा नहीं जाता",
   "wallet_paymentsPaused": "भुगतान रुके हुए हैं",
@@ -13691,7 +13692,7 @@
   "wallet_manageSubscription": "सब्सक्रिप्शन मैनेज करें",
   "wallet_withApplePrices": "Apple के साथ, कीमतें",
   "wallet_prices": "कीमतें",
-  "wallet_areSetAndBilledBy": "{value} Apple तय करता है और आपके App Store देश की मुद्रा में बिल करता है — ग्रुप के वॉलेट की मुद्रा में नहीं। रद्द किए जाने तक प्लान अपने-आप रिन्यू होते हैं। आप कभी भी अपनी Apple सब्सक्रिप्शन सेटिंग्स में रद्द कर सकते हैं; रद्द करने से अगला रिन्यूअल रुक जाता है और प्लान आपकी भुगतान की गई अवधि के अंत तक चलता है।",
+  "wallet_areSetAndBilledBy": "{value} Apple तय करता है और आपके App Store देश की मुद्रा में बिल करता है — ग्रुप की मुद्रा में नहीं। रद्द किए जाने तक प्लान अपने-आप रिन्यू होते हैं। आप कभी भी अपनी Apple सब्सक्रिप्शन सेटिंग्स में रद्द कर सकते हैं; रद्द करने से अगला रिन्यूअल रुक जाता है और प्लान आपकी भुगतान की गई अवधि के अंत तक चलता है।",
   "@wallet_areSetAndBilledBy": {
     "placeholders": {
       "value": {
@@ -13942,8 +13943,8 @@
   "wallet_everythingIsSubmittedTheProvider": "सब कुछ जमा हो गया — प्रोवाइडर अभी इसकी जाँच कर रहा है।",
   "wallet_theProviderDeclinedThisAccount": "प्रोवाइडर ने यह खाता अस्वीकार कर दिया। सपोर्ट से संपर्क करें।",
   "wallet_withdrawalRequestedEveryGroupAdmin2": "निकासी का अनुरोध भेजा गया — ग्रुप के हर एडमिन को सूचना दे दी गई है। मंज़ूर या अस्वीकार होने तक पैसा लॉक रहेगा।",
-  "wallet_theWalletIsntEnabledFor": "इस ग्रुप के लिए वॉलेट चालू नहीं है",
-  "wallet_ticketSalesAGroupBalance": "टिकट बिक्री, ग्रुप बैलेंस और आपके बैंक में निकासी इस ग्रुप के लिए अभी चालू नहीं हैं।",
+  "wallet_theWalletIsntEnabledFor": "इस ग्रुप के लिए भुगतान चालू नहीं हैं",
+  "wallet_ticketSalesAGroupBalance": "इस ग्रुप के लिए टिकट बिक्री और आपके बैंक में पेआउट अभी चालू नहीं हैं।",
   "wallet_connectBankOpensBrowser": "बैंक जोड़ें (ब्राउज़र खुलेगा)",
   "wallet_bankDetailsAreEnteredOn": "बैंक विवरण एक सुरक्षित वेब फ़ॉर्म पर भरे जाते हैं। पूरा होने पर यहाँ वापस आएँ।",
   "wallet_testModeNoRealMoney2": "🧪 टेस्ट मोड — कोई असली पैसा नहीं जाता",
@@ -14349,7 +14350,7 @@
   "wallet_theGroupPaysTheFeesQ": "फ़ीस ग्रुप भरे?",
   "wallet_feesAreAddedOnTopOfYourPrice": "चेकआउट पर फ़ीस आपकी कीमत के ऊपर जोड़ी जाती है। आपको पूरी कीमत मिलती है।",
   "wallet_buyersSeeAndPayExactly": "खरीदार ठीक आपकी कीमत देखते और भरते हैं। फ़ीस आपको मिलने वाली राशि से कटती है।",
-  "wallet_yourWalletComesFromA": "— आपका वॉलेट एक प्रोमो कोड से मिला है, और फ़ीस आपके {name} प्लान के अनुसार है, कोड के नहीं",
+  "wallet_yourWalletComesFromA": "— आपके ग्रुप के भुगतान एक प्रोमो कोड से हैं, और फ़ीस आपके {name} प्लान के अनुसार है, कोड के नहीं",
   "@wallet_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -14676,6 +14677,677 @@
       }
     }
   },
+  "wallet_heldByDispute": "विवाद के कारण रोका गया",
+  "wallet_heldByDisputeTip": "एक खरीदार ने अपने बैंक से एक भुगतान पर विवाद उठाया है। विवाद सुलझने तक यह रकम रोकी गई है।",
+  "wallet_payoutsPausedUntil": "पेआउट खाता बदला गया है, इसलिए पेआउट {date} तक रोके गए हैं।",
+  "@wallet_payoutsPausedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_withdrawalWithSportpadi": "{amount} SportPadi की समीक्षा का इंतज़ार कर रहा है।",
+  "@wallet_withdrawalWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutsAreAutomatic": "इस ग्रुप के पेआउट SportPadi अपने-आप करता है।",
+  "wallet_bankChangePending": "{name} ने पेआउट खाता {bank} (आख़िरी अंक {last4}) में बदलने को कहा है। यह तभी लागू होगा जब कोई दूसरा एडमिन {date} तक इसकी पुष्टि करे।",
+  "@wallet_bankChangePending": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeConfirm": "पुष्टि करें",
+  "wallet_bankChangeReject": "अस्वीकार करें",
+  "wallet_bankChangePendingMine": "आपका पेआउट खाते का बदलाव किसी दूसरे एडमिन की पुष्टि का इंतज़ार कर रहा है। तब तक पेआउट मौजूदा खाते में ही जाते रहेंगे।",
+  "wallet_bankChangeApplied": "नए पेआउट खाते की पुष्टि हो गई है।",
+  "wallet_bankChangeWasRejected": "बदलाव अस्वीकार कर दिया गया। पेआउट मौजूदा खाते में ही जाते रहेंगे।",
+  "wallet_payoutsUnavailable": "पेआउट कुछ समय के लिए उपलब्ध नहीं हैं — SportPadi पेमेंट प्रोवाइडर के साथ इसकी व्यवस्था कर रहा है। कुछ भी नहीं काटा गया।",
+  "wallet_frozenCanStillWithdraw": "इस प्लान में अब भुगतान शामिल नहीं हैं, इसलिए ग्रुप बिक्री नहीं कर सकता — लेकिन जो पैसा जारी हो चुका है, उसका पेआउट अब भी हो सकता है।",
+  "wallet_bankChangeWarning": "पेआउट खाता बदलने से इंतज़ार में रखा हर पेआउट रद्द हो जाता है, और हर एडमिन को बताया जाता है।",
+  "wallet_bankChangeNeedsConfirm": "सहेज लिया गया। बदलाव लागू होने से पहले किसी दूसरे एडमिन को इसकी पुष्टि करनी होगी।",
+  "wallet_bankChangePendingHolder": "{name} ने पेआउट खाते {bank} (आख़िरी अंक {last4}) के खाताधारक का ब्योरा बदलने को कहा है — बैंक खाता वही रहेगा। यह तभी लागू होगा जब कोई दूसरा एडमिन {date} तक इसकी पुष्टि करे।",
+  "@wallet_bankChangePendingHolder": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangePendingOther": "{name} ने पेआउट खाता बदलने को कहा है। इसकी पुष्टि सिर्फ़ वही एडमिन कर सकता है जो इसके माँगे जाने के समय पहले से एडमिन था और कम से कम 7 दिनों से एडमिन है।",
+  "@wallet_bankChangePendingOther": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeAccount": "खाता: {bank} (आख़िरी अंक {last4})",
+  "@wallet_bankChangeAccount": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeWhatChanges": "क्या बदल रहा है:",
+  "wallet_bankChangeChangedDestination": "बैंक खाता",
+  "wallet_bankChangeNameEntered": "एडमिन का डाला गया नाम: {name}",
+  "@wallet_bankChangeNameEntered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBank": "बैंक में दर्ज नाम: {name}",
+  "@wallet_bankChangeNameAtBank": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBankUnknown": "बैंक में दर्ज नाम: उपलब्ध नहीं",
+  "wallet_bankChangeNewEmail": "नया संपर्क ईमेल: {email}",
+  "@wallet_bankChangeNewEmail": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameMismatch": "बैंक में दर्ज नाम डाले गए नाम से मेल नहीं खाता। पुष्टि होने से पहले जाँच लें कि यह खाता ग्रुप का ही है।",
+  "wallet_withdrawalNameMismatch": "बैंक में दर्ज नाम इस खाते के लिए डाले गए नाम से मेल नहीं खाता। जाँच लें कि यह ग्रुप का ही है।",
+  "wallet_waitingForSportpadiReview": "SportPadi की समीक्षा का इंतज़ार",
+  "wallet_waitingForSportpadiReviewLine": "SportPadi यह पेआउट भेजने से पहले इसकी जाँच करता है। तब तक {value} अलग रखा रहता है।",
+  "@wallet_waitingForSportpadiReviewLine": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_notApprovedBySportpadi": "SportPadi ने मंज़ूर नहीं किया{note}",
+  "@wallet_notApprovedBySportpadi": {
+    "placeholders": {
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_cancelledBankChanged": "रद्द — पेआउट खाता बदल गया",
+  "wallet_cancelledNotProcessed": "रद्द — इसे प्रोसेस नहीं किया जा सका। कुछ भी नहीं काटा गया।",
+  "wallet_approvedWaitingForSportpadi": "मंज़ूर — SportPadi की समीक्षा का इंतज़ार",
+  "wallet_payoutBeingChecked": "बैंक पेआउट की पेमेंट प्रोवाइडर के साथ जाँच हो रही है।",
+  "wallet_refundRequested": "रिफ़ंड माँगा गया",
+  "wallet_refundRequestedLine": "{amount} का रिफ़ंड माँगा गया है। यह आमतौर पर 10 कामकाजी दिनों में पहुँच जाता है।",
+  "@wallet_refundRequestedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundSent": "रिफ़ंड भेजा गया",
+  "wallet_refundSentLine": "{amount} मूल भुगतान तरीके में वापस भेजे गए।",
+  "@wallet_refundSentLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundFailed": "रिफ़ंड नाकाम रहा",
+  "wallet_refundFailedLine": "{amount} का रिफ़ंड नहीं हो सका। आयोजक को बता दिया गया है और वे फिर कोशिश कर सकते हैं।",
+  "@wallet_refundFailedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundsHeading": "रिफ़ंड",
+  "wallet_paymentRefundedNoTicket": "इस भुगतान के लिए कोई टिकट जारी नहीं हुआ — इसका रिफ़ंड आपके मूल भुगतान तरीके में किया जा रहा है।",
+  "wallet_purchaseCancelledNoTicket": "यह खरीद रद्द हो गई, इसलिए कोई टिकट जारी नहीं हुआ। अगर आपसे पैसे कटे हैं, तो SportPadi इस बारे में आपसे संपर्क करेगा।",
+  "wallet_paymentConfirmedNotIssued": "भुगतान की पुष्टि हो गई। {notIssued, plural, one{{notIssued} टिकट जारी नहीं हो सका — SportPadi उसके लिए चुकाई गई रकम लौटा रहा है या आपसे संपर्क करेगा।} other{{notIssued} टिकट जारी नहीं हो सके — SportPadi उनके लिए चुकाई गई रकम लौटा रहा है या आपसे संपर्क करेगा।}}",
+  "@wallet_paymentConfirmedNotIssued": {
+    "placeholders": {
+      "notIssued": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_waitingForSportpadiCount": "{withSportpadi, plural, one{{withSportpadi} SportPadi की समीक्षा के इंतज़ार में} other{{withSportpadi} SportPadi की समीक्षा के इंतज़ार में}}",
+  "@wallet_waitingForSportpadiCount": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_withSportpadiShort": "{withSportpadi, plural, one{{withSportpadi} SportPadi के पास} other{{withSportpadi} SportPadi के पास}}",
+  "@wallet_withSportpadiShort": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_ofWhichWithSportpadi": "इसमें से {amount} SportPadi की समीक्षा का इंतज़ार कर रहा है।",
+  "@wallet_ofWhichWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_walletEarnings": "कमाई",
+  "wallet_loadingWalletEarnings": "कमाई लोड हो रही है…",
+  "wallet_onlyGroupAdminsCanManage3Earnings": "ग्रुप की कमाई सिर्फ़ ग्रुप एडमिन देख सकते हैं",
+  "wallet_availableToWithdrawEarnings": "बकाया — आपके अगले पेआउट में",
+  "wallet_availableToWithdraw2Earnings": "बकाया — आपके अगले पेआउट में",
+  "wallet_tipAvailableToWithdrawEarnings": "{count, plural, =0{टिकट का वह पैसा जिसकी रोक पूरी हो चुकी है। SportPadi इसे आपके अगले पेआउट में आपके बैंक में भेजता है।} other{टिकट का वह पैसा जिसकी {count} दिन की रोक पूरी हो चुकी है। SportPadi इसे आपके अगले पेआउट में आपके बैंक में भेजता है।}}",
+  "@wallet_tipAvailableToWithdrawEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_maturingEarnings": "रास्ते में",
+  "wallet_maturingDHoldEarnings": "रास्ते में ({maturationDays} दिन की रोक)",
+  "@wallet_maturingDHoldEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_maturingDaysEarnings": "रास्ते में ({maturationDays} दिन)",
+  "@wallet_maturingDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_recentRevenueMaturesOverDaysEarnings": "हाल की कमाई {maturationDays} दिन रास्ते में रहती है ताकि रिफ़ंड कवर रहें, फिर यह आपके अगले पेआउट में बकाया हो जाती है।",
+  "@wallet_recentRevenueMaturesOverDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipMaturingEarnings": "{count, plural, =0{हाल की टिकट कमाई जो अभी रोक में है। इसे इसलिए रोका जाता है ताकि रिफ़ंड कवर रहें, फिर यह आपके अगले पेआउट में बकाया हो जाती है।} other{हाल की टिकट कमाई जो अभी {count} दिन की रोक में है। इसे इसलिए रोका जाता है ताकि रिफ़ंड कवर रहें, फिर यह आपके अगले पेआउट में बकाया हो जाती है।}}",
+  "@wallet_tipMaturingEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_settledToBankEarnings": "भुगतान हो गया",
+  "wallet_settledToYourBankEarnings": "आपके बैंक में भुगतान हो गया",
+  "wallet_tipSettledToBankEarnings": "वह सब जो SportPadi आपके बैंक में पहले ही भेज चुका है।",
+  "wallet_withdrawalsEarnings": "पेआउट",
+  "wallet_withdrawalRequestsEarnings": "पेआउट",
+  "wallet_loadingWithdrawalsEarnings": "पेआउट लोड हो रहे हैं…",
+  "wallet_noWithdrawalsYetEarnings": "अभी कोई पेआउट नहीं",
+  "wallet_noWithdrawalsYet2Earnings": "अभी कोई पेआउट नहीं।",
+  "wallet_onlyGroupAdminsCanReviewEarnings": "पेआउट सिर्फ़ ग्रुप एडमिन देख सकते हैं",
+  "wallet_requestsToPayTheWalletEarnings": "आपके बैंक में SportPadi के पेआउट यहाँ दिखते हैं, साथ में यह कि हर एक किन चीज़ों के लिए था।",
+  "wallet_whoRequestedWhoApprovedOrEarnings": "हर पेआउट किन चीज़ों के लिए था, कितना शुल्क कटा और बैंक में कब पहुँचा।",
+  "wallet_everyRequestWillShowUpEarnings": "हर पेआउट यहाँ दिखेगा — किन चीज़ों के लिए था और बैंक में कब पहुँचा।",
+  "wallet_tipWithdrawalRequestsEarnings": "पेआउट का लॉग। SportPadi हर पेआउट वाले दिन बकाया रकम भेजता है; हर पेआउट में दर्ज होता है कि वह किन चीज़ों के लिए था, कितना ट्रांसफ़र शुल्क कटा और बैंक को कब मिला।",
+  "wallet_tipActivityEarnings": "आपकी कमाई की हर हलचल: टिकट क्रेडिट, रिफ़ंड, शुल्क और पेआउट — पूरा हिसाब।",
+  "wallet_tipSettlementAccountEarnings": "वह बैंक खाता जिसमें SportPadi आपके पेआउट भेजता है। हर ग्रुप का ठीक एक खाता होता है; इसे बदलने पर {provider} की जाँच फिर से होती है और पेआउट कम से कम 72 घंटे रुक जाते हैं।",
+  "@wallet_tipSettlementAccountEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipTestModeEarnings": "यह ग्रुप {provider} के टेस्ट मोड में जुड़ा है — भुगतान और पेआउट सिर्फ़ टेस्ट हैं और कोई असली पैसा नहीं जाता।",
+  "@wallet_tipTestModeEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_connectAPayoutEnabledBankEarnings": "भुगतान पाने के लिए अपने बैंक विवरण जोड़ें।",
+  "wallet_ticketRevenueCollectsInYourEarnings": "टिकट की कमाई आपकी तय की गई पूरी कीमत पर आपकी कमाई में गिनी जाती है — खरीदार शुल्क ऊपर से देते हैं, और कार्ड प्रोसेसिंग की लागत उन्हीं शुल्कों से जाती है, आपकी कमाई से कभी नहीं। SportPadi इसे पेआउट वाले दिन आपके बैंक में भेजता है।",
+  "wallet_ticketRevenueCollectsInYour2Earnings": "टिकट की कमाई आपकी तय की गई पूरी कीमत पर आपकी कमाई में गिनी जाती है — खरीदार शुल्क ऊपर से देते हैं, और कार्ड प्रोसेसिंग की लागत उन्हीं शुल्कों से जाती है, आपकी कमाई से कभी नहीं।{value}",
+  "@wallet_ticketRevenueCollectsInYour2Earnings": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_yourGroupsPlanHasEndedEarnings": "आपके ग्रुप का प्लान ख़त्म हो गया है, इसलिए वह मुफ़्त प्लान पर है और नए टिकट भुगतान और जुर्माने रुके हुए हैं। आपकी अब तक की कमाई अब भी आपके बैंक में भेजी जाती है, और आपके रिकॉर्ड सुरक्षित हैं — फिर से पैसा जमा करना शुरू करने के लिए प्लान दोबारा चालू करें।",
+  "wallet_newPaymentsAndWithdrawalsAreEarnings": "इस ग्रुप के लिए नए भुगतान और पेआउट रुके हुए हैं। जो पहले ही भेजा जा चुका है वह आपके बैंक में है और आपके रिकॉर्ड सुरक्षित हैं। रीफ़्रेश करने के लिए नीचे खींचें — अगर यह रुका ही रहे, तो सपोर्ट से संपर्क करें।",
+  "wallet_liveSalesAndWithdrawalsAreEarnings": "चालू — बिक्री और पेआउट चालू हैं।",
+  "wallet_pausedRecordsStayVisibleSalesEarnings": "रुका हुआ — रिकॉर्ड दिखते रहते हैं; बिक्री और पेआउट रुके हुए हैं।",
+  "wallet_planRenewalsAreTakenFromEarnings": "प्लान का नवीनीकरण पहले ग्रुप की कमाई से होता है — लेकिन अगर वह कभी कम पड़े, तो हमें बैकअप के लिए एक कार्ड चाहिए। कार्ड न होने पर बार-बार विफल नवीनीकरण ग्रुप को मुफ़्त टियर पर ले आते हैं।",
+  "wallet_walletDebitedEarnings": "पेआउट तैयार",
+  "wallet_earningsNextPayout": "अगला पेआउट: {date} · {amount}",
+  "@wallet_earningsNextPayout": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsInReview": "SportPadi की जाँच का इंतज़ार",
+  "wallet_earningsDelayed": "देरी — SportPadi इसका इंतज़ाम कर रहा है",
+  "wallet_earningsOnHold": "रोका गया: {reason}",
+  "@wallet_earningsOnHold": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsOnHoldBySportPadi": "SportPadi ने इस ग्रुप के पेआउट रोक दिए हैं।",
+  "wallet_earningsBankProblem": "हम आपके बैंक खाते में भुगतान नहीं कर सके",
+  "wallet_earningsDetailsAreRight": "यह विवरण सही है",
+  "wallet_earningsCarried": "{amount} बकाया है — यह {minimum} तक पहुँचने पर, या 30 दिन तक कुछ नया न होने पर भेजा जाता है",
+  "@wallet_earningsCarried": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRefundsSinceLastPayout": "आपके पिछले पेआउट के बाद के रिफ़ंड: {amount}",
+  "@wallet_earningsRefundsSinceLastPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRunPaused": "अपने-आप होने वाले पेआउट रुके हुए हैं",
+  "wallet_earningsNextPayoutNothingDue": "अगला पेआउट: {date} · अभी कुछ बकाया नहीं",
+  "@wallet_earningsNextPayoutNothingDue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsAutomaticNote": "SportPadi हर पेआउट वाले दिन बकाया रकम आपके बैंक में भेजता है — कुछ भी अनुरोध करने की ज़रूरत नहीं है।",
+  "wallet_earningsInDebt": "रिफ़ंड और शुल्क आपकी कमाई से ज़्यादा हो गए हैं, इसलिए अभी कुछ बकाया नहीं है। नई बिक्री पहले यह अंतर पूरा करती है।",
+  "wallet_earningsOpenPayoutRef": "पेआउट {reference}",
+  "@wallet_earningsOpenPayoutRef": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsBankProblemHelp": "बैंक ने पिछला पेआउट लौटा दिया। अगर नीचे दिया गया पेआउट खाता सही है, तो इसकी पुष्टि करें — SportPadi दोबारा भेजने से पहले पेआउट की जाँच करेगा। अगर वह गलत है, तो खाता बदलें।",
+  "wallet_earningsConfirmTitle": "क्या पेआउट खाते का विवरण सही है?",
+  "wallet_earningsConfirmBody": "पुष्टि तभी करें जब {bank} का {last4} पर ख़त्म होने वाला खाता ग्रुप का हो और बैंक में दर्ज नाम सही हो। SportPadi दोबारा भेजने से पहले पेआउट की जाँच करता है।",
+  "@wallet_earningsConfirmBody": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsConfirmDone": "धन्यवाद — SportPadi दोबारा भेजने से पहले पेआउट की जाँच करेगा।",
+  "wallet_earningsConfirmNothing": "पुष्टि करने के लिए कोई बैंक समस्या नहीं थी — यह पेज अब मौजूदा स्थिति दिखाता है।",
+  "wallet_payoutOutcomePaid": "भुगतान हो गया",
+  "wallet_payoutOutcomeSending": "भेजा जा रहा है",
+  "wallet_payoutOutcomeConfirming": "बैंक से पुष्टि हो रही है",
+  "wallet_payoutOutcomeFailed": "बैंक पर विफल",
+  "wallet_payoutOutcomePartlyFailed": "बैंक पर आंशिक रूप से विफल",
+  "wallet_payoutOutcomeCancelled": "रद्द",
+  "wallet_payoutOutcomeWaiting": "इंतज़ार में",
+  "wallet_payoutWaitFreeze": "पेआउट खाता बदलने के बाद रुका हुआ",
+  "wallet_payoutWaitOwnerHold": "SportPadi ने रोका है",
+  "wallet_payoutWaitAccount": "आपके बैंक विवरण का इंतज़ार",
+  "wallet_payoutWaitNone": "भेजने के लिए तैयार किया जा रहा है",
+  "wallet_payoutCancelBankChange": "रद्द, क्योंकि पेआउट खाता बदला गया। पैसा बकाया रहता है।",
+  "wallet_payoutCancelNothingDue": "रद्द — भेजने के समय कुछ बकाया नहीं था।",
+  "wallet_payoutCancelBelowMinimum": "नहीं भेजा गया — बकाया रकम न्यूनतम पेआउट से कम थी। पैसा बकाया रहता है।",
+  "wallet_payoutCancelOwnerRejected": "SportPadi ने मंज़ूर नहीं किया। पेआउट रुके हुए हैं — कमाई पेज पर कारण दिया गया है।",
+  "wallet_payoutCancelPilotUndone": "रद्द — SportPadi ने इस ग्रुप को अपने-आप भुगतान करना बंद कर दिया। पैसा बकाया रहता है।",
+  "wallet_payoutAmountLine": "रकम {amount} · शुल्क {fee} · आपके बैंक में {net}",
+  "@wallet_payoutAmountLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "fee": {
+        "type": "Object"
+      },
+      "net": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountOnly": "रकम {amount} — शुल्क और आपके बैंक में पहुँचने वाली रकम भेजे जाने के बाद पता चलती है",
+  "@wallet_payoutAmountOnly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountNotYet": "रकम पेआउट भेजे जाने पर तय होती है",
+  "wallet_payoutTo": "{bank} में, {last4} पर ख़त्म होने वाला खाता",
+  "@wallet_payoutTo": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutWhen": "{date}, {time} लागोस समय",
+  "@wallet_appPayoutWhen": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutPreparedAt": "तैयार किया गया {date}, {time}",
+  "@wallet_appPayoutPreparedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutSentAt": "बैंक को सौंपा गया {date}, {time}",
+  "@wallet_appPayoutSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appCouldNotLoadThisPage": "यह पेज लोड नहीं हो सका।",
+  "wallet_appCouldNotLoadPayouts": "पेआउट लोड नहीं हो सके।",
+  "wallet_payoutTransferCount": "{count, plural, =0{कोई ट्रांसफ़र नहीं} one{{count} ट्रांसफ़र} other{{count} ट्रांसफ़र}}",
+  "@wallet_payoutTransferCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_payoutStatementOpen": "किन चीज़ों के लिए था",
+  "wallet_payoutStatementTitle": "पेआउट {reference}",
+  "@wallet_payoutStatementTitle": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutStatementEmpty": "इस पेआउट के लिए अभी कोई पंक्ति दर्ज नहीं है।",
+  "wallet_payoutItemBroughtForward": "पिछली रकम आगे लाई गई",
+  "wallet_payoutItemSale": "बिक्री",
+  "wallet_payoutItemRefund": "रिफ़ंड",
+  "wallet_payoutItemReturned": "बैंक ने लौटाया",
+  "wallet_payoutItemOther": "अन्य",
+  "wallet_payoutItemDisputeHeld": "विवाद के कारण रोका गया",
+  "wallet_payoutItemTransferFee": "ट्रांसफ़र शुल्क",
+  "wallet_payoutItemSetOff": "समायोजन",
+  "wallet_payoutItemRetention": "रोकी गई रकम",
+  "wallet_payoutItemTax": "कर",
+  "wallet_payoutTotalAmount": "पेआउट रकम",
+  "wallet_payoutTotalFee": "ट्रांसफ़र शुल्क",
+  "wallet_payoutTotalNet": "आपके बैंक में",
+  "wallet_payoutTransfersHeading": "ट्रांसफ़र",
+  "wallet_payoutsShowOlder": "पुराने पेआउट दिखाएँ",
+  "wallet_payoutCouldNotLoad": "यह पेआउट लोड नहीं हो सका। फिर कोशिश करें।",
+  "wallet_ticketSupportLine": "इस भुगतान के बारे में सवाल हैं या रिफ़ंड चाहिए? SportPadi से {email} पर संपर्क करें।",
+  "@wallet_ticketSupportLine": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundButton": "रिफ़ंड माँगें",
+  "wallet_askRefundTitle": "SportPadi से रिफ़ंड माँगें",
+  "wallet_askRefundIntro": "यह टिकट SportPadi ने बेचा है, इसलिए रिफ़ंड का फ़ैसला SportPadi करता है। आयोजक पहले एक टिप्पणी जोड़ सकता है।",
+  "wallet_askRefundClock": "SportPadi आपके अनुरोध वाले दिन के बाद तीसरे कामकाजी दिन (सोमवार से शुक्रवार) के अंत तक जवाब देता है।",
+  "wallet_askRefundReasonLabel": "आप रिफ़ंड क्यों माँग रहे हैं?",
+  "wallet_askRefundReasonTooShort": "कम से कम 10 अक्षर लिखें।",
+  "wallet_askRefundPrivacy": "आयोजक आपका नाम और कारण देखेगा। बैंक विवरण या फ़ोन नंबर न लिखें — रिफ़ंड हमेशा उसी कार्ड या खाते में जाता है जिससे आपने भुगतान किया था।",
+  "wallet_askRefundSend": "अनुरोध भेजें",
+  "wallet_askRefundSent": "आपका अनुरोध भेज दिया गया। SportPadi {due} के अंत तक जवाब देगा।",
+  "@wallet_askRefundSent": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundHeading": "रिफ़ंड अनुरोध",
+  "wallet_askRefundStatusOpen": "SportPadi {due} के अंत तक जवाब देगा।",
+  "@wallet_askRefundStatusOpen": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusOpenShort": "रिफ़ंड माँगा · {due} के अंत तक जवाब",
+  "@wallet_askRefundStatusOpenShort": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusRefunded": "SportPadi {amount} रिफ़ंड करने पर सहमत हुआ।",
+  "@wallet_askRefundStatusRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusPartly": "SportPadi इस भुगतान का एक हिस्सा रिफ़ंड करने पर सहमत हुआ: {amount}।",
+  "@wallet_askRefundStatusPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusDeclined": "SportPadi ने इस भुगतान का रिफ़ंड न करने का फ़ैसला किया।",
+  "wallet_askRefundStatusWithdrawn": "आपने अपना रिफ़ंड अनुरोध रद्द कर दिया।",
+  "wallet_askRefundStatusClosed": "इस भुगतान का रिफ़ंड किसी और तरीके से हो गया, इसलिए अनुरोध बंद कर दिया गया।",
+  "wallet_askRefundDecidedShort": "रिफ़ंड अनुरोध पर फ़ैसला हो गया",
+  "wallet_askRefundMessage": "SportPadi का संदेश: {message}",
+  "@wallet_askRefundMessage": {
+    "placeholders": {
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundYourReason": "आपका कारण: {reason}",
+  "@wallet_askRefundYourReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundCancel": "मेरा अनुरोध रद्द करें",
+  "wallet_askRefundCancelConfirm": "अपना रिफ़ंड अनुरोध रद्द करें? SportPadi इसे देखना बंद कर देगा।",
+  "wallet_askRefundCancelled": "आपका रिफ़ंड अनुरोध रद्द कर दिया गया।",
+  "wallet_askRefundKeep": "रहने दें",
+  "wallet_refundRequestsTitle": "रिफ़ंड अनुरोध",
+  "wallet_refundRequestsIntro": "आपके टिकट खरीदने वाले SportPadi से रिफ़ंड माँग सकते हैं। फ़ैसला SportPadi करता है; आप पहले SportPadi के लिए टिप्पणी जोड़ सकते हैं।",
+  "wallet_refundRequestsOpenTab": "खुले",
+  "wallet_refundRequestsDecidedTab": "फ़ैसला हो चुका (30 दिन)",
+  "wallet_refundRequestsLoading": "रिफ़ंड अनुरोध लोड हो रहे हैं…",
+  "wallet_refundRequestsEmptyOpen": "कोई खुला रिफ़ंड अनुरोध नहीं।",
+  "wallet_refundRequestsEmptyDecided": "पिछले 30 दिनों में किसी अनुरोध पर फ़ैसला नहीं हुआ।",
+  "wallet_refundRequestsOnlyAdmins": "रिफ़ंड अनुरोध सिर्फ़ ग्रुप एडमिन देख सकते हैं।",
+  "wallet_refundRequestsLinkSub": "{count, plural, =0{कोई खुला नहीं} one{{count} खुला} other{{count} खुले}}",
+  "@wallet_refundRequestsLinkSub": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_refundRequestsDue": "SportPadi {due} के अंत तक जवाब देगा",
+  "@wallet_refundRequestsDue": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_refundRequestsBuyer": "{name} से",
+  "@wallet_refundRequestsBuyer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsRefundable": "रिफ़ंड योग्य: {amount}",
+  "@wallet_refundRequestsRefundable": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsReason": "कारण: “{reason}”",
+  "@wallet_refundRequestsReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsMaskedNote": "कारण में फ़ोन नंबर और ईमेल पते छिपा दिए जाते हैं।",
+  "wallet_refundRequestsCommentLabel": "SportPadi के लिए आपकी टिप्पणी",
+  "wallet_refundRequestsCommentHint": "इसे SportPadi पढ़ता है; खरीदार नहीं।",
+  "wallet_refundRequestsRecommendRefund": "रिफ़ंड की सलाह दें",
+  "wallet_refundRequestsRecommendNoRefund": "रिफ़ंड न करने की सलाह दें",
+  "wallet_refundRequestsRecommendNone": "कोई सलाह नहीं",
+  "wallet_refundRequestsSendComment": "टिप्पणी भेजें",
+  "wallet_refundRequestsCommentSent": "टिप्पणी SportPadi को भेज दी गई।",
+  "wallet_refundRequestsCommentOnFile": "आपके ग्रुप की टिप्पणी: “{comment}”",
+  "@wallet_refundRequestsCommentOnFile": {
+    "placeholders": {
+      "comment": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionRefunded": "SportPadi ने {amount} रिफ़ंड करने का फ़ैसला किया।",
+  "@wallet_refundRequestsDecisionRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionPartly": "SportPadi ने इसका एक हिस्सा रिफ़ंड करने का फ़ैसला किया: {amount}।",
+  "@wallet_refundRequestsDecisionPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionDeclined": "SportPadi ने रिफ़ंड न करने का फ़ैसला किया।",
+  "wallet_refundRequestsDecisionWithdrawn": "खरीदार ने अनुरोध रद्द कर दिया।",
+  "wallet_refundRequestsDecisionClosed": "बंद — भुगतान का रिफ़ंड किसी और तरीके से हो गया।",
+  "wallet_refundRequestsDecidedOn": "{at} को फ़ैसला हुआ",
+  "@wallet_refundRequestsDecidedOn": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_payoutLineDate": "{at}",
+  "@wallet_payoutLineDate": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_earningsHeroDue": "बकाया",
+  "wallet_earningsHeroCarried": "कमाई — {minimum} तक पहुँचने पर भेजी जाती है",
+  "@wallet_earningsHeroCarried": {
+    "placeholders": {
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsHeroOnHold": "रोका गया",
   "game_gameCompleted": "गेम पूरा हुआ",
   "game_deleted": "डिलीट हो गया",
   "game_updated": "अपडेट हो गया",
@@ -17060,9 +17732,9 @@
   "manage_rulesWhatTeamsShouldKnow": "नियम और टीमों के लिए ज़रूरी बातें (वैकल्पिक)",
   "manage_formatSquadSizeKitKick": "फ़ॉर्मेट, स्क्वॉड का आकार, किट, किक-ऑफ़, रिफ़ंड नीति…",
   "manage_entryFee": "एंट्री फ़ीस",
-  "manage_optionalEachTeamPaysThis": "वैकल्पिक। रजिस्टर करते समय हर टीम यह राशि आपके ग्रुप वॉलेट में भरती है।",
-  "manage_optionalEachInvitedTeamPays": "वैकल्पिक। स्वीकार करने पर हर आमंत्रित टीम यह राशि आपके ग्रुप वॉलेट में भरती है।",
-  "manage_optionalTheInvitedTeamPays": "वैकल्पिक। स्वीकार करने पर आमंत्रित टीम यह राशि आपके ग्रुप वॉलेट में भरती है।",
+  "manage_optionalEachTeamPaysThis": "वैकल्पिक। हर टीम रजिस्टर करते समय यह रकम आपके ग्रुप को देती है।",
+  "manage_optionalEachInvitedTeamPays": "वैकल्पिक। हर आमंत्रित टीम स्वीकार करते समय यह रकम आपके ग्रुप को देती है।",
+  "manage_optionalTheInvitedTeamPays": "वैकल्पिक। आमंत्रित टीम स्वीकार करते समय यह रकम आपके ग्रुप को देती है।",
   "manage_creating": "बन रहा है…",
   "manage_team2": "टीम",
   "manage_player": "खिलाड़ी",
@@ -17107,8 +17779,8 @@
     }
   },
   "manage_fines": "जुर्माने",
-  "manage_finesNeedTheWalletFeature": "जुर्मानों के लिए वॉलेट सुविधा चाहिए",
-  "manage_finesAreCollectedIntoThe": "जुर्माने ग्रुप वॉलेट में जमा होते हैं, इसलिए ये उन्हीं प्लान में मिलते हैं जिनमें वॉलेट शामिल है।",
+  "manage_finesNeedTheWalletFeature": "जुर्मानों के लिए ग्रुप भुगतान फ़ीचर चाहिए",
+  "manage_finesAreCollectedIntoThe": "जुर्माने आपके ग्रुप के भुगतानों के ज़रिए लिए जाते हैं, इसलिए वे उन्हीं प्लान के साथ आते हैं जिनमें ये शामिल हैं।",
   "manage_outstanding": "बकाया",
   "manage_nothingOwed": "कुछ बकाया नहीं",
   "manage_unpaid": "बकाया",
@@ -17126,7 +17798,7 @@
   "manage_pickAtLeastOnePerson": "जुर्माने के लिए कम से कम एक व्यक्ति चुनें।",
   "manage_fineName": "जुर्माने का नाम",
   "manage_eGMissedMatchLate": "जैसे, मैच छोड़ा, देर से आए",
-  "manage_amountWalletCurrency": "राशि (वॉलेट की मुद्रा)",
+  "manage_amountWalletCurrency": "रकम (ग्रुप की मुद्रा)",
   "manage_whoToFine": "किस पर जुर्माना{value}",
   "@manage_whoToFine": {
     "placeholders": {
@@ -17156,9 +17828,9 @@
   "manage_hidden": "छिपा हुआ",
   "manage_sold": "बिके",
   "manage_newTicket": "नया टिकट",
-  "manage_activateYourWalletToSell": "टिकट बेचने के लिए अपना वॉलेट चालू करें",
-  "manage_ticketPricesUseYourWallets": "टिकट की कीमतें आपके वॉलेट की सेटलमेंट मुद्रा में होती हैं, इसलिए टिकट बनाने से पहले वॉलेट चाहिए।",
-  "manage_goToWallet": "वॉलेट पर जाएँ",
+  "manage_activateYourWalletToSell": "टिकट बेचने के लिए भुगतान सेट अप करें",
+  "manage_ticketPricesUseYourWallets": "टिकट की कीमतें आपके ग्रुप की पेआउट मुद्रा में होती हैं, इसलिए टिकट बनाने से पहले भुगतान सेट अप होने चाहिए।",
+  "manage_goToWallet": "भुगतान सेट अप करें",
   "manage_noTicketsYet": "अभी कोई टिकट नहीं",
   "manage_createAPaidTicketFor": "किसी इवेंट, सदस्यता शुल्क, या BBQ जैसे एक बार के मौके के लिए पेड टिकट बनाएँ।",
   "manage_yourTickets": "आपके टिकट",
@@ -17371,7 +18043,7 @@
   "manage_whatsThisTicketFor": "यह टिकट किस लिए है?",
   "manage_flierOptional": "फ़्लायर (वैकल्पिक)",
   "manage_price": "कीमत",
-  "manage_ticketsAreSoldInYour": "टिकट आपके वॉलेट की मुद्रा ({currency}) में बिकते हैं।",
+  "manage_ticketsAreSoldInYour": "टिकट आपके ग्रुप की मुद्रा ({currency}) में बिकते हैं।",
   "@manage_ticketsAreSoldInYour": {
     "placeholders": {
       "currency": {
@@ -17441,8 +18113,8 @@
   "manage_uploadAFlier": "फ़्लायर अपलोड करें",
   "manage_shownToPlayers169": "खिलाड़ियों को दिखेगा · 16:9 सबसे अच्छा रहता है",
   "manage_thisPriceIsTooLow": "यह कीमत बहुत कम है — फ़ीस इसके आधे से ज़्यादा हो जाएगी। कीमत बढ़ाएँ।",
-  "manage_yourGroupPaysTheFees": "फ़ीस आपका ग्रुप भरता है, इसलिए यह आपको मिलने वाली राशि से कटती है। इसे वॉलेट में बदलें।",
-  "manage_buyersPayTheFeesOn": "खरीदार आपकी कीमत के ऊपर फ़ीस भरते हैं। कौन भरेगा, यह वॉलेट में तय करें।",
+  "manage_yourGroupPaysTheFees": "फ़ीस आपका ग्रुप देता है, इसलिए यह आपको मिलने वाली रकम से कटती है। इसे ग्रुप की फ़ीस सेटिंग में बदलें।",
+  "manage_buyersPayTheFeesOn": "खरीदार आपकी कीमत के ऊपर फ़ीस देते हैं। कौन देगा, यह ग्रुप की फ़ीस सेटिंग में तय करें।",
   "manage_buyersPay": "खरीदार भरते हैं",
   "manage_youReceive": "· आपको मिलता है",
   "manage_invitationCancelled": "निमंत्रण रद्द किया गया।",
@@ -17789,8 +18461,8 @@
   "league_goDown": "नीचे जाएँगी",
   "league_entryFeePerTeam": "हर टीम की एंट्री फ़ीस",
   "league_free": "मुफ़्त",
-  "league_activateYourGroupWalletTo": "एंट्री फ़ीस लेने के लिए अपना ग्रुप वॉलेट चालू करें।",
-  "league_invitedTeamsPayItTo": "आमंत्रित टीमें स्वीकार करने के लिए इसे कार्ड से आपके ग्रुप वॉलेट में भरती हैं। आपके अपने ग्रुप की टीमें भुगतान नहीं करतीं। सीज़न शुरू होने से पहले हटाई गई टीम को फ़ीस वापस मिलती है।",
+  "league_activateYourGroupWalletTo": "एंट्री फ़ीस लेने के लिए अपने ग्रुप के भुगतान सेट अप करें।",
+  "league_invitedTeamsPayItTo": "आमंत्रित टीमें स्वीकार करने के लिए इसे कार्ड से आपके ग्रुप को देती हैं। आपके अपने ग्रुप की टीमें भुगतान नहीं करतीं। सीज़न शुरू होने से पहले हटाई गई टीम को फ़ीस वापस मिलती है।",
   "league_mvpPoll": "MVP पोल",
   "league_afterEachResultAVote": "हर नतीजे के बाद, मैच MVP के लिए वोट। इससे आपको सुझाव मिलता है — चुनना और प्रकाशित करना फिर भी आपका काम है।",
   "league_whoVotes": "कौन वोट करेगा",
@@ -17817,7 +18489,7 @@
     }
   },
   "league_inThisLeague": "इस लीग में",
-  "league_entryFeePerInvitedTeam": "हर आमंत्रित टीम की एंट्री फ़ीस {value} — स्वीकार करने के लिए आपके ग्रुप वॉलेट में भरी जाती है।",
+  "league_entryFeePerInvitedTeam": "हर आमंत्रित टीम के लिए एंट्री फ़ीस {value} — स्वीकार करने के लिए आपके ग्रुप को दी जाती है।",
   "@league_entryFeePerInvitedTeam": {
     "placeholders": {
       "value": {
@@ -18832,9 +19504,9 @@
   "league_partner": "पार्टनर",
   "league_buySponsorSpots": "स्पॉन्सर स्पॉट खरीदें",
   "league_oneSpotOneSponsorOn": "एक स्पॉट = इस लीग सीज़न पर एक स्पॉन्सर (टाइटल स्पॉन्सर या पार्टनर)। SportPadi को कार्ड से भुगतान।",
-  "league_setUpYourGroupWallet": "पहले अपना ग्रुप वॉलेट सेट करें — इससे तय होता है कि आप किस मुद्रा में और कैसे भुगतान करेंगे।",
-  "league_setUpTheWallet": "वॉलेट सेट करें",
-  "league_sponsorSpotsArentOnSale": "आपके वॉलेट की मुद्रा में अभी स्पॉन्सर स्पॉट बिक्री पर नहीं हैं। जल्द ही फिर देखें।",
+  "league_setUpYourGroupWallet": "पहले अपने ग्रुप के भुगतान सेट अप करें — इससे तय होता है कि आप किस मुद्रा में और कैसे भुगतान करेंगे।",
+  "league_setUpTheWallet": "भुगतान सेट अप करें",
+  "league_sponsorSpotsArentOnSale": "स्पॉन्सर स्पॉट अभी आपके ग्रुप की मुद्रा में बिक्री पर नहीं हैं। जल्द फिर देखें।",
   "league_thisSeasonAlreadyHasThe": "इस सीज़न में पहले से अधिकतम स्पॉन्सर स्पॉट ({max}) हैं।",
   "@league_thisSeasonAlreadyHasThe": {
     "placeholders": {
@@ -18892,8 +19564,8 @@
   "league_everyPublishedFixtureAlreadyHas": "हर प्रकाशित मैच का पहले से टिकट है",
   "league_matchTickets": "मैच टिकट",
   "league_sellTickets": "टिकट बेचें",
-  "league_activateYourGroupWalletFirst": "पहले अपना ग्रुप वॉलेट चालू करें — इससे तय होता है कि टिकट किस मुद्रा में बिकेंगे।",
-  "league_openWallet": "वॉलेट खोलें",
+  "league_activateYourGroupWalletFirst": "पहले अपने ग्रुप के भुगतान सेट अप करें — इससे वह मुद्रा तय होती है जिसमें टिकट बिकते हैं।",
+  "league_openWallet": "भुगतान सेट अप करें",
   "league_eachFixtureGetsASpectator": "हर मैच को प्रकाशित होने पर एक दर्शक टिकट मिलता है — मैच पेज पर बिकता है, गेट पर स्कैन होता है। खिलाड़ियों को खेलने के लिए इसकी ज़रूरत नहीं।",
   "league_ticketName": "टिकट का नाम",
   "league_price": "कीमत ({currency})",
@@ -19267,8 +19939,8 @@
   "league_leaguesPlayingNow": "लीग — अभी चल रही हैं",
   "league_pastLeagueSeasons": "पिछले लीग सीज़न",
   "league_noNewPaymentYetIt": "अभी कोई नया भुगतान नहीं — इसमें एक मिनट लग सकता है।",
-  "league_setUpYourGroupWallet2": "पहले अपना ग्रुप वॉलेट सेट करें — इससे मुद्रा और भुगतान का तरीका तय होता है।",
-  "league_sponsorSpotsArentOnSale2": "आपके वॉलेट की मुद्रा में अभी स्पॉन्सर स्पॉट बिक्री पर नहीं हैं।",
+  "league_setUpYourGroupWallet2": "पहले अपने ग्रुप के भुगतान सेट अप करें — इससे मुद्रा और भुगतान का तरीका तय होता है।",
+  "league_sponsorSpotsArentOnSale2": "स्पॉन्सर स्पॉट अभी आपके ग्रुप की मुद्रा में बिक्री पर नहीं हैं।",
   "league_showATitleSponsorPresented2": "इस सीज़न में टाइटल स्पॉन्सर (“प्रस्तुतकर्ता”) और पार्टनर दिखाएँ — लीग पेज, वेबसाइट विजेट, तालिका इमेज और लीग पास पर। हर स्पॉन्सर SportPadi से खरीदा गया एक स्पॉन्सर स्पॉट लेता है। शुरू करने के लिए, अपने ग्रुप की ओर से स्पॉन्सरशिप शर्तें स्वीकार करें।",
   "league_theTitleSponsorShowsAs": "टाइटल स्पॉन्सर लीग पेज, वेबसाइट विजेट, तालिका इमेज और लीग पास पर “प्रस्तुतकर्ता” के रूप में दिखता है। पार्टनर लीग पेज पर दिखते हैं।",
   "league_sportPadiHasSuspendedThisLeagues2": "SportPadi ने इस लीग के स्पॉन्सर निलंबित कर दिए हैं: {suspended}। निलंबन हटने तक वे नहीं दिखेंगे — अगर आपको लगता है कि यह गलती है, तो support@sportpadi.com पर संपर्क करें।",

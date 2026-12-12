@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The SportPadi wordmark. The light-mode file has dark "sport" lettering,
 /// which disappears on a dark background — dark mode uses the variant with

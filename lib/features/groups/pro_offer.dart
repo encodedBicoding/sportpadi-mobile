@@ -5,7 +5,7 @@
 // Android only; on iPhone the group page's offer ad (ProOfferScreen) opens the
 // offer on the web in the in-app browser, signed in, and the owner accepts it
 // there.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:url_launcher/url_launcher.dart';

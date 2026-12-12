@@ -146,6 +146,7 @@ class TicketSale {
     this.refundFailReason,
     this.refundedMinor = 0,
     int? refundableMinor,
+    this.refundState,
   }) : _refundableMinor = refundableMinor;
   final String id;
   final String buyerName;
@@ -192,6 +193,11 @@ class TicketSale {
   final int refundedMinor;
   final int? _refundableMinor;
 
+  /// Where a refund of this payment stands (payments 1.4-R7): `requested` |
+  /// `sent` | `failed`, or null (none, an older server, or a value this build
+  /// doesn't know).
+  final String? refundState;
+
   /// What can still be refunded (the price less what's been refunded; the fee
   /// never is). Older servers don't send it — fall back to the whole price.
   int get refundableMinor =>
@@ -232,6 +238,12 @@ class TicketSale {
         refundFailReason: parseStr(j['refundFailReason']),
         refundedMinor: parseInt(j['refundedMinor']) ?? 0,
         refundableMinor: parseInt(j['refundableMinor']),
+        refundState: switch (j['refundState']) {
+          'requested' => 'requested',
+          'sent' => 'sent',
+          'failed' => 'failed',
+          _ => null,
+        },
       );
 }
 

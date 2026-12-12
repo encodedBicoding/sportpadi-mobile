@@ -1194,7 +1194,7 @@
     }
   },
   "event_eventCancelled": "Evento cancelado",
-  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{No se pudo procesar {count} reembolso: revisa el monedero.} other{No se pudieron procesar {count} reembolsos: revisa el monedero.}}",
+  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{No se pudo procesar {count} reembolso: revisa los pagos de entradas del grupo.} other{No se pudieron procesar {count} reembolsos: revisa los pagos de entradas del grupo.}}",
   "@event_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -3169,7 +3169,7 @@
   "group_manage": "Gestionar",
   "group_following": "Siguiendo",
   "group_followGroup": "Seguir grupo",
-  "group_unlockTheWalletToReceive": "Desbloquea el monedero para recibir pagos",
+  "group_unlockTheWalletToReceive": "Desbloquea los pagos de grupo para recibir dinero",
   "group_sellTicketsCollectDuesAnd": "Vende entradas, cobra cuotas y recibe el dinero directo en tu banco.",
   "group_rankingsRecords": "Rankings y récords",
   "group_membershipRequests": "Solicitudes de membresía",
@@ -3209,7 +3209,7 @@
   "group_actionNeededVerifyYourIdentity": "Acción necesaria: verifica tu identidad con Stripe",
   "group_actionNeededFinishStripeSetup": "Acción necesaria: termina la configuración de Stripe",
   "group_stripeIsReviewingYourDetails": "Stripe está revisando tus datos",
-  "group_collectWithdraw": "Cobrar y retirar",
+  "group_collectWithdraw": "Cobra y recibe tus pagos",
   "group_plan": "Plan",
   "group_upgradeUnlockMore": "Mejora y desbloquea más",
   "group_tickets": "Entradas",
@@ -3238,7 +3238,7 @@
     }
   },
   "group_pastEvents": "Eventos pasados",
-  "group_getPaidWithTheGroup": "Cobra con el monedero del grupo",
+  "group_getPaidWithTheGroup": "Cobra a través de tu grupo",
   "group_upgradeToAPaidPlan": "Pásate a un plan de pago para activar los pagos en tu grupo.",
   "group_maybeLater": "Quizás más tarde",
   "group_proceed": "Continuar",
@@ -3378,7 +3378,7 @@
   "group_confirm": "Confirmar",
   "group_yourFee": "Tu comisión",
   "group_howTheFeeWorks": "Cómo funciona la comisión",
-  "group_yourWalletComesFromA": "— tu monedero viene de un código promocional, y la comisión sigue tu plan {name}, no el código",
+  "group_yourWalletComesFromA": "— los pagos de tu grupo vienen de un código promocional, y la comisión sigue tu plan {name}, no el código",
   "@group_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -3481,7 +3481,7 @@
   "group_current": "actual",
   "group_planSportPadiKeeps": "SportPadi se queda con",
   "group_ofEachPayment": "de cada pago (",
-  "group_theFeeFollowsYourPlan": "). La comisión sigue tu plan, no el código promocional: cada pago la muestra y el extracto de tu monedero la suma cada mes.",
+  "group_theFeeFollowsYourPlan": "). La comisión sigue tu plan, no el código promocional: cada pago la muestra y tu extracto mensual la suma.",
   "group_yourCodes": "Tus códigos",
   "group_noPromoCodesActivatedYet": "Aún no hay códigos promocionales activados.",
   "group_active": "Activo",
@@ -3868,11 +3868,11 @@
   "group_rulesWhatTeamsShouldKnow": "Reglas y lo que deben saber los equipos",
   "group_formatSquadSizeKitKick": "Formato, tamaño de plantilla, uniforme, hora de inicio, política de reembolsos…",
   "group_entryFee": "Cuota de inscripción",
-  "group_activateYourGroupWalletTo": "Activa el monedero de tu grupo para cobrar una cuota de inscripción a los equipos invitados.",
-  "group_eachTeamPaysThisInto": "Cada equipo la paga a tu monedero al inscribirse.",
+  "group_activateYourGroupWalletTo": "Configura los pagos de tu grupo para cobrar una cuota de inscripción a los equipos invitados.",
+  "group_eachTeamPaysThisInto": "Cada equipo paga esto a tu grupo al inscribirse.",
   "group_eachInvitedTeamPays": "Cada equipo invitado paga",
   "group_theInvitedTeamPays": "El equipo invitado paga",
-  "group_thisIntoYourWalletAs": "{value} a tu monedero al aceptar.",
+  "group_thisIntoYourWalletAs": "{value} esto a tu grupo al aceptar.",
   "@group_thisIntoYourWalletAs": {
     "placeholders": {
       "value": {
@@ -3958,7 +3958,7 @@
   "group_gotACodeFromSportPadi": "¿Tienes un código de SportPadi? Aplícalo a este grupo.",
   "group_applying": "Aplicando…",
   "group_applyCode": "Aplicar código",
-  "group_onThePlanSportPadiKeeps": "En el plan {value}, SportPadi se queda con {value2} de cada pago ({value3}). La comisión sigue tu plan, no el código promocional: cada pago la muestra y el extracto de tu monedero la suma cada mes.",
+  "group_onThePlanSportPadiKeeps": "En el plan {value}, SportPadi se queda con {value2} de cada pago ({value3}). La comisión sigue tu plan, no el código promocional: cada pago la muestra y tu extracto mensual la suma.",
   "@group_onThePlanSportPadiKeeps": {
     "placeholders": {
       "value": {
@@ -4644,7 +4644,7 @@
   "group_sellTicketsForEvents": "Vende entradas para eventos",
   "group_chargeForEntryDuesOr": "Cobra la entrada, cuotas o pagos puntuales como una barbacoa.",
   "group_moneyLandsInYourBank": "El dinero llega a tu banco",
-  "group_paymentsCollectInYourGroup": "Los pagos se acumulan en el monedero del grupo y los retiras a tu banco.",
+  "group_paymentsCollectInYourGroup": "Los pagos se cobran para tu grupo y se pagan a tu banco.",
   "group_qrCheckIn": "Registro con QR",
   "group_everyPaidTicketGetsA": "Cada entrada pagada recibe un recibo QR que escaneas en la puerta.",
   "group_fullPaymentRecords": "Historial de pagos completo",
@@ -4753,6 +4753,7 @@
       }
     }
   },
+  "group_walletEarnings": "Ganancias",
   "team_teamLogoUpdated": "Logo del equipo actualizado",
   "team_couldNotUpdateLogo": "No se pudo actualizar el logo",
   "team_imageMustBeUnder5mb": "La imagen debe pesar menos de 5 MB",
@@ -5270,7 +5271,7 @@
     }
   },
   "tournament_tournamentCancelled": "Torneo cancelado",
-  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{No se pudo procesar {count} reembolso: revisa el monedero.} other{No se pudieron procesar {count} reembolsos: revisa el monedero.}}",
+  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{No se pudo procesar {count} reembolso: revisa los pagos de entradas del grupo.} other{No se pudieron procesar {count} reembolsos: revisa los pagos de entradas del grupo.}}",
   "@tournament_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -7272,7 +7273,7 @@
   "auth_whatGetsDeleted": "Qué se elimina",
   "auth_immediatelyYourNameUsernameProfile": "De inmediato: tu nombre, nombre de usuario, foto de perfil, biografía, fecha de nacimiento, correo electrónico, credenciales y sesiones de inicio, tarjetas de pago guardadas, membresías y seguimientos de grupos, intereses en eventos, tokens push y notificaciones. Se guarda una copia de recuperación durante 30 días por si la eliminación fue accidental: contacta con soporte dentro de ese plazo para restaurar tu cuenta. Pasados 30 días, la copia se destruye y la eliminación es permanente e irreversible.",
   "auth_whatIsKept": "Qué se conserva",
-  "auth_paymentAndAttendanceRecordsTicket": "Los registros de pagos y asistencia (compras de entradas, multas, retiros) son registros financieros que los grupos a los que pagaste están obligados a conservar; permanecen en las cuentas de esos grupos atribuidos a “Usuario eliminado”, sin nombre, usuario, foto ni correo asociados.",
+  "auth_paymentAndAttendanceRecordsTicket": "Los registros de pagos y asistencia (compras de entradas, multas, pagos) son registros financieros que los grupos a los que pagaste están obligados a conservar; permanecen en las cuentas de esos grupos atribuidos a “Usuario eliminado”, sin nombre, usuario, foto ni correo asociados.",
   "auth_couldNotSendResetLink": "No se pudo enviar el enlace de restablecimiento",
   "auth_aNewLinkIsOn": "Ya va en camino un nuevo enlace.",
   "auth_checkYourInbox": "Revisa tu bandeja de entrada",
@@ -7429,7 +7430,7 @@
   "auth_myTickets": "Mis entradas",
   "auth_myFines": "Mis multas",
   "auth_planBilling": "Plan y facturación",
-  "auth_wallet": "Monedero",
+  "auth_wallet": "Pagos del grupo",
   "auth_ticketSales": "Venta de entradas",
   "auth_promoCodes": "Códigos promocionales",
   "auth_sportPadiNowLivesInThe": "SportPadi ahora vive en la app",
@@ -12244,7 +12245,7 @@
   "inbox_ticketsPayments": "Entradas y pagos",
   "inbox_purchaseConfirmationsRefundsAndCheck": "Confirmaciones de compra, reembolsos y novedades de registro.",
   "inbox_groupAdminAlerts": "Alertas para admins de grupo",
-  "inbox_withdrawalApprovalsAndNewFollowers": "Aprobaciones de retiros y nuevos seguidores de los grupos que diriges.",
+  "inbox_withdrawalApprovalsAndNewFollowers": "Avisos de pagos y nuevos seguidores de los grupos que gestionas.",
   "inbox_openSettings": "Abrir Ajustes",
   "inbox_turnOnNotifications": "Activar notificaciones",
   "inbox_notNow": "Ahora no",
@@ -12564,9 +12565,9 @@
   "wallet_enterAnAmount": "Escribe un importe",
   "wallet_addAtLeastOneUser": "Añade al menos un usuario",
   "wallet_fines": "Multas",
-  "wallet_finesNeedTheWalletFeature": "Las multas necesitan la función de monedero",
+  "wallet_finesNeedTheWalletFeature": "Las multas necesitan la función de pagos de grupo",
   "wallet_upgradePlan": "Mejorar plan",
-  "wallet_finesAreCollectedIntoThe": "Las multas se cobran en el monedero del grupo, así que vienen con los planes que lo incluyen. Mejora el plan del grupo para emitir multas en la moneda de tu monedero.",
+  "wallet_finesAreCollectedIntoThe": "Las multas se cobran a través de los pagos de tu grupo, así que vienen con los planes que los incluyen. Mejora el plan del grupo para poner multas en la moneda de tu grupo.",
   "wallet_onlyGroupAdminsCanManage2": "Solo los admins del grupo pueden gestionar las multas.",
   "wallet_outstanding": "Pendiente",
   "wallet_nothingOwed": "No se debe nada",
@@ -12577,7 +12578,7 @@
   "wallet_pardon": "Perdonar",
   "wallet_fineName": "Nombre de la multa",
   "wallet_eGMissedMatchLate": "p. ej., Faltó al partido, Llegó tarde",
-  "wallet_amountWalletCurrency": "Importe (moneda del monedero)",
+  "wallet_amountWalletCurrency": "Importe (moneda del grupo)",
   "wallet_whoToFine": "A quién multar",
   "wallet_remove": "Quitar a {displayName}",
   "@wallet_remove": {
@@ -12676,7 +12677,7 @@
   "wallet_couldNotUpdateTicket": "No se pudo actualizar la entrada",
   "wallet_ticketDeleted": "Entrada eliminada",
   "wallet_couldNotDeleteTicket": "No se pudo eliminar la entrada",
-  "wallet_activateYourGroupWalletFirst": "Primero activa el monedero del grupo: define la moneda de las entradas.",
+  "wallet_activateYourGroupWalletFirst": "Configura primero los pagos de tu grupo: así se fija la moneda de las entradas.",
   "wallet_giveTheTicketATitle": "Ponle un título a la entrada",
   "wallet_enterAPriceGreaterThan": "Escribe un precio mayor que cero",
   "wallet_pickTheTournamentThisTicket": "Elige el torneo de esta entrada",
@@ -12711,7 +12712,7 @@
   "wallet_event": "Evento",
   "wallet_tournament": "Torneo",
   "wallet_nextCycleOnSale": "Próximo ciclo · a la venta",
-  "wallet_pausedNeedsGroupWallet": "En pausa · necesita el monedero del grupo",
+  "wallet_pausedNeedsGroupWallet": "En pausa · necesita pagos de grupo",
   "wallet_endedCycle": "Ciclo terminado",
   "wallet_hidden": "Oculta",
   "wallet_tickets": "Entradas",
@@ -12719,9 +12720,9 @@
   "wallet_active": "Activo",
   "wallet_sold3": "Vendidas",
   "wallet_newTicket": "Nueva entrada",
-  "wallet_activateYourWalletToSell": "Activa tu monedero para vender entradas",
-  "wallet_goToWallet": "Ir al monedero",
-  "wallet_ticketPricesUseYourWallets": "Los precios de las entradas usan la moneda de liquidación de tu monedero, así que necesitas un monedero antes de crear entradas.",
+  "wallet_activateYourWalletToSell": "Configura los pagos para vender entradas",
+  "wallet_goToWallet": "Configurar pagos",
+  "wallet_ticketPricesUseYourWallets": "Los precios de las entradas usan la moneda de pago de tu grupo, así que los pagos deben estar configurados antes de crear entradas.",
   "wallet_noTicketsYet": "Aún no hay entradas",
   "wallet_createAPaidTicketFor": "Crea una entrada de pago para un evento, cuotas o algo puntual como una barbacoa.",
   "wallet_createYourFirstTicket": "Crea tu primera entrada",
@@ -12740,7 +12741,7 @@
   "wallet_uploadAFlier": "Subir un cartel",
   "wallet_shownToPlayers169": "Se muestra a los jugadores · mejor en 16:9",
   "wallet_price": "Precio",
-  "wallet_ticketsAreSoldInYour": "Las entradas se venden en la moneda de tu monedero ({walletCurrency}).",
+  "wallet_ticketsAreSoldInYour": "Las entradas se venden en la moneda de tu grupo ({walletCurrency}).",
   "@wallet_ticketsAreSoldInYour": {
     "placeholders": {
       "walletCurrency": {
@@ -13070,7 +13071,7 @@
   "wallet_theFreePlanHasNo": "El plan Free no tiene facturación: puedes cambiarte a él cuando quieras.",
   "wallet_chooseABillingCycle": "Elige un ciclo de facturación",
   "wallet_secureCheckoutViaStripeCancel": "Pago seguro con Stripe · cancela cuando quieras",
-  "wallet_upgradeYourPlanToEnable": "Mejora tu plan para activar el monedero del grupo",
+  "wallet_upgradeYourPlanToEnable": "Mejora tu plan para activar los pagos de grupo",
   "wallet_enterABankAndAccount": "Primero escribe un banco y un número de cuenta",
   "wallet_accountVerified": "Cuenta verificada: {accountName}",
   "@wallet_accountVerified": {
@@ -13088,13 +13089,13 @@
   "wallet_selectABankAndEnter": "Selecciona un banco y escribe el número de cuenta",
   "wallet_enterTheOrganizersFirstAnd": "Escribe el nombre y apellido del organizador",
   "wallet_accountSavedFinishingSetupWith": "Cuenta guardada: terminando la configuración con el proveedor…",
-  "wallet_walletActivated": "¡Monedero activado! 🎉",
-  "wallet_couldNotActivateWallet": "No se pudo activar el monedero",
+  "wallet_walletActivated": "¡Los pagos están configurados! 🎉",
+  "wallet_couldNotActivateWallet": "No se pudieron configurar los pagos",
   "wallet_addPayoutAccount": "Añadir cuenta de cobro",
   "wallet_loadingCountries": "Cargando países…",
   "wallet_noCountriesEnabledYet": "Aún no hay países habilitados",
-  "wallet_noCountriesAreEnabledFor": "Aún no hay países habilitados para activar el monedero. Un admin de la plataforma puede habilitarlos en la consola de propietario.",
-  "wallet_whereThisGroupsMoneyIs": "A dónde se retira el dinero de este grupo. Los datos bancarios van directamente al proveedor de pagos; los ingresos se acumulan en tu monedero y los retiras desde aquí.",
+  "wallet_noCountriesAreEnabledFor": "Todavía no hay países habilitados para los pagos de grupo. Un admin de la plataforma puede habilitar países en la consola del propietario.",
+  "wallet_whereThisGroupsMoneyIs": "Adónde se paga el dinero de este grupo. Los datos bancarios van directamente al proveedor de pagos.",
   "wallet_payoutDetails": "Datos de cobro",
   "wallet_country": "País",
   "wallet_selectCountry": "Selecciona un país",
@@ -13121,7 +13122,7 @@
   "wallet_stateRegion": "Estado/Región",
   "wallet_postalCode": "Código postal",
   "wallet_wePreFillTheseInto": "Rellenamos estos datos en tu cuenta de Stripe para que los siguientes pasos sean cortos. Después de enviarlos, Stripe se encarga en dos partes: primero su formulario (aceptar las condiciones, añadir tu banco) y luego una verificación de identidad: un documento con foto y un selfie en vivo. Los cobros solo se activan cuando ambas partes están completas; la página de tu monedero muestra en qué punto estás. Los cobros van directamente a tu banco: SportPadi nunca retiene tus fondos.",
-  "wallet_activateWallet": "Activar monedero",
+  "wallet_activateWallet": "Configurar pagos",
   "wallet_createAccountContinue": "Crear cuenta y continuar",
   "wallet_onlyGroupAdminsCanReview": "Solo los admins del grupo pueden revisar los retiros",
   "wallet_approvedProcessingThePayout": "Aprobado: procesando el cobro.",
@@ -13182,7 +13183,7 @@
   "wallet_approved": "Aprobada",
   "wallet_rejected": "Rechazado",
   "wallet_by": "por",
-  "wallet_walletActivated2": "Monedero activado 🎉",
+  "wallet_walletActivated2": "Pagos configurados 🎉",
   "wallet_stripeStillNeedsTakingYou": "Stripe aún necesita {value}: te llevamos allí…",
   "@wallet_stripeStillNeedsTakingYou": {
     "placeholders": {
@@ -13208,8 +13209,8 @@
   "wallet_addAPrimaryCard": "Añade una tarjeta principal",
   "wallet_planRenewalsAreTakenFrom": "Las renovaciones del plan se cobran primero de este monedero, pero si alguna vez el saldo no alcanza, necesitamos una tarjeta de respaldo. Sin ella, si las renovaciones fallan repetidamente, el grupo pasa al nivel gratuito.",
   "wallet_loadingWallet": "Cargando monedero…",
-  "wallet_theWalletIsAPaid": "El monedero es una función de pago",
-  "wallet_yourGroupsCurrentPlanDoesnt": "El plan actual de tu grupo no incluye el monedero del grupo. Mejora a Basic o Pro para vender entradas y cobrar pagos.",
+  "wallet_theWalletIsAPaid": "Los pagos de grupo son una función de pago",
+  "wallet_yourGroupsCurrentPlanDoesnt": "El plan actual de tu grupo no incluye pagos de grupo. Pásate a Basic o Pro para vender entradas y cobrar pagos.",
   "wallet_seePlans": "Ver planes",
   "wallet_accountDetails": "Datos de la cuenta",
   "wallet_identityCheck": "Verificación de identidad",
@@ -13282,7 +13283,7 @@
   "wallet_checksAgainAutomatically": "Se vuelve a comprobar automáticamente",
   "wallet_orStartOverWithDifferent": "O empieza de nuevo con otros datos",
   "wallet_setUpPaymentCollection": "Configura el cobro de pagos",
-  "wallet_connectYourGroupsBankOnce": "Conecta el banco de tu grupo una sola vez. El dinero de las entradas se acumula en tu monedero, queda retenido un breve periodo para cubrir los reembolsos y lo retiras a ese banco. SportPadi cobra su comisión al pagar (la tarifa de tu plan más el procesamiento de tarjeta, que se muestra en cada pago).",
+  "wallet_connectYourGroupsBankOnce": "Conecta una vez el banco de tu grupo. El dinero de las entradas se guarda poco tiempo para cubrir los reembolsos y luego se paga a ese banco; SportPadi cobra su comisión en el pago (la tarifa de tu plan más el procesamiento de tarjeta, que se muestra en cada pago).",
   "wallet_connectBank": "Conectar banco",
   "wallet_testModeNoRealMoney": "Modo de prueba: no se mueve dinero real",
   "wallet_paymentsPaused": "Pagos en pausa",
@@ -13691,7 +13692,7 @@
   "wallet_manageSubscription": "Gestionar suscripción",
   "wallet_withApplePrices": "Con Apple, los precios",
   "wallet_prices": "Los precios",
-  "wallet_areSetAndBilledBy": "{value} los fija y factura Apple en la moneda del país de tu App Store, no en la moneda del monedero del grupo. Los planes se renuevan automáticamente hasta que los canceles. Puedes cancelar cuando quieras en los ajustes de suscripción de Apple; al cancelar se detiene la próxima renovación y el plan sigue activo hasta el final del periodo pagado.",
+  "wallet_areSetAndBilledBy": "{value} los fija y factura Apple en la moneda del país de tu App Store, no en la moneda del grupo. Los planes se renuevan automáticamente hasta que los canceles. Puedes cancelar cuando quieras en los ajustes de suscripción de Apple; al cancelar se detiene la próxima renovación y el plan sigue activo hasta el final del periodo pagado.",
   "@wallet_areSetAndBilledBy": {
     "placeholders": {
       "value": {
@@ -13942,8 +13943,8 @@
   "wallet_everythingIsSubmittedTheProvider": "Todo está enviado: el proveedor lo está revisando ahora.",
   "wallet_theProviderDeclinedThisAccount": "El proveedor rechazó esta cuenta. Contacta con soporte.",
   "wallet_withdrawalRequestedEveryGroupAdmin2": "Retiro solicitado: se avisó a todos los admins del grupo. El dinero queda bloqueado hasta que se apruebe o se rechace.",
-  "wallet_theWalletIsntEnabledFor": "El monedero no está activado para este grupo",
-  "wallet_ticketSalesAGroupBalance": "La venta de entradas, el saldo del grupo y los retiros a tu banco aún no están activados para este grupo.",
+  "wallet_theWalletIsntEnabledFor": "Los pagos no están activados para este grupo",
+  "wallet_ticketSalesAGroupBalance": "La venta de entradas y los pagos a tu banco aún no están activados para este grupo.",
   "wallet_connectBankOpensBrowser": "Conectar banco (abre el navegador)",
   "wallet_bankDetailsAreEnteredOn": "Los datos bancarios se introducen en un formulario web seguro. Vuelve aquí cuando termines.",
   "wallet_testModeNoRealMoney2": "🧪 Modo de prueba: no se mueve dinero real",
@@ -14349,7 +14350,7 @@
   "wallet_theGroupPaysTheFeesQ": "¿El grupo paga las comisiones?",
   "wallet_feesAreAddedOnTopOfYourPrice": "Las comisiones se suman a tu precio al pagar. Tú recibes el precio completo.",
   "wallet_buyersSeeAndPayExactly": "Los compradores ven y pagan exactamente tu precio. Las comisiones salen de lo que recibes.",
-  "wallet_yourWalletComesFromA": "— tu monedero viene de un código promocional, y la comisión sigue tu plan {name}, no el código",
+  "wallet_yourWalletComesFromA": "— los pagos de tu grupo vienen de un código promocional, y la comisión sigue tu plan {name}, no el código",
   "@wallet_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -14676,6 +14677,677 @@
       }
     }
   },
+  "wallet_heldByDispute": "Retenido por una disputa",
+  "wallet_heldByDisputeTip": "Un comprador disputó un pago con su banco. Este importe queda retenido hasta que se resuelva la disputa.",
+  "wallet_payoutsPausedUntil": "Los cobros están en pausa hasta {date} porque se cambió la cuenta de cobro.",
+  "@wallet_payoutsPausedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_withdrawalWithSportpadi": "{amount} está pendiente de revisión de SportPadi.",
+  "@wallet_withdrawalWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutsAreAutomatic": "SportPadi hace los cobros de este grupo automáticamente.",
+  "wallet_bankChangePending": "{name} pidió cambiar la cuenta de cobro a {bank} terminada en {last4}. Solo se aplica si otro admin lo confirma antes de {date}.",
+  "@wallet_bankChangePending": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeConfirm": "Confirmar",
+  "wallet_bankChangeReject": "Rechazar",
+  "wallet_bankChangePendingMine": "Tu cambio de cuenta de cobro está esperando que otro admin lo confirme. Hasta entonces, los cobros siguen yendo a la cuenta actual.",
+  "wallet_bankChangeApplied": "La nueva cuenta de cobro está confirmada.",
+  "wallet_bankChangeWasRejected": "Se rechazó el cambio. Los cobros siguen yendo a la cuenta actual.",
+  "wallet_payoutsUnavailable": "Los cobros no están disponibles por el momento: SportPadi lo está gestionando con el proveedor de pagos. No se descontó nada.",
+  "wallet_frozenCanStillWithdraw": "Este plan ya no incluye pagos, así que el grupo no puede vender, pero el dinero ya liberado se puede seguir cobrando.",
+  "wallet_bankChangeWarning": "Cambiar la cuenta de cobro cancela cualquier cobro pendiente, y se avisa a todos los admins.",
+  "wallet_bankChangeNeedsConfirm": "Guardado. Otro admin debe confirmar el cambio para que se aplique.",
+  "wallet_bankChangePendingHolder": "{name} pidió cambiar los datos del titular de la cuenta de cobro {bank} terminada en {last4}; la cuenta bancaria sigue siendo la misma. Solo se aplica si otro admin lo confirma antes de {date}.",
+  "@wallet_bankChangePendingHolder": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangePendingOther": "{name} pidió cambiar la cuenta de cobro. Solo puede confirmarlo un admin que ya lo era cuando se pidió y que lo es desde hace al menos 7 días.",
+  "@wallet_bankChangePendingOther": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeAccount": "Cuenta: {bank} terminada en {last4}",
+  "@wallet_bankChangeAccount": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeWhatChanges": "Qué cambia:",
+  "wallet_bankChangeChangedDestination": "Cuenta bancaria",
+  "wallet_bankChangeNameEntered": "Nombre escrito por el admin: {name}",
+  "@wallet_bankChangeNameEntered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBank": "Nombre en el banco: {name}",
+  "@wallet_bankChangeNameAtBank": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBankUnknown": "Nombre en el banco: no disponible",
+  "wallet_bankChangeNewEmail": "Nuevo correo de contacto: {email}",
+  "@wallet_bankChangeNewEmail": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameMismatch": "El nombre en el banco no coincide con el nombre escrito. Comprueba que esta cuenta es del grupo antes de que se confirme.",
+  "wallet_withdrawalNameMismatch": "El nombre en el banco no coincide con el nombre escrito para esta cuenta. Comprueba que es del grupo.",
+  "wallet_waitingForSportpadiReview": "Pendiente de revisión de SportPadi",
+  "wallet_waitingForSportpadiReviewLine": "SportPadi revisa este cobro antes de enviarlo. Mientras tanto, {value} queda reservado.",
+  "@wallet_waitingForSportpadiReviewLine": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_notApprovedBySportpadi": "No aprobado por SportPadi{note}",
+  "@wallet_notApprovedBySportpadi": {
+    "placeholders": {
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_cancelledBankChanged": "Cancelado: cambió la cuenta de cobro",
+  "wallet_cancelledNotProcessed": "Cancelado: no se pudo procesar. No se descontó nada.",
+  "wallet_approvedWaitingForSportpadi": "Aprobado: pendiente de revisión de SportPadi",
+  "wallet_payoutBeingChecked": "Se está comprobando el cobro al banco con el proveedor de pagos.",
+  "wallet_refundRequested": "Reembolso solicitado",
+  "wallet_refundRequestedLine": "Se solicitó un reembolso de {amount}. Suele llegar en un plazo de 10 días hábiles.",
+  "@wallet_refundRequestedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundSent": "Reembolso enviado",
+  "wallet_refundSentLine": "Se devolvieron {amount} al método de pago original.",
+  "@wallet_refundSentLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundFailed": "Reembolso fallido",
+  "wallet_refundFailedLine": "El reembolso de {amount} no se completó. El organizador ya está avisado y puede volver a intentarlo.",
+  "@wallet_refundFailedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundsHeading": "Reembolsos",
+  "wallet_paymentRefundedNoTicket": "No se emitió ninguna entrada por este pago: se te está reembolsando a tu método de pago original.",
+  "wallet_purchaseCancelledNoTicket": "Esta compra se canceló, así que no se emitió ninguna entrada. Si se te cobró, SportPadi se pondrá en contacto contigo.",
+  "wallet_paymentConfirmedNotIssued": "Pago confirmado. {notIssued, plural, one{{notIssued} entrada no se pudo emitir: SportPadi está reembolsando lo que se pagó por ella o se pondrá en contacto contigo.} other{{notIssued} entradas no se pudieron emitir: SportPadi está reembolsando lo que se pagó por ellas o se pondrá en contacto contigo.}}",
+  "@wallet_paymentConfirmedNotIssued": {
+    "placeholders": {
+      "notIssued": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_waitingForSportpadiCount": "{withSportpadi, plural, one{{withSportpadi} pendiente de revisión de SportPadi} other{{withSportpadi} pendientes de revisión de SportPadi}}",
+  "@wallet_waitingForSportpadiCount": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_withSportpadiShort": "{withSportpadi, plural, one{{withSportpadi} con SportPadi} other{{withSportpadi} con SportPadi}}",
+  "@wallet_withSportpadiShort": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_ofWhichWithSportpadi": "De esa cantidad, {amount} está pendiente de revisión de SportPadi.",
+  "@wallet_ofWhichWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_walletEarnings": "Ganancias",
+  "wallet_loadingWalletEarnings": "Cargando ganancias…",
+  "wallet_onlyGroupAdminsCanManage3Earnings": "Solo los admins del grupo pueden ver las ganancias del grupo",
+  "wallet_availableToWithdrawEarnings": "Se te debe — en tu próximo pago",
+  "wallet_availableToWithdraw2Earnings": "SE TE DEBE — EN TU PRÓXIMO PAGO",
+  "wallet_tipAvailableToWithdrawEarnings": "{count, plural, =0{Dinero de entradas que ya pasó la espera. SportPadi lo envía a tu banco en tu próximo pago.} other{Dinero de entradas que ya pasó la espera de {count} días. SportPadi lo envía a tu banco en tu próximo pago.}}",
+  "@wallet_tipAvailableToWithdrawEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_maturingEarnings": "En camino",
+  "wallet_maturingDHoldEarnings": "En camino (espera de {maturationDays} d)",
+  "@wallet_maturingDHoldEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_maturingDaysEarnings": "En camino ({maturationDays} días)",
+  "@wallet_maturingDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_recentRevenueMaturesOverDaysEarnings": "Los ingresos recientes están en camino durante {maturationDays} días para cubrir los reembolsos y luego se te deben en tu próximo pago.",
+  "@wallet_recentRevenueMaturesOverDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipMaturingEarnings": "{count, plural, =0{Ingresos recientes por entradas aún en la espera. Se guardan para cubrir los reembolsos y luego se te deben en tu próximo pago.} other{Ingresos recientes por entradas aún en la espera de {count} días. Se guardan para cubrir los reembolsos y luego se te deben en tu próximo pago.}}",
+  "@wallet_tipMaturingEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_settledToBankEarnings": "Pagado",
+  "wallet_settledToYourBankEarnings": "Pagado a tu banco",
+  "wallet_tipSettledToBankEarnings": "Todo lo que SportPadi ya ha pagado a tu banco.",
+  "wallet_withdrawalsEarnings": "Pagos",
+  "wallet_withdrawalRequestsEarnings": "Pagos",
+  "wallet_loadingWithdrawalsEarnings": "Cargando pagos…",
+  "wallet_noWithdrawalsYetEarnings": "Todavía no hay pagos",
+  "wallet_noWithdrawalsYet2Earnings": "Todavía no hay pagos.",
+  "wallet_onlyGroupAdminsCanReviewEarnings": "Solo los admins del grupo pueden ver los pagos",
+  "wallet_requestsToPayTheWalletEarnings": "Aquí aparecen los pagos de SportPadi a tu banco, con lo que cubrió cada uno.",
+  "wallet_whoRequestedWhoApprovedOrEarnings": "Lo que cubrió cada pago, la comisión descontada y cuándo llegó al banco.",
+  "wallet_everyRequestWillShowUpEarnings": "Cada pago aparecerá aquí con lo que cubrió y cuándo llegó al banco.",
+  "wallet_tipWithdrawalRequestsEarnings": "El registro de pagos. SportPadi paga lo que se debe cada día de pago; cada pago registra lo que cubrió, la comisión de transferencia descontada y cuándo lo recibió el banco.",
+  "wallet_tipActivityEarnings": "Cada movimiento de tus ganancias: abonos por entradas, reembolsos, comisiones y pagos; el registro completo.",
+  "wallet_tipSettlementAccountEarnings": "La cuenta bancaria a la que SportPadi envía tus pagos. Hay exactamente una por grupo; cambiarla repite la verificación de {provider} y pausa los pagos al menos 72 horas.",
+  "@wallet_tipSettlementAccountEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipTestModeEarnings": "Este grupo está conectado en el modo de prueba de {provider}: los cobros y los pagos son simulados y no se mueve dinero real.",
+  "@wallet_tipTestModeEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_connectAPayoutEnabledBankEarnings": "Añade tus datos bancarios para cobrar.",
+  "wallet_ticketRevenueCollectsInYourEarnings": "Los ingresos por entradas cuentan para tus ganancias al precio completo que fijas: los compradores pagan las comisiones aparte, y los costos de tarjeta salen de esas comisiones, nunca de lo que has ganado. SportPadi te los paga en tu banco el día de pago.",
+  "wallet_ticketRevenueCollectsInYour2Earnings": "Los ingresos por entradas cuentan para tus ganancias al precio completo que fijas: los compradores pagan las comisiones aparte, y los costos de tarjeta salen de esas comisiones, nunca de lo que has ganado.{value}",
+  "@wallet_ticketRevenueCollectsInYour2Earnings": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_yourGroupsPlanHasEndedEarnings": "El plan de tu grupo terminó, así que está en el plan gratuito y los nuevos pagos de entradas y multas están en pausa. Lo que ya has ganado se sigue pagando a tu banco y tus registros están a salvo: reanuda el plan para volver a cobrar.",
+  "wallet_newPaymentsAndWithdrawalsAreEarnings": "Los nuevos cobros y pagos están en pausa para este grupo. Todo lo ya pagado está en tu banco y tus registros están a salvo. Desliza hacia abajo para actualizar; si sigue en pausa, contacta con soporte.",
+  "wallet_liveSalesAndWithdrawalsAreEarnings": "Activo: las ventas y los pagos están en marcha.",
+  "wallet_pausedRecordsStayVisibleSalesEarnings": "En pausa: los registros siguen visibles; las ventas y los pagos están en pausa.",
+  "wallet_planRenewalsAreTakenFromEarnings": "Las renovaciones del plan se pagan primero con lo que ha ganado el grupo, pero si alguna vez no alcanza, necesitamos una tarjeta de respaldo. Sin ella, las renovaciones fallidas repetidas pasan el grupo al nivel gratuito.",
+  "wallet_walletDebitedEarnings": "Pago preparado",
+  "wallet_earningsNextPayout": "Próximo pago: {date} · {amount}",
+  "@wallet_earningsNextPayout": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsInReview": "Esperando la revisión de SportPadi",
+  "wallet_earningsDelayed": "Retrasado: SportPadi se está ocupando",
+  "wallet_earningsOnHold": "En pausa: {reason}",
+  "@wallet_earningsOnHold": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsOnHoldBySportPadi": "SportPadi ha pausado los pagos de este grupo.",
+  "wallet_earningsBankProblem": "No pudimos pagar a tu cuenta bancaria",
+  "wallet_earningsDetailsAreRight": "Estos datos son correctos",
+  "wallet_earningsCarried": "Se te deben {amount}: se envían cuando lleguen a {minimum}, o tras 30 días sin nada nuevo",
+  "@wallet_earningsCarried": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRefundsSinceLastPayout": "Reembolsos desde tu último pago: {amount}",
+  "@wallet_earningsRefundsSinceLastPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRunPaused": "Los pagos automáticos están en pausa",
+  "wallet_earningsNextPayoutNothingDue": "Próximo pago: {date} · todavía no se te debe nada",
+  "@wallet_earningsNextPayoutNothingDue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsAutomaticNote": "SportPadi paga lo que se te debe a tu banco cada día de pago: no hay nada que solicitar.",
+  "wallet_earningsInDebt": "Los reembolsos y las comisiones superan lo que has ganado, así que todavía no se te debe nada. Las nuevas ventas cubren primero la diferencia.",
+  "wallet_earningsOpenPayoutRef": "Pago {reference}",
+  "@wallet_earningsOpenPayoutRef": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsBankProblemHelp": "El banco devolvió el último pago. Si la cuenta de cobro de abajo es correcta, confírmalo y SportPadi revisará el pago antes de enviarlo de nuevo. Si es incorrecta, cambia la cuenta.",
+  "wallet_earningsConfirmTitle": "¿Son correctos los datos de la cuenta de cobro?",
+  "wallet_earningsConfirmBody": "Confirma solo si {bank} terminada en {last4} es la cuenta del grupo y el nombre en el banco es correcto. SportPadi revisa el pago antes de enviarlo de nuevo.",
+  "@wallet_earningsConfirmBody": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsConfirmDone": "Gracias: SportPadi revisará el pago antes de enviarlo de nuevo.",
+  "wallet_earningsConfirmNothing": "No había ningún problema bancario que confirmar: esta página muestra ahora cómo están las cosas.",
+  "wallet_payoutOutcomePaid": "Pagado",
+  "wallet_payoutOutcomeSending": "Enviándose",
+  "wallet_payoutOutcomeConfirming": "Confirmando con el banco",
+  "wallet_payoutOutcomeFailed": "Falló en el banco",
+  "wallet_payoutOutcomePartlyFailed": "Falló en parte en el banco",
+  "wallet_payoutOutcomeCancelled": "Cancelado",
+  "wallet_payoutOutcomeWaiting": "En espera",
+  "wallet_payoutWaitFreeze": "En pausa tras un cambio de cuenta de cobro",
+  "wallet_payoutWaitOwnerHold": "En pausa por SportPadi",
+  "wallet_payoutWaitAccount": "Esperando tus datos bancarios",
+  "wallet_payoutWaitNone": "Preparándose para el envío",
+  "wallet_payoutCancelBankChange": "Cancelado porque se cambió la cuenta de cobro. El dinero se te sigue debiendo.",
+  "wallet_payoutCancelNothingDue": "Cancelado: no se debía nada cuando llegó el momento de enviarlo.",
+  "wallet_payoutCancelBelowMinimum": "No enviado: se debía menos del pago mínimo. El dinero se te sigue debiendo.",
+  "wallet_payoutCancelOwnerRejected": "SportPadi no lo aprobó. Los pagos están en pausa; la página Ganancias explica por qué.",
+  "wallet_payoutCancelPilotUndone": "Cancelado: SportPadi dejó de pagar a este grupo automáticamente. El dinero se te sigue debiendo.",
+  "wallet_payoutAmountLine": "Importe {amount} · comisión {fee} · a tu banco {net}",
+  "@wallet_payoutAmountLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "fee": {
+        "type": "Object"
+      },
+      "net": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountOnly": "Importe {amount}: la comisión y lo que llega a tu banco se conocen cuando se envía",
+  "@wallet_payoutAmountOnly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountNotYet": "El importe se fija cuando se envía el pago",
+  "wallet_payoutTo": "A {bank} terminada en {last4}",
+  "@wallet_payoutTo": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutWhen": "{date}, {time} hora de Lagos",
+  "@wallet_appPayoutWhen": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutPreparedAt": "Preparado el {date}, {time}",
+  "@wallet_appPayoutPreparedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutSentAt": "Entregado al banco el {date}, {time}",
+  "@wallet_appPayoutSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appCouldNotLoadThisPage": "No se pudo cargar esta página.",
+  "wallet_appCouldNotLoadPayouts": "No se pudieron cargar los pagos.",
+  "wallet_payoutTransferCount": "{count, plural, =0{Sin transferencias} one{{count} transferencia} other{{count} transferencias}}",
+  "@wallet_payoutTransferCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_payoutStatementOpen": "Qué cubrió",
+  "wallet_payoutStatementTitle": "Pago {reference}",
+  "@wallet_payoutStatementTitle": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutStatementEmpty": "Todavía no hay líneas registradas para este pago.",
+  "wallet_payoutItemBroughtForward": "Arrastrado",
+  "wallet_payoutItemSale": "Venta",
+  "wallet_payoutItemRefund": "Reembolso",
+  "wallet_payoutItemReturned": "Devuelto por el banco",
+  "wallet_payoutItemOther": "Otro",
+  "wallet_payoutItemDisputeHeld": "Retenido por una disputa",
+  "wallet_payoutItemTransferFee": "Comisión de transferencia",
+  "wallet_payoutItemSetOff": "Compensación",
+  "wallet_payoutItemRetention": "Retención",
+  "wallet_payoutItemTax": "Impuesto",
+  "wallet_payoutTotalAmount": "Importe del pago",
+  "wallet_payoutTotalFee": "Comisión de transferencia",
+  "wallet_payoutTotalNet": "A tu banco",
+  "wallet_payoutTransfersHeading": "Transferencias",
+  "wallet_payoutsShowOlder": "Ver pagos anteriores",
+  "wallet_payoutCouldNotLoad": "No se pudo cargar este pago. Inténtalo de nuevo.",
+  "wallet_ticketSupportLine": "¿Preguntas sobre este pago o necesitas un reembolso? Escribe a SportPadi a {email}.",
+  "@wallet_ticketSupportLine": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundButton": "Pedir un reembolso",
+  "wallet_askRefundTitle": "Pedir un reembolso a SportPadi",
+  "wallet_askRefundIntro": "SportPadi vendió esta entrada, así que SportPadi decide los reembolsos. El organizador puede añadir antes un comentario.",
+  "wallet_askRefundClock": "SportPadi responde antes de que termine el 3.er día hábil (de lunes a viernes) después del día en que lo pides.",
+  "wallet_askRefundReasonLabel": "¿Por qué pides un reembolso?",
+  "wallet_askRefundReasonTooShort": "Escribe al menos 10 caracteres.",
+  "wallet_askRefundPrivacy": "El organizador verá tu nombre y tu motivo. No incluyas datos bancarios ni números de teléfono: un reembolso siempre vuelve a la tarjeta o cuenta con la que pagaste.",
+  "wallet_askRefundSend": "Enviar solicitud",
+  "wallet_askRefundSent": "Tu solicitud se envió. SportPadi responderá antes de que termine el {due}.",
+  "@wallet_askRefundSent": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundHeading": "Solicitud de reembolso",
+  "wallet_askRefundStatusOpen": "SportPadi responderá antes de que termine el {due}.",
+  "@wallet_askRefundStatusOpen": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusOpenShort": "Reembolso pedido · respuesta antes de que termine el {due}",
+  "@wallet_askRefundStatusOpenShort": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusRefunded": "SportPadi aceptó reembolsar {amount}.",
+  "@wallet_askRefundStatusRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusPartly": "SportPadi aceptó reembolsar parte de este pago: {amount}.",
+  "@wallet_askRefundStatusPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusDeclined": "SportPadi decidió no reembolsar este pago.",
+  "wallet_askRefundStatusWithdrawn": "Cancelaste tu solicitud de reembolso.",
+  "wallet_askRefundStatusClosed": "Este pago se reembolsó de otra forma, así que la solicitud se cerró.",
+  "wallet_askRefundDecidedShort": "Solicitud de reembolso resuelta",
+  "wallet_askRefundMessage": "Mensaje de SportPadi: {message}",
+  "@wallet_askRefundMessage": {
+    "placeholders": {
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundYourReason": "Tu motivo: {reason}",
+  "@wallet_askRefundYourReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundCancel": "Cancelar mi solicitud",
+  "wallet_askRefundCancelConfirm": "¿Cancelar tu solicitud de reembolso? SportPadi dejará de revisarla.",
+  "wallet_askRefundCancelled": "Se canceló tu solicitud de reembolso.",
+  "wallet_askRefundKeep": "Mantenerla",
+  "wallet_refundRequestsTitle": "Solicitudes de reembolso",
+  "wallet_refundRequestsIntro": "Quienes compran tus entradas pueden pedir un reembolso a SportPadi. SportPadi decide; tú puedes añadir antes un comentario para SportPadi.",
+  "wallet_refundRequestsOpenTab": "Abiertas",
+  "wallet_refundRequestsDecidedTab": "Resueltas (30 días)",
+  "wallet_refundRequestsLoading": "Cargando solicitudes de reembolso…",
+  "wallet_refundRequestsEmptyOpen": "No hay solicitudes de reembolso abiertas.",
+  "wallet_refundRequestsEmptyDecided": "No se resolvió ninguna solicitud en los últimos 30 días.",
+  "wallet_refundRequestsOnlyAdmins": "Solo los admins del grupo pueden ver las solicitudes de reembolso.",
+  "wallet_refundRequestsLinkSub": "{count, plural, =0{Ninguna abierta} one{{count} abierta} other{{count} abiertas}}",
+  "@wallet_refundRequestsLinkSub": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_refundRequestsDue": "SportPadi responde antes de que termine el {due}",
+  "@wallet_refundRequestsDue": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_refundRequestsBuyer": "De {name}",
+  "@wallet_refundRequestsBuyer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsRefundable": "Reembolsable: {amount}",
+  "@wallet_refundRequestsRefundable": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsReason": "Motivo: «{reason}»",
+  "@wallet_refundRequestsReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsMaskedNote": "Los números de teléfono y correos de un motivo se ocultan.",
+  "wallet_refundRequestsCommentLabel": "Tu comentario para SportPadi",
+  "wallet_refundRequestsCommentHint": "SportPadi lo lee; el comprador no.",
+  "wallet_refundRequestsRecommendRefund": "Recomendar un reembolso",
+  "wallet_refundRequestsRecommendNoRefund": "Recomendar no reembolsar",
+  "wallet_refundRequestsRecommendNone": "Sin recomendación",
+  "wallet_refundRequestsSendComment": "Enviar comentario",
+  "wallet_refundRequestsCommentSent": "Comentario enviado a SportPadi.",
+  "wallet_refundRequestsCommentOnFile": "Comentario de tu grupo: «{comment}»",
+  "@wallet_refundRequestsCommentOnFile": {
+    "placeholders": {
+      "comment": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionRefunded": "SportPadi decidió reembolsar {amount}.",
+  "@wallet_refundRequestsDecisionRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionPartly": "SportPadi decidió reembolsar una parte: {amount}.",
+  "@wallet_refundRequestsDecisionPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionDeclined": "SportPadi decidió no reembolsarlo.",
+  "wallet_refundRequestsDecisionWithdrawn": "El comprador canceló la solicitud.",
+  "wallet_refundRequestsDecisionClosed": "Cerrada: el pago se reembolsó de otra forma.",
+  "wallet_refundRequestsDecidedOn": "Resuelta el {at}",
+  "@wallet_refundRequestsDecidedOn": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_payoutLineDate": "{at}",
+  "@wallet_payoutLineDate": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_earningsHeroDue": "Se te debe",
+  "wallet_earningsHeroCarried": "Ganado: se envía cuando llegue a {minimum}",
+  "@wallet_earningsHeroCarried": {
+    "placeholders": {
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsHeroOnHold": "En pausa",
   "game_gameCompleted": "Partido terminado",
   "game_deleted": "Eliminado",
   "game_updated": "Actualizado",
@@ -17060,9 +17732,9 @@
   "manage_rulesWhatTeamsShouldKnow": "Reglas y lo que deben saber los equipos (opcional)",
   "manage_formatSquadSizeKitKick": "Formato, tamaño de plantilla, uniforme, hora de inicio, política de reembolsos…",
   "manage_entryFee": "Cuota de inscripción",
-  "manage_optionalEachTeamPaysThis": "Opcional. Cada equipo paga esto al monedero de tu grupo al inscribirse.",
-  "manage_optionalEachInvitedTeamPays": "Opcional. Cada equipo invitado paga esto al monedero de tu grupo al aceptar.",
-  "manage_optionalTheInvitedTeamPays": "Opcional. El equipo invitado paga esto al monedero de tu grupo al aceptar.",
+  "manage_optionalEachTeamPaysThis": "Opcional. Cada equipo paga esto a tu grupo al inscribirse.",
+  "manage_optionalEachInvitedTeamPays": "Opcional. Cada equipo invitado paga esto a tu grupo al aceptar.",
+  "manage_optionalTheInvitedTeamPays": "Opcional. El equipo invitado paga esto a tu grupo al aceptar.",
   "manage_creating": "Creando…",
   "manage_team2": "Equipo",
   "manage_player": "Jugador",
@@ -17107,8 +17779,8 @@
     }
   },
   "manage_fines": "Multas",
-  "manage_finesNeedTheWalletFeature": "Las multas necesitan la función de monedero",
-  "manage_finesAreCollectedIntoThe": "Las multas se cobran en el monedero del grupo, así que vienen con los planes que lo incluyen.",
+  "manage_finesNeedTheWalletFeature": "Las multas necesitan la función de pagos de grupo",
+  "manage_finesAreCollectedIntoThe": "Las multas se cobran a través de los pagos de tu grupo, así que vienen con los planes que los incluyen.",
   "manage_outstanding": "Pendiente",
   "manage_nothingOwed": "Nada pendiente",
   "manage_unpaid": "Sin pagar",
@@ -17126,7 +17798,7 @@
   "manage_pickAtLeastOnePerson": "Elige al menos una persona a la que multar.",
   "manage_fineName": "Nombre de la multa",
   "manage_eGMissedMatchLate": "p. ej., Faltó al partido, Llegó tarde",
-  "manage_amountWalletCurrency": "Importe (moneda del monedero)",
+  "manage_amountWalletCurrency": "Importe (moneda del grupo)",
   "manage_whoToFine": "A quién multar{value}",
   "@manage_whoToFine": {
     "placeholders": {
@@ -17156,9 +17828,9 @@
   "manage_hidden": "Oculta",
   "manage_sold": "Vendidas",
   "manage_newTicket": "Nueva entrada",
-  "manage_activateYourWalletToSell": "Activa tu monedero para vender entradas",
-  "manage_ticketPricesUseYourWallets": "Los precios de las entradas usan la moneda de liquidación de tu monedero, así que necesitas un monedero antes de crear entradas.",
-  "manage_goToWallet": "Ir al monedero",
+  "manage_activateYourWalletToSell": "Configura los pagos para vender entradas",
+  "manage_ticketPricesUseYourWallets": "Los precios de las entradas usan la moneda de pago de tu grupo, así que los pagos deben estar configurados antes de crear entradas.",
+  "manage_goToWallet": "Configurar pagos",
   "manage_noTicketsYet": "Aún no hay entradas",
   "manage_createAPaidTicketFor": "Crea una entrada de pago para un evento, cuotas o algo puntual como una barbacoa.",
   "manage_yourTickets": "Tus entradas",
@@ -17371,7 +18043,7 @@
   "manage_whatsThisTicketFor": "¿Para qué es esta entrada?",
   "manage_flierOptional": "Cartel (opcional)",
   "manage_price": "Precio",
-  "manage_ticketsAreSoldInYour": "Las entradas se venden en la moneda de tu monedero ({currency}).",
+  "manage_ticketsAreSoldInYour": "Las entradas se venden en la moneda de tu grupo ({currency}).",
   "@manage_ticketsAreSoldInYour": {
     "placeholders": {
       "currency": {
@@ -17441,8 +18113,8 @@
   "manage_uploadAFlier": "Subir un cartel",
   "manage_shownToPlayers169": "Se muestra a los jugadores · mejor en 16:9",
   "manage_thisPriceIsTooLow": "Este precio es demasiado bajo: las comisiones se llevarían más de la mitad. Sube el precio.",
-  "manage_yourGroupPaysTheFees": "Tu grupo paga las comisiones, así que salen de lo que recibes. Cámbialo en Monedero.",
-  "manage_buyersPayTheFeesOn": "Los compradores pagan las comisiones además de tu precio. Elige quién paga en Monedero.",
+  "manage_yourGroupPaysTheFees": "Tu grupo paga las comisiones, así que salen de lo que recibes. Cámbialo en el ajuste de comisiones del grupo.",
+  "manage_buyersPayTheFeesOn": "Los compradores pagan las comisiones además de tu precio. Elige quién paga en el ajuste de comisiones del grupo.",
   "manage_buyersPay": "Los compradores pagan",
   "manage_youReceive": "· recibes",
   "manage_invitationCancelled": "Invitación cancelada.",
@@ -17789,8 +18461,8 @@
   "league_goDown": "Descienden",
   "league_entryFeePerTeam": "Cuota de inscripción por equipo",
   "league_free": "Gratis",
-  "league_activateYourGroupWalletTo": "Activa el monedero de tu grupo para cobrar una cuota de inscripción.",
-  "league_invitedTeamsPayItTo": "Los equipos invitados la pagan con tarjeta para aceptar, al monedero de tu grupo. Los equipos de tu propio grupo no pagan. Si quitas un equipo antes de que empiece la temporada, se le devuelve la cuota.",
+  "league_activateYourGroupWalletTo": "Configura los pagos de tu grupo para cobrar una cuota de inscripción.",
+  "league_invitedTeamsPayItTo": "Los equipos invitados la pagan con tarjeta para aceptar, a tu grupo. Los equipos de tu propio grupo no pagan. Si quitas un equipo antes de que empiece la temporada, se le devuelve la cuota.",
   "league_mvpPoll": "Votación del MVP",
   "league_afterEachResultAVote": "Después de cada resultado, una votación del MVP del partido. Alimenta tu recomendación; tú sigues eligiendo y publicando.",
   "league_whoVotes": "Quién vota",
@@ -17817,7 +18489,7 @@
     }
   },
   "league_inThisLeague": "En esta liga",
-  "league_entryFeePerInvitedTeam": "Cuota de inscripción de {value} por equipo invitado: se paga al aceptar, al monedero de tu grupo.",
+  "league_entryFeePerInvitedTeam": "Cuota de inscripción de {value} por equipo invitado: se paga a tu grupo para aceptar.",
   "@league_entryFeePerInvitedTeam": {
     "placeholders": {
       "value": {
@@ -18832,9 +19504,9 @@
   "league_partner": "Socio",
   "league_buySponsorSpots": "Comprar espacios de patrocinio",
   "league_oneSpotOneSponsorOn": "Un espacio = un patrocinador en esta temporada de la liga (principal o socio). Se paga a SportPadi con tarjeta.",
-  "league_setUpYourGroupWallet": "Primero configura el monedero de tu grupo: define la moneda en la que pagas y cómo pagas.",
-  "league_setUpTheWallet": "Configurar el monedero",
-  "league_sponsorSpotsArentOnSale": "Los espacios de patrocinio aún no están a la venta en la moneda de tu monedero. Vuelve pronto.",
+  "league_setUpYourGroupWallet": "Configura primero los pagos de tu grupo: así se fija la moneda en la que pagas y cómo pagas.",
+  "league_setUpTheWallet": "Configurar pagos",
+  "league_sponsorSpotsArentOnSale": "Los espacios de patrocinio aún no están a la venta en la moneda de tu grupo. Vuelve pronto.",
   "league_thisSeasonAlreadyHasThe": "Esta temporada ya tiene el máximo de espacios de patrocinio posibles ({max}).",
   "@league_thisSeasonAlreadyHasThe": {
     "placeholders": {
@@ -18892,8 +19564,8 @@
   "league_everyPublishedFixtureAlreadyHas": "Todos los partidos publicados ya tienen entrada",
   "league_matchTickets": "Entradas de partido",
   "league_sellTickets": "Vender entradas",
-  "league_activateYourGroupWalletFirst": "Primero activa el monedero de tu grupo: define la moneda en la que se venden las entradas.",
-  "league_openWallet": "Abrir monedero",
+  "league_activateYourGroupWalletFirst": "Configura primero los pagos de tu grupo: así se fija la moneda en la que se venden las entradas.",
+  "league_openWallet": "Configurar pagos",
   "league_eachFixtureGetsASpectator": "Cada partido recibe una entrada para espectadores al publicarse: se vende en la página del partido y se escanea en la entrada. Los jugadores no la necesitan para jugar.",
   "league_ticketName": "Nombre de la entrada",
   "league_price": "Precio ({currency})",
@@ -19267,8 +19939,8 @@
   "league_leaguesPlayingNow": "Ligas: en juego ahora",
   "league_pastLeagueSeasons": "Temporadas de liga anteriores",
   "league_noNewPaymentYetIt": "Aún no hay un pago nuevo: puede tardar un minuto.",
-  "league_setUpYourGroupWallet2": "Primero configura el monedero de tu grupo: define la moneda y cómo pagas.",
-  "league_sponsorSpotsArentOnSale2": "Los espacios de patrocinio aún no están a la venta en la moneda de tu monedero.",
+  "league_setUpYourGroupWallet2": "Configura primero los pagos de tu grupo: así se fija la moneda y cómo pagas.",
+  "league_sponsorSpotsArentOnSale2": "Los espacios de patrocinio aún no están a la venta en la moneda de tu grupo.",
   "league_showATitleSponsorPresented2": "Muestra un patrocinador principal (“presentada por”) y socios en esta temporada: en la página de la liga, el widget web, la imagen de la tabla y los pases de liga. Cada patrocinador ocupa un espacio de patrocinio comprado a SportPadi. Para empezar, acepta los Términos de patrocinio para tu grupo.",
   "league_theTitleSponsorShowsAs": "El patrocinador principal aparece como “presentada por” en la página de la liga, el widget web, la imagen de la tabla y los pases de liga. Los socios aparecen en la página de la liga.",
   "league_sportPadiHasSuspendedThisLeagues2": "SportPadi suspendió los patrocinadores de esta liga: {suspended}. No se mostrarán hasta que se levante la suspensión; escribe a support@sportpadi.com si crees que es un error.",

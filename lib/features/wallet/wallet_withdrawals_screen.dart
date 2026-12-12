@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 
@@ -8,6 +8,7 @@ import 'package:sportpadi_mobile/data/payments/payment_models.dart'
 import 'package:sportpadi_mobile/data/wallet/wallet_models.dart';
 import 'package:sportpadi_mobile/data/wallet/wallet_repository.dart';
 import 'package:sportpadi_mobile/features/groups/groups_providers.dart';
+import 'package:sportpadi_mobile/features/wallet/earnings_payouts.dart';
 import 'package:sportpadi_mobile/features/wallet/wallet_tips.dart';
 import 'package:sportpadi_mobile/shared/format/formatters.dart';
 import 'package:sportpadi_mobile/shared/widgets/async_view.dart';
@@ -77,10 +78,16 @@ class _WalletWithdrawalsScreenState
       builder: (ctx) {
         final c = TextEditingController();
         return AlertDialog(
-          title: Text(approve ? l10n.wallet_approveWithdrawal : l10n.wallet_rejectWithdrawal),
+          title: Text(approve
+              ? l10n.wallet_approveWithdrawal
+              : l10n.wallet_rejectWithdrawal),
           content: Column(mainAxisSize: MainAxisSize.min, children: [
             Text(
-              l10n.wallet_toTheGroupsBank(formatMoney(w.amount, w.currency, w.currencyExponent), (w.requestedBy != null ? ', requested by ${w.requestedBy!.name}' : '')),
+              l10n.wallet_toTheGroupsBank(
+                  formatMoney(w.amount, w.currency, w.currencyExponent),
+                  (w.requestedBy != null
+                      ? ', requested by ${w.requestedBy!.name}'
+                      : '')),
             ),
             const SizedBox(height: 12),
             TextField(
@@ -106,8 +113,14 @@ class _WalletWithdrawalsScreenState
     try {
       final repo = ref.read(walletRepositoryProvider);
       if (approve) {
-        await repo.approve(widget.groupId, w.id, note: note);
-        _snack(l10n.wallet_approvedProcessingThePayout);
+        final res = await repo.approve(widget.groupId, w.id, note: note);
+        // Still waiting for SportPadi's review (payments 1.13): approved by
+        // the group, not sent yet — say so instead of "processing the payout".
+        _snack(res != null &&
+                res.ownerReview == 'pending' &&
+                res.status == 'pending_approval'
+            ? l10n.wallet_approvedWaitingForSportpadi
+            : l10n.wallet_approvedProcessingThePayout);
       } else {
         await repo.reject(widget.groupId, w.id, note: note);
         _snack(l10n.wallet_withdrawalRejected);
@@ -122,10 +135,36 @@ class _WalletWithdrawalsScreenState
 
   @override
   Widget build(BuildContext context) {
+    // Payments 2A (§7.3): a group SportPadi pays automatically has no
+    // requests to approve — the same address shows SportPadi's payouts. The
+    // server's wording decides; until it has answered (a deep link straight
+    // here), nothing is shown rather than the wrong page. A failed read keeps
+    // today's page.
+    final ov = ref.watch(walletOverviewProvider(widget.groupId));
+    if (ov.valueOrNull?.earnings == true) {
+      return EarningsPayoutsScreen(groupId: widget.groupId);
+    }
+    if (!ov.hasValue && ov.isLoading) {
+      return Scaffold(
+        appBar: AppBar(
+          leading: const SpLeading(),
+          backgroundColor: context.palette.bg,
+          surfaceTintColor: context.palette.bg,
+        ),
+        body: const Center(child: CircularProgressIndicator()),
+      );
+    }
+    return _requests(context);
+  }
+
+  Widget _requests(BuildContext context) {
     final p = context.palette;
     final group = ref.watch(groupProvider(widget.groupId)).valueOrNull;
     final page = ref.watch(walletWithdrawalsProvider(widget.groupId));
-    final pendingCount = page.valueOrNull?.pending.length ?? 0;
+    // The header counts as the wallet's "Withdrawal requests" tile does: what
+    // an admin can act on, and apart from it what waits only for SportPadi.
+    final pendingCount = page.valueOrNull?.awaitingAdmins ?? 0;
+    final withSportpadi = page.valueOrNull?.withSportpadi ?? 0;
 
     return Scaffold(
       appBar: AppBar(
@@ -145,11 +184,29 @@ class _WalletWithdrawalsScreenState
           ],
         ),
         actions: [
-          if (pendingCount > 0)
+          if (pendingCount > 0 || withSportpadi > 0)
             Padding(
               padding: const EdgeInsets.only(right: 12),
+              // Two stacked badges are taller than the toolbar at large text
+              // sizes: scale them down to fit rather than overflow.
               child: Center(
-                child: SpBadge(context.l10n.wallet_pending2(pendingCount), tone: p.amber),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      if (pendingCount > 0)
+                        SpBadge(context.l10n.wallet_pending2(pendingCount),
+                            tone: p.amber),
+                      if (pendingCount > 0 && withSportpadi > 0)
+                        const SizedBox(height: 3),
+                      if (withSportpadi > 0)
+                        SpBadge(context.l10n
+                            .wallet_withSportpadiShort(withSportpadi)),
+                    ],
+                  ),
+                ),
               ),
             ),
         ],
@@ -157,50 +214,52 @@ class _WalletWithdrawalsScreenState
       body: RefreshIndicator(
         onRefresh: _pullRefresh,
         // Loading / error aren't scrollable on their own.
-        child: _pullable(page, AsyncView(
-        value: page,
-        onRetry: () =>
-            ref.invalidate(walletWithdrawalsProvider(widget.groupId)),
-        data: (data) => data.withdrawals.isEmpty
-              ? ListView(
-                  physics: const AlwaysScrollableScrollPhysics(),
-                  children: [
-                  const SizedBox(height: 90),
-                  Icon(Icons.fact_check_outlined,
-                      size: 44, color: p.muted.withAlpha(120)),
-                  const SizedBox(height: 10),
-                  Center(
-                    child: Text(context.l10n.wallet_noWithdrawalsYet2,
-                        style: TextStyle(color: p.muted, fontSize: 13)),
-                  ),
-                  const SizedBox(height: 4),
-                  Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 32),
-                    child: Text(
-                      context.l10n.wallet_everyRequestWillShowUp,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                          color: p.muted.withAlpha(180), fontSize: 11.5),
+        child: _pullable(
+            page,
+            AsyncView(
+              value: page,
+              onRetry: () =>
+                  ref.invalidate(walletWithdrawalsProvider(widget.groupId)),
+              data: (data) => data.withdrawals.isEmpty
+                  ? ListView(
+                      physics: const AlwaysScrollableScrollPhysics(),
+                      children: [
+                          const SizedBox(height: 90),
+                          Icon(Icons.fact_check_outlined,
+                              size: 44, color: p.muted.withAlpha(120)),
+                          const SizedBox(height: 10),
+                          Center(
+                            child: Text(context.l10n.wallet_noWithdrawalsYet2,
+                                style: TextStyle(color: p.muted, fontSize: 13)),
+                          ),
+                          const SizedBox(height: 4),
+                          Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 32),
+                            child: Text(
+                              context.l10n.wallet_everyRequestWillShowUp,
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                  color: p.muted.withAlpha(180),
+                                  fontSize: 11.5),
+                            ),
+                          ),
+                        ])
+                  : ListView.separated(
+                      physics: const AlwaysScrollableScrollPhysics(),
+                      padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+                      itemCount: data.withdrawals.length,
+                      separatorBuilder: (_, __) => const SizedBox(height: 10),
+                      itemBuilder: (_, i) =>
+                          _card(data.withdrawals[i], data.viewerId, p),
                     ),
-                  ),
-                ])
-              : ListView.separated(
-                  physics: const AlwaysScrollableScrollPhysics(),
-                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-                  itemCount: data.withdrawals.length,
-                  separatorBuilder: (_, __) => const SizedBox(height: 10),
-                  itemBuilder: (_, i) =>
-                      _card(data.withdrawals[i], data.viewerId, p),
-                ),
-        )),
+            )),
       ),
     );
   }
 
   /// [child] as is when [value] renders its (scrollable) data branch, else
   /// wrapped so the loader / error can still be pulled.
-  Widget _pullable(AsyncValue<Object?> value, Widget child) =>
-      value.maybeWhen(
+  Widget _pullable(AsyncValue<Object?> value, Widget child) => value.maybeWhen(
         data: (_) => child,
         orElse: () => PullableState(child: child),
       );
@@ -238,36 +297,92 @@ class _WalletWithdrawalsScreenState
         .map((a) => a.approver?.name ?? context.l10n.wallet_anAdmin)
         .toList();
     final at = w.resolvedAt != null ? ' · ${_stamp.format(w.resolvedAt!)}' : '';
-    final (String line, Color lineColor) = switch (w.status) {
-      'pending_approval' => (
-          context.l10n.wallet_awaitingApprovalTheIsLocked(
-              formatMoney(w.amount, w.currency, w.currencyExponent)),
-          p.amber
-        ),
-      'paid' => (
-          approvedBy.isNotEmpty
-              ? context.l10n.wallet_paidOutToTheBankApprovedBy(at, approvedBy.first)
-              : context.l10n.wallet_paidOutToTheBankAt(at),
-          p.accent
-        ),
-      'processing' || 'approved' => (
-          approvedBy.isNotEmpty
-              ? context.l10n.wallet_approvedBySentToTheBank(approvedBy.first, at)
-              : context.l10n.wallet_approvedSentToTheBank(at),
-          sky
-        ),
-      'rejected' => (
-          context.l10n.wallet_deniedByTheMoneyIs(
-              rejectedBy.isNotEmpty ? rejectedBy.first : context.l10n.wallet_anAdmin,
-              at),
-          p.danger
-        ),
-      'failed' => (
-          context.l10n.wallet_theBankPayoutFailedContact,
-          p.danger
-        ),
-      _ => ('', p.muted),
-    };
+    // SportPadi's review (payments 1.13) only means something while the payout
+    // can still be sent; with the group's side done it waits only for SportPadi.
+    final reviewing = w.sportpadiReviewing;
+    final onlySportpadi = w.waitsOnlyForSportpadi;
+    final money = formatMoney(w.amount, w.currency, w.currencyExponent);
+    final (String? phase1Line, Color phase1Color) = onlySportpadi
+        ? (context.l10n.wallet_approvedWaitingForSportpadi, p.amber)
+        : w.status == 'pending_approval'
+            ? (null, p.muted)
+            : w.status == 'processing' && w.attention != null
+                // An open "outcome unknown" / OTP check: being checked.
+                ? (context.l10n.wallet_payoutBeingChecked, p.amber)
+                : w.status == 'rejected' && w.ownerReview == 'rejected'
+                    ? (
+                        context.l10n.wallet_notApprovedBySportpadi(
+                            w.ownerReviewNote != null
+                                ? ': ${w.ownerReviewNote}'
+                                : ''),
+                        p.danger
+                      )
+                    : w.status == 'cancelled' && w.cancelReason == 'bank_change'
+                        ? (context.l10n.wallet_cancelledBankChanged, p.muted)
+                        : w.status == 'cancelled' &&
+                                w.cancelReason == 'not_processed'
+                            ? (
+                                context.l10n.wallet_cancelledNotProcessed,
+                                p.muted
+                              )
+                            : (null, p.muted);
+    final (String line, Color lineColor) = phase1Line != null
+        ? (phase1Line, phase1Color)
+        : switch (w.status) {
+            'pending_approval' => (
+                context.l10n.wallet_awaitingApprovalTheIsLocked(
+                    formatMoney(w.amount, w.currency, w.currencyExponent)),
+                p.amber
+              ),
+            'paid' => (
+                approvedBy.isNotEmpty
+                    ? context.l10n
+                        .wallet_paidOutToTheBankApprovedBy(at, approvedBy.first)
+                    : context.l10n.wallet_paidOutToTheBankAt(at),
+                p.accent
+              ),
+            'processing' || 'approved' => (
+                approvedBy.isNotEmpty
+                    ? context.l10n
+                        .wallet_approvedBySentToTheBank(approvedBy.first, at)
+                    : context.l10n.wallet_approvedSentToTheBank(at),
+                sky
+              ),
+            'rejected' => (
+                context.l10n.wallet_deniedByTheMoneyIs(
+                    rejectedBy.isNotEmpty
+                        ? rejectedBy.first
+                        : context.l10n.wallet_anAdmin,
+                    at),
+                p.danger
+              ),
+            'failed' => (
+                context.l10n.wallet_theBankPayoutFailedContact,
+                p.danger
+              ),
+            _ => ('', p.muted),
+          };
+    // Waiting for SportPadi's review: its own badge, which may wrap ("Waiting
+    // for SportPadi’s review" runs long in some languages and must not push
+    // the amount aside).
+    final Widget statusBadge = reviewing
+        ? Container(
+            constraints: BoxConstraints(
+                maxWidth: MediaQuery.of(context).size.width * 0.42),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(999),
+              color: p.amber.withAlpha(34),
+            ),
+            child: Text(context.l10n.wallet_waitingForSportpadiReview,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                    color: p.amber,
+                    fontSize: 11.5,
+                    height: 1.3,
+                    fontWeight: FontWeight.w700)),
+          )
+        : SpBadge(label, tone: tone);
 
     return GlassCard(
       padding: const EdgeInsets.all(14),
@@ -285,6 +400,38 @@ class _WalletWithdrawalsScreenState
                 '${w.createdAt != null ? ' · ${timeAgo(w.createdAt)}' : ''}',
                 style: TextStyle(color: p.muted, fontSize: 12),
               ),
+              // The account this payout was made for.
+              if (w.destination != null)
+                Text(w.destination!.label,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(color: p.muted, fontSize: 11.5)),
+              // The name the bank returned for the account, and a warning when
+              // it disagrees with the name typed for it (security review M3):
+              // whoever approves sees whose account the money goes to.
+              if (w.destination?.bankAccountName != null)
+                Text(
+                    context.l10n.wallet_bankChangeNameAtBank(
+                        w.destination!.bankAccountName!),
+                    style: TextStyle(color: p.muted, fontSize: 11.5)),
+              if (w.destination?.nameMismatch == true) ...[
+                const SizedBox(height: 4),
+                Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Padding(
+                    padding: const EdgeInsets.only(top: 2),
+                    child: Icon(Icons.warning_amber_rounded,
+                        size: 14, color: p.danger),
+                  ),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Text(context.l10n.wallet_withdrawalNameMismatch,
+                        style: TextStyle(
+                            color: p.danger,
+                            fontSize: 11.5,
+                            fontWeight: FontWeight.w700)),
+                  ),
+                ]),
+              ],
               if (w.reference.isNotEmpty)
                 Text(context.l10n.wallet_ref(w.reference),
                     style: TextStyle(color: p.muted, fontSize: 11)),
@@ -292,8 +439,8 @@ class _WalletWithdrawalsScreenState
           ),
           const SizedBox(width: 8),
           Row(mainAxisSize: MainAxisSize.min, children: [
-            SpBadge(label, tone: tone),
-            if (WalletTips().withdrawalStatus(w.status) != null)
+            statusBadge,
+            if (!reviewing && WalletTips().withdrawalStatus(w.status) != null)
               SpInfoTip(WalletTips().withdrawalStatus(w.status)!, color: tone),
           ]),
         ]),
@@ -302,6 +449,21 @@ class _WalletWithdrawalsScreenState
           Text(line,
               style: TextStyle(
                   color: lineColor, fontSize: 12, fontWeight: FontWeight.w600)),
+        ],
+        if (reviewing) ...[
+          const SizedBox(height: 6),
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Padding(
+              padding: const EdgeInsets.only(top: 1),
+              child: Icon(Icons.schedule_rounded, size: 14, color: p.muted),
+            ),
+            const SizedBox(width: 6),
+            Expanded(
+              child: Text(
+                  context.l10n.wallet_waitingForSportpadiReviewLine(money),
+                  style: TextStyle(color: p.muted, fontSize: 12, height: 1.4)),
+            ),
+          ]),
         ],
         if (w.reason != null && w.reason!.isNotEmpty) ...[
           const SizedBox(height: 8),
@@ -314,15 +476,14 @@ class _WalletWithdrawalsScreenState
                 style: TextStyle(color: p.ink, fontSize: 12.5)),
           ),
         ],
-        if (w.pendingApproval) ...[
+        if (w.pendingApproval && !onlySportpadi) ...[
           const SizedBox(height: 10),
           if (mine)
             Row(children: [
               Icon(Icons.schedule_rounded, size: 14, color: p.muted),
               const SizedBox(width: 6),
               Expanded(
-                child: Text(
-                    context.l10n.wallet_youRequestedThisAnotherAdmin,
+                child: Text(context.l10n.wallet_youRequestedThisAnotherAdmin,
                     style: TextStyle(color: p.muted, fontSize: 12)),
               ),
             ])
@@ -333,7 +494,9 @@ class _WalletWithdrawalsScreenState
             Row(children: [
               Expanded(
                 child: SpButton(
-                  label: busy ? context.l10n.wallet_working : context.l10n.wallet_approve,
+                  label: busy
+                      ? context.l10n.wallet_working
+                      : context.l10n.wallet_approve,
                   icon: Icons.check_rounded,
                   expand: true,
                   onTap: busy ? null : () => _decide(w, true),
@@ -441,7 +604,9 @@ class _WalletWithdrawalsScreenState
                                   ? p.accent
                                   : p.danger,
                               fontWeight: FontWeight.w700)),
-                      TextSpan(text: context.l10n.wallet_by2(a.approver?.name ?? context.l10n.wallet_unknown)),
+                      TextSpan(
+                          text: context.l10n.wallet_by2(
+                              a.approver?.name ?? context.l10n.wallet_unknown)),
                       if (a.note != null && a.note!.isNotEmpty)
                         TextSpan(text: ' — "${a.note}"'),
                     ],

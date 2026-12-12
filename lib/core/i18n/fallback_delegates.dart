@@ -1,6 +1,9 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+// Material and Cupertino delegates now come from material_ui / cupertino_ui;
+// flutter_localizations only supplies the widgets one.
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 
 /// Flutter ships no Material / Cupertino / Widgets strings for Nigerian
 /// Pidgin, Yorùbá, Igbo or Hausa. Our own strings cover the app; the

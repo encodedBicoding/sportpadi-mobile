@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -8,12 +8,16 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:sportpadi_mobile/core/links/web_handoff.dart';
 import 'package:sportpadi_mobile/core/theme/app_colors.dart';
 import 'package:sportpadi_mobile/data/payments/payment_models.dart';
+import 'package:sportpadi_mobile/data/profile/profile_repository.dart'
+    show meProvider;
 import 'package:sportpadi_mobile/data/wallet/wallet_models.dart';
 import 'package:sportpadi_mobile/data/wallet/wallet_repository.dart';
 import 'package:sportpadi_mobile/features/wallet/fee_bearer_card.dart';
+import 'package:sportpadi_mobile/features/wallet/earnings.dart';
 import 'package:sportpadi_mobile/features/wallet/fee_terms_card.dart';
 import 'package:sportpadi_mobile/features/wallet/wallet_tips.dart';
 import 'package:sportpadi_mobile/shared/format/formatters.dart';
+import 'package:sportpadi_mobile/shared/format/instant.dart' show fmtInstant;
 import 'package:sportpadi_mobile/shared/widgets/async_view.dart';
 import 'package:sportpadi_mobile/shared/widgets/info_tip.dart';
 import 'package:sportpadi_mobile/shared/widgets/pull_refresh.dart';
@@ -42,8 +46,18 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
     with WidgetsBindingObserver {
   bool _busy = false;
 
+  /// The bank-change decision in flight (`confirm` | `reject`): the spinner
+  /// shows on the pressed button only.
+  String? _bankDeciding;
+
   /// Sent to the plan page to resume: show what the wallet is now when they're back.
   bool _awayResuming = false;
+
+  /// "These details are right" (2A §4.5 R7): the confirm dialog is up, or the
+  /// call is in flight. Set before anything is awaited, so a double tap sends
+  /// once and says one thing (the web's review LOW-1).
+  bool _payoutConfirmOpen = false;
+  bool _payoutConfirmSending = false;
 
   @override
   void initState() {
@@ -77,6 +91,7 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
     _awayResuming = true;
     await _openWeb(webPayPath(widget.groupId, 'upgrade'));
   }
+
   bool _planEmailFired = false;
 
   /// Where a plan-locked feature sends an admin.
@@ -108,6 +123,7 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
     ref.invalidate(walletOverviewProvider(widget.groupId));
     ref.invalidate(feeSettingProvider(widget.groupId));
     ref.invalidate(walletWithdrawalsProvider(widget.groupId));
+    ref.invalidate(walletPayoutsProvider(widget.groupId));
     ref.invalidate(walletLedgerProvider(widget.groupId));
   }
 
@@ -119,13 +135,19 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
     final sectionsShown = ref
         .read(walletOverviewProvider(widget.groupId))
         .maybeWhen(data: (o) => o.viewable, orElse: () => false);
+    // An Earnings group's entry reads no withdrawal requests (it has none to
+    // count): nothing to wait for there.
+    final earnings = ref
+        .read(walletOverviewProvider(widget.groupId))
+        .maybeWhen(data: (o) => o.earnings, orElse: () => false);
     _refetch();
     ref.invalidate(groupProvider(widget.groupId));
     return settleAll([
       ref.read(walletOverviewProvider(widget.groupId).future),
       ref.read(groupProvider(widget.groupId).future),
       if (sectionsShown) ...[
-        ref.read(walletWithdrawalsProvider(widget.groupId).future),
+        if (!earnings)
+          ref.read(walletWithdrawalsProvider(widget.groupId).future),
         ref.read(walletLedgerProvider(widget.groupId).future),
       ],
     ]);
@@ -172,8 +194,7 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
           context: context,
           builder: (ctx) => AlertDialog(
             title: Text(l10n.wallet_finishInYourBrowser),
-            content: Text(
-                l10n.wallet_completeTheProvidersFormThen),
+            content: Text(l10n.wallet_completeTheProvidersFormThen),
             actions: [
               TextButton(
                   onPressed: () => Navigator.pop(ctx), child: const Text('OK')),
@@ -217,11 +238,99 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
     await _run(() async {
       await ref.read(walletRepositoryProvider).requestWithdrawal(widget.groupId,
           paymentAccountId: acct.id, amountMinor: amountMinor);
-      _snack(
-          l10n.wallet_withdrawalRequestedEveryGroupAdmin2);
+      _snack(l10n.wallet_withdrawalRequestedEveryGroupAdmin2);
       _refetch();
       if (mounted) context.push('/groups/${widget.groupId}/wallet/withdrawals');
     });
+  }
+
+  /// Another admin's Confirm / Reject on a pending change of payout account
+  /// (payments 1.14). A change decided, lapsed or replaced meanwhile comes
+  /// back as the server's own sentence; the page is read again either way so
+  /// it shows what is true now.
+  Future<void> _decideBankChange(BankChange bc, String decision) async {
+    if (_bankDeciding != null) return;
+    setState(() => _bankDeciding = decision);
+    try {
+      final status = await ref.read(walletRepositoryProvider).confirmBankChange(
+          widget.groupId,
+          changeId: bc.changeId,
+          decision: decision);
+      // Only the server's own word is said: an answer this build can't read
+      // says nothing (never "rejected" after a Confirm) and the re-read
+      // below shows what is true.
+      if (status == 'applied') {
+        _snack(l10n.wallet_bankChangeApplied);
+      } else if (status == 'rejected') {
+        _snack(l10n.wallet_bankChangeWasRejected);
+      }
+    } catch (e) {
+      _snack('$e');
+    } finally {
+      if (mounted) {
+        setState(() => _bankDeciding = null);
+        _refetch();
+      }
+    }
+  }
+
+  /// "These details are right" after the bank sent a payout back (2A §4.5
+  /// R7): a confirm naming the bank and last four, then the server's answer —
+  /// `cleared` says whether there was a bank problem to clear; a refusal is
+  /// shown as the server words it. One call and one message per confirm.
+  Future<void> _confirmPayoutAccount(PaymentAccount? acct) async {
+    if (_payoutConfirmOpen || _payoutConfirmSending) return;
+    _payoutConfirmOpen = true;
+    bool? ok;
+    try {
+      ok = await showDialog<bool>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          title: Text(l10n.wallet_earningsConfirmTitle),
+          content: Text(l10n.wallet_earningsConfirmBody(
+              acct?.bankName ?? '—', acct?.accountLast4 ?? '—')),
+          actions: [
+            TextButton(
+                onPressed: () => Navigator.pop(ctx, false),
+                child: Text(l10n.wallet_cancel)),
+            FilledButton(
+              style: FilledButton.styleFrom(minimumSize: const Size(0, 44)),
+              onPressed: () {
+                // The latch goes up before the dialog closes: a second tap
+                // on this button finds it set and does nothing.
+                if (_payoutConfirmSending) return;
+                _payoutConfirmSending = true;
+                Navigator.pop(ctx, true);
+              },
+              child: Text(l10n.wallet_earningsDetailsAreRight),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      _payoutConfirmOpen = false;
+    }
+    if (ok != true) {
+      _payoutConfirmSending = false;
+      return;
+    }
+    if (mounted) setState(() {});
+    try {
+      final cleared = await ref
+          .read(walletRepositoryProvider)
+          .confirmPayoutAccount(widget.groupId);
+      _snack(cleared
+          ? l10n.wallet_earningsConfirmDone
+          : l10n.wallet_earningsConfirmNothing);
+    } catch (e) {
+      _snack('$e');
+    } finally {
+      _payoutConfirmSending = false;
+      if (mounted) {
+        setState(() {});
+        _refetch();
+      }
+    }
   }
 
   @override
@@ -238,7 +347,11 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 12, 20, 4),
             child: SpHeader(
-              title: context.l10n.wallet_wallet,
+              // The server's words (2A, D31): "Earnings" for a group SportPadi
+              // pays automatically, "Wallet" for everyone else.
+              title: ov.valueOrNull?.earnings == true
+                  ? context.l10n.wallet_walletEarnings
+                  : context.l10n.wallet_wallet,
               subtitle: groupName,
               actions: [
                 if (ov.valueOrNull != null) _statusBadge(ov.valueOrNull!, p),
@@ -249,15 +362,17 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
             child: RefreshIndicator(
               onRefresh: _pullRefresh,
               // Loading / error aren't scrollable on their own.
-              child: _pullable(ov, AsyncView<WalletOverview>(
-              value: ov,
-              onRetry: _refetch,
-              data: (o) => ListView(
-                  physics: const AlwaysScrollableScrollPhysics(),
-                  padding: const EdgeInsets.fromLTRB(20, 12, 20, 96),
-                  children: _body(o, p),
-                ),
-            )),
+              child: _pullable(
+                  ov,
+                  AsyncView<WalletOverview>(
+                    value: ov,
+                    onRetry: _refetch,
+                    data: (o) => ListView(
+                      physics: const AlwaysScrollableScrollPhysics(),
+                      padding: const EdgeInsets.fromLTRB(20, 12, 20, 96),
+                      children: _body(o, p),
+                    ),
+                  )),
             ),
           ),
         ]),
@@ -271,6 +386,7 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
             : o.settlementAccount?.providerLabel,
         maturationDays: o.policy?.maturationDays ?? 0,
         periodDays: o.policy?.periodDays ?? 0,
+        earnings: o.earnings,
       );
 
   Widget _statusBadge(WalletOverview o, AppPalette p) {
@@ -321,16 +437,14 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
             icon: Icons.account_balance_rounded,
             tone: p.accent,
             title: context.l10n.wallet_setUpPaymentCollection,
-            body:
-                context.l10n.wallet_connectYourGroupsBankOnce,
+            body: context.l10n.wallet_connectYourGroupsBankOnce,
             cta: SpButton(
               label: context.l10n.wallet_connectBankOpensBrowser,
               icon: Icons.open_in_new_rounded,
               onTap: () =>
                   _openWeb('/groups/${widget.groupId}/wallet/activate'),
             ),
-            footnote:
-                context.l10n.wallet_bankDetailsAreEnteredOn,
+            footnote: context.l10n.wallet_bankDetailsAreEnteredOn,
           ),
         ];
       }
@@ -353,7 +467,16 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
       if (o.isFrozen || pausedByPlan)
         Padding(
           padding: const EdgeInsets.only(bottom: 14),
-          child: _pausedNotice(p, byPlan: pausedByPlan),
+          child: _pausedNotice(p,
+              byPlan: pausedByPlan,
+              earnings: o.earnings,
+              canStillPay: o.isFrozen && (policy?.frozenCanWithdraw ?? false)),
+        ),
+      // A change of payout account waiting for a second admin.
+      if (policy?.bankChange != null)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 14),
+          child: _bankChangeNotice(policy!.bankChange!, p),
         ),
       // (No "add a primary card for renewals" prompt here: it's subscription
       // billing, which the app must not surface — App Store 3.1.1.)
@@ -391,7 +514,7 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
       else
         _accountCard(acct, o.currency, p),
       const SizedBox(height: 14),
-      _withdrawalsSection(p),
+      _withdrawalsSection(p, earnings: o.earnings),
       const SizedBox(height: 14),
       _sectionTitle(context.l10n.wallet_activity, p, tip: _tips(o).activity),
       _ledgerSection(o, p),
@@ -442,28 +565,45 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
   /// "Payments paused" — why, and the way back (web `SpNotice` on the wallet
   /// page): the plan ended, so new payments are on hold; settled money and
   /// records are safe; Resume restarts the plan.
-  Widget _pausedNotice(AppPalette p, {required bool byPlan}) {
+  Widget _pausedNotice(AppPalette p,
+      {required bool byPlan, bool canStillPay = false, bool earnings = false}) {
     return Container(
       padding: const EdgeInsets.all(14),
-      decoration: BoxDecoration(color: p.orangeTint, borderRadius: BorderRadius.circular(20)),
+      decoration: BoxDecoration(
+          color: p.orangeTint, borderRadius: BorderRadius.circular(20)),
       child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Container(
           width: 40,
           height: 40,
-          decoration: BoxDecoration(color: p.surface, borderRadius: BorderRadius.circular(14)),
-          child: Icon(Icons.pause_circle_outline_rounded, color: p.orangeInk, size: 20),
+          decoration: BoxDecoration(
+              color: p.surface, borderRadius: BorderRadius.circular(14)),
+          child: Icon(Icons.pause_circle_outline_rounded,
+              color: p.orangeInk, size: 20),
         ),
         const SizedBox(width: 12),
         Expanded(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             const SizedBox(height: 2),
-            Text(context.l10n.wallet_paymentsPaused, style: TextStyle(color: p.ink, fontSize: 14.5, fontWeight: FontWeight.w700)),
+            Text(context.l10n.wallet_paymentsPaused,
+                style: TextStyle(
+                    color: p.ink, fontSize: 14.5, fontWeight: FontWeight.w700)),
             const SizedBox(height: 2),
             Text(
-              byPlan
-                  ? context.l10n.wallet_yourGroupsPlanHasEnded
-                  : context.l10n.wallet_newPaymentsAndWithdrawalsAre,
-              style: TextStyle(color: p.orangeInk, fontSize: 12.5, height: 1.45),
+              // A frozen group that may still be paid what was released
+              // (payments 1.16): the payout control stays, and this says why.
+              canStillPay
+                  ? context.l10n.wallet_frozenCanStillWithdraw
+                  : byPlan
+                      ? (earnings
+                          ? context.l10n.wallet_yourGroupsPlanHasEndedEarnings
+                          : context.l10n.wallet_yourGroupsPlanHasEnded)
+                      : (earnings
+                          ? context
+                              .l10n.wallet_newPaymentsAndWithdrawalsAreEarnings
+                          : context.l10n.wallet_newPaymentsAndWithdrawalsAre),
+              style:
+                  TextStyle(color: p.orangeInk, fontSize: 12.5, height: 1.45),
             ),
             if (byPlan) ...[
               const SizedBox(height: 10),
@@ -478,6 +618,145 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
         ),
       ]),
     );
+  }
+
+  /// A change of payout account waiting for a second admin (web `SpNotice`
+  /// on the wallet page, same place): Confirm / Reject for any other admin;
+  /// the one who asked only sees that it waits.
+  Widget _bankChangeNotice(BankChange bc, AppPalette p) {
+    final deciding = _bankDeciding;
+    // Not deciding: the requester, or an admin made admin after the change was asked for (ruling 1) — told apart by
+    // who asked. An older server without the id: the requester's line, as before.
+    final meId = ref.watch(meProvider).valueOrNull?.userId;
+    final mine = bc.requestedById == null || bc.requestedById == meId;
+    Widget pill(String decision, String label, IconData icon) => SpPill(
+          label: label,
+          icon: deciding == decision ? Icons.hourglass_top_rounded : icon,
+          tone: decision == 'confirm' ? SpPillTone.ink : SpPillTone.outline,
+          height: 34,
+          onTap:
+              deciding != null ? null : () => _decideBankChange(bc, decision),
+        );
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+          color: p.orangeTint, borderRadius: BorderRadius.circular(20)),
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Container(
+          width: 40,
+          height: 40,
+          decoration: BoxDecoration(
+              color: p.surface, borderRadius: BorderRadius.circular(14)),
+          child:
+              Icon(Icons.account_balance_rounded, color: p.orangeInk, size: 20),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const SizedBox(height: 2),
+            Text(
+              bc.canDecide
+                  // A change of the holder's details only keeps the same bank account (ruling 2).
+                  ? (bc.changesDestination
+                      ? context.l10n.wallet_bankChangePending(
+                          bc.requestedByName,
+                          bc.bankName ?? '—',
+                          bc.accountLast4 ?? '—',
+                          bc.expiresAt != null ? fmtInstant(bc.expiresAt) : '—')
+                      : context.l10n.wallet_bankChangePendingHolder(
+                          bc.requestedByName,
+                          bc.bankName ?? '—',
+                          bc.accountLast4 ?? '—',
+                          bc.expiresAt != null
+                              ? fmtInstant(bc.expiresAt)
+                              : '—'))
+                  : mine
+                      ? context.l10n.wallet_bankChangePendingMine
+                      : context.l10n
+                          .wallet_bankChangePendingOther(bc.requestedByName),
+              style:
+                  TextStyle(color: p.orangeInk, fontSize: 12.5, height: 1.45),
+            ),
+            ..._bankChangeDetails(bc, p),
+            if (bc.canDecide) ...[
+              const SizedBox(height: 10),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                pill('confirm', context.l10n.wallet_bankChangeConfirm,
+                    Icons.check_rounded),
+                pill('reject', context.l10n.wallet_bankChangeReject,
+                    Icons.close_rounded),
+              ]),
+            ],
+          ]),
+        ),
+      ]),
+    );
+  }
+
+  /// What a pending change of payout account changes, and the two names side by side (security review M3, rulings 2
+  /// and 4): the holder name an admin typed and the name the bank returned. A mismatch is flagged so the admin deciding
+  /// looks twice — a prompt, not a verdict (short forms and club names differ). Only the bank and last four are shown.
+  List<Widget> _bankChangeDetails(BankChange bc, AppPalette p) {
+    final l = context.l10n;
+    final style = TextStyle(color: p.orangeInk, fontSize: 12.5, height: 1.45);
+    final label = <String, String>{
+      'destination': l.wallet_bankChangeChangedDestination,
+      'holderName': l.wallet_accountHolderName,
+      'holderEmail': l.wallet_contactEmail,
+      'holderPhone': l.wallet_contactPhone,
+    };
+    // Rows written before the change list existed changed the destination.
+    final changes = (bc.changes.isEmpty ? const ['destination'] : bc.changes)
+        .where(label.containsKey)
+        .toList();
+    return [
+      if (!bc.canDecide) ...[
+        const SizedBox(height: 6),
+        Text(
+            l.wallet_bankChangeAccount(
+                bc.bankName ?? '—', bc.accountLast4 ?? '—'),
+            style: style),
+      ],
+      if (changes.isNotEmpty) ...[
+        const SizedBox(height: 8),
+        Wrap(
+          spacing: 6,
+          runSpacing: 6,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: [
+            Text(l.wallet_bankChangeWhatChanges,
+                style: style.copyWith(fontWeight: FontWeight.w700)),
+            for (final c in changes) SpBadge(label[c]!, tone: p.orangeInk),
+          ],
+        ),
+      ],
+      const SizedBox(height: 6),
+      if (bc.holderName != null)
+        Text(l.wallet_bankChangeNameEntered(bc.holderName!), style: style),
+      Text(
+          bc.bankAccountName != null
+              ? l.wallet_bankChangeNameAtBank(bc.bankAccountName!)
+              : l.wallet_bankChangeNameAtBankUnknown,
+          style: style),
+      if (bc.holderEmail != null)
+        Text(l.wallet_bankChangeNewEmail(bc.holderEmail!), style: style),
+      if (bc.nameMismatch) ...[
+        const SizedBox(height: 6),
+        Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Padding(
+            padding: const EdgeInsets.only(top: 2),
+            child: Icon(Icons.warning_amber_rounded, size: 14, color: p.danger),
+          ),
+          const SizedBox(width: 6),
+          Expanded(
+            child: Text(l.wallet_bankChangeNameMismatch,
+                style: style.copyWith(
+                    color: p.danger, fontWeight: FontWeight.w700)),
+          ),
+        ]),
+      ],
+    ];
   }
 
   Widget _sectionTitle(String t, AppPalette p,
@@ -508,22 +787,26 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
     final headline = switch (step) {
       'rejected' => context.l10n.wallet_declinedThisAccount(provider),
       'under_review' => context.l10n.wallet_isReviewingYourDetails(provider),
-      'verify_identity' => context.l10n.wallet_isWaitingOnYouOneMoreStep(provider),
+      'verify_identity' =>
+        context.l10n.wallet_isWaitingOnYouOneMoreStep(provider),
       _ => context.l10n.wallet_finishSettingUpWith(provider),
     };
     final blurb = switch (step) {
       'rejected' => prog?.disabledReason != null
-          ? context.l10n.wallet_reasonContactSupportToSort(prog!.disabledReason!.replaceFirst(RegExp(r'^rejected\.'), '').replaceAll('_', ' '))
+          ? context.l10n.wallet_reasonContactSupportToSort(prog!.disabledReason!
+              .replaceFirst(RegExp(r'^rejected\.'), '')
+              .replaceAll('_', ' '))
           : context.l10n.wallet_contactSupportToSortThis,
-      'under_review' =>
-        context.l10n.wallet_everythingIsSubmittedThisUsually2,
+      'under_review' => context.l10n.wallet_everythingIsSubmittedThisUsually2,
       'verify_identity' =>
         context.l10n.wallet_yourFirstFormWentThrough2(provider),
-      _ =>
-        context.l10n.wallet_youStartedSetupButDidnt2(provider),
+      _ => context.l10n.wallet_youStartedSetupButDidnt2(provider),
     };
     final steps = <(String, String)>[
-      (context.l10n.wallet_accountDetails, step == 'provide_details' ? 'now' : 'done'),
+      (
+        context.l10n.wallet_accountDetails,
+        step == 'provide_details' ? 'now' : 'done'
+      ),
       (
         context.l10n.wallet_identityCheck,
         step == 'verify_identity'
@@ -603,7 +886,9 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
         ],
         if (pending.isNotEmpty) ...[
           const SizedBox(height: 6),
-          Text(context.l10n.wallet_beingVerified(pending.map((x) => x.label).join(', ')),
+          Text(
+              context.l10n
+                  .wallet_beingVerified(pending.map((x) => x.label).join(', ')),
               style: TextStyle(color: p.muted, fontSize: 12)),
         ],
         const SizedBox(height: 16),
@@ -650,30 +935,61 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
     final withdrawable = policy?.cappedWithdrawable ?? 0;
     final held = policy?.heldMinor ?? 0;
     final settled = policy?.settledToBankMinor ?? 0;
+    // Payments Phase 1 (api.md): a frozen group that may still be paid keeps
+    // the payout control; payouts made by SportPadi on a schedule have none;
+    // a freeze after a change of payout account, or a provider that cannot
+    // pay now, keeps the button in sight but not usable.
+    final frozenCanPay = o.isFrozen && (policy?.frozenCanWithdraw ?? false);
+    final automatic = policy?.payoutsAutomatic ?? false;
+    // Payments Phase 2A: a group SportPadi pays automatically, by the
+    // server's word — the Earnings words, the action slot instead of
+    // Withdraw, and no provider split or request lines (the web's page).
+    final earnings = o.earnings;
+    final frozenUntil = policy?.frozenUntil;
+    final unavailable = policy?.payoutsUnavailable ?? false;
+    final disputed = policy?.disputedMinor ?? 0;
+    final pendingLocked = policy?.pendingApprovalMinor ?? 0;
+    final underReview = policy?.ownerReviewPendingMinor ?? 0;
     final canWithdraw = appControlled &&
-        o.isActive &&
-        !o.paused &&
+        ((o.isActive && !o.paused) || frozenCanPay) &&
         acct != null &&
         acct.hasProviderAccount &&
         (policy?.withdrawalsEnabled ?? true) &&
         withdrawable > 0 &&
-        !(policy?.dayBlocked ?? false);
+        !(policy?.dayBlocked ?? false) &&
+        !automatic &&
+        !earnings &&
+        frozenUntil == null &&
+        !unavailable;
 
-    final providerKnown = appControlled && (policy?.hasProviderFigure ?? false);
-    final providerLabel = policy?.providerLabel ?? context.l10n.wallet_yourPaymentProvider;
+    final providerKnown =
+        appControlled && !earnings && (policy?.hasProviderFigure ?? false);
+    final providerLabel =
+        policy?.providerLabel ?? context.l10n.wallet_yourPaymentProvider;
     final matured = policy?.withdrawableMinor ?? 0;
     final settling = policy?.settlingAtProviderMinor ?? 0;
-    final eyebrow = !appControlled
-        ? context.l10n.wallet_collected2
-        : providerKnown
-            ? context.l10n.wallet_availableAtNow2(providerLabel.toUpperCase())
-            : context.l10n.wallet_availableToWithdraw2;
+    final eyebrow = earnings
+        // The headline follows the server's payoutState (the web's
+        // earningsHeroLabel): "Due — in your next payout" only when the next
+        // run sends it.
+        ? (policy?.payoutState == 'scheduled'
+            ? context.l10n.wallet_availableToWithdraw2Earnings
+            : earningsHeroLabel(policy, cur, exp).toUpperCase())
+        : !appControlled
+            ? context.l10n.wallet_collected2
+            : providerKnown
+                ? context.l10n
+                    .wallet_availableAtNow2(providerLabel.toUpperCase())
+                : context.l10n.wallet_availableToWithdraw2;
     final tips = _tips(o);
-    final eyebrowTip = !appControlled
-        ? tips.settledDirect
-        : providerKnown
-            ? tips.availableAtProvider
-            : tips.availableToWithdraw;
+    // The "…in your next payout" tip only beside the label that says so.
+    final eyebrowTip = earnings
+        ? (policy?.payoutState == 'scheduled' ? tips.availableToWithdraw : null)
+        : !appControlled
+            ? tips.settledDirect
+            : providerKnown
+                ? tips.availableAtProvider
+                : tips.availableToWithdraw;
 
     const mint = Color(0xFF6EDC9E);
     const warm = Color(0xFFFFB57D);
@@ -697,49 +1013,120 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
           alignment: Alignment.centerLeft,
           child: Text(
               formatMoney(
-                  appControlled ? withdrawable : o.collectedMinor, cur, exp),
+                  // An Earnings group's figure is what is due (the server's
+                  // payableNowMinor, §4.5 R3) — no request cap applies.
+                  earnings
+                      ? (policy?.payableNow ?? 0)
+                      : appControlled
+                          ? withdrawable
+                          : o.collectedMinor,
+                  cur,
+                  exp),
               style: TextStyle(
                   color: p.onHero,
                   fontSize: 36,
                   letterSpacing: -0.8,
                   fontWeight: FontWeight.w800)),
         ),
-        if (appControlled && policy?.providerName != null) ...[
+        if (appControlled && !earnings && policy?.providerName != null) ...[
           const SizedBox(height: 6),
-          TipText(context.l10n.wallet_maturedOnSportPadi3(formatMoney(matured, cur, exp)),
+          TipText(
+              context.l10n
+                  .wallet_maturedOnSportPadi3(formatMoney(matured, cur, exp)),
               tip: tips.maturedOnSportPadi,
               style: TextStyle(
                   color: p.onHero,
                   fontSize: 12.5,
                   fontWeight: FontWeight.w700)),
-          const SizedBox(height: 2),
-          TipText(
-            !providerKnown
-                ? context.l10n.wallet_couldntReadYourBalanceJust2(providerLabel)
-                : settling > 0
-                    ? context.l10n.wallet_isStillSettlingWithAnd(formatMoney(settling, cur, exp), providerLabel)
-                    : context.l10n.wallet_fullySettledWith(providerLabel),
-            tip: providerKnown && settling > 0 ? tips.settlingAtProvider : null,
-            style: TextStyle(
-                color: providerKnown && settling > 0 ? warm : p.heroMuted,
-                fontSize: 12,
-                height: 1.4),
-          ),
+          if (!providerKnown || !unavailable) ...[
+            const SizedBox(height: 2),
+            TipText(
+              !providerKnown
+                  ? context.l10n
+                      .wallet_couldntReadYourBalanceJust2(providerLabel)
+                  : settling > 0
+                      ? context.l10n.wallet_isStillSettlingWithAnd(
+                          formatMoney(settling, cur, exp), providerLabel)
+                      : context.l10n.wallet_fullySettledWith(providerLabel),
+              tip: providerKnown && settling > 0
+                  ? tips.settlingAtProvider
+                  : null,
+              style: TextStyle(
+                  color: providerKnown && settling > 0 ? warm : p.heroMuted,
+                  fontSize: 12,
+                  height: 1.4),
+            ),
+          ],
         ],
-        if (appControlled && (policy?.pendingApprovalMinor ?? 0) > 0) ...[
+        // Held by open disputes — already off the figure above.
+        if (disputed > 0) ...[
           const SizedBox(height: 6),
           TipText(
-            context.l10n.wallet_isLockedByAWithdrawal2(formatMoney(policy!.pendingApprovalMinor, cur, exp)),
+            '${formatMoney(disputed, cur, exp)} · ${context.l10n.wallet_heldByDispute}',
+            tip: context.l10n.wallet_heldByDisputeTip,
+            style: const TextStyle(color: warm, fontSize: 12, height: 1.4),
+          ),
+        ],
+        if (appControlled && !earnings && pendingLocked > 0) ...[
+          const SizedBox(height: 6),
+          TipText(
+            context.l10n.wallet_isLockedByAWithdrawal2(
+                formatMoney(pendingLocked, cur, exp)),
             tip: tips.lockedByApproval,
             style: const TextStyle(color: warm, fontSize: 12, height: 1.4),
           ),
         ],
-        if (appControlled) ...[
+        // What SportPadi is reviewing is already inside the locked figure
+        // above (api.md), so it reads "of that", never as a second sum.
+        if (appControlled && !earnings && underReview > 0) ...[
+          const SizedBox(height: 4),
+          Text(
+            pendingLocked >= underReview
+                ? context.l10n.wallet_ofWhichWithSportpadi(
+                    formatMoney(underReview, cur, exp))
+                : context.l10n.wallet_withdrawalWithSportpadi(
+                    formatMoney(underReview, cur, exp)),
+            style: const TextStyle(color: warm, fontSize: 12, height: 1.4),
+          ),
+        ],
+        // Where Withdraw is for everyone else: what happens next (2A §7.2).
+        if (earnings) _earningsSlot(o, policy, acct, p),
+        if (appControlled &&
+            !earnings &&
+            (automatic || frozenUntil != null || unavailable)) ...[
+          const SizedBox(height: 8),
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Padding(
+              padding: EdgeInsets.only(top: 1),
+              child: Icon(Icons.pause_circle_outline_rounded,
+                  size: 14, color: warm),
+            ),
+            const SizedBox(width: 6),
+            Expanded(
+              child: Text(
+                automatic
+                    ? context.l10n.wallet_payoutsAreAutomatic
+                    : frozenUntil != null
+                        ? context.l10n
+                            .wallet_payoutsPausedUntil(fmtInstant(frozenUntil))
+                        : context.l10n.wallet_payoutsUnavailable,
+                style: const TextStyle(
+                    color: warm,
+                    fontSize: 12,
+                    fontWeight: FontWeight.w600,
+                    height: 1.4),
+              ),
+            ),
+          ]),
+        ],
+        if (appControlled && !automatic && !earnings) ...[
           const SizedBox(height: 10),
           if (policy != null &&
               policy.dayBlocked &&
               policy.nextPayoutDate != null)
-            Text(context.l10n.wallet_withdrawalsOpenOn2(formatDayYear(policy.nextPayoutDate)),
+            Text(
+                context.l10n.wallet_withdrawalsOpenOn2(
+                    formatDayYear(policy.nextPayoutDate)),
                 style: const TextStyle(color: warm, fontSize: 12))
           else if (policy != null && !policy.withdrawalsEnabled)
             Text(context.l10n.wallet_withdrawalsArePausedForThis,
@@ -776,30 +1163,160 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
         ],
         const SizedBox(height: 16),
         Row(children: [
-          _stat(context.l10n.wallet_settledToBank, formatMoney(settled, cur, exp), p,
+          _stat(
+              earnings
+                  ? context.l10n.wallet_settledToBankEarnings
+                  : context.l10n.wallet_settledToBank,
+              formatMoney(settled, cur, exp),
+              p,
               tip: tips.settledToBank),
           const SizedBox(width: 8),
-          _stat(context.l10n.wallet_maturing, formatMoney(held, cur, exp), p,
-              muted: held <= 0, tip: tips.maturing),
+          _stat(
+              earnings
+                  ? context.l10n.wallet_maturingEarnings
+                  : context.l10n.wallet_maturing,
+              formatMoney(held, cur, exp),
+              p,
+              muted: held <= 0,
+              tip: tips.maturing),
           const SizedBox(width: 8),
-          _stat(context.l10n.wallet_collected, formatMoney(o.collectedMinor, cur, exp), p,
+          _stat(context.l10n.wallet_collected,
+              formatMoney(o.collectedMinor, cur, exp), p,
               tip: tips.collected),
         ]),
         const SizedBox(height: 14),
         Text(
-          appControlled
-              ? context.l10n.wallet_ticketRevenueCollectsInYour2(policy != null && policy.maturationDays > 0 ? ' ${context.l10n.wallet_recentRevenueMaturesOverDays(policy.maturationDays)}' : '')
-              : context.l10n.wallet_ticketMoneySettlesStraightTo3,
+          earnings
+              ? context.l10n.wallet_ticketRevenueCollectsInYour2Earnings(policy !=
+                          null &&
+                      policy.maturationDays > 0
+                  ? ' ${context.l10n.wallet_recentRevenueMaturesOverDaysEarnings(policy.maturationDays)}'
+                  : '')
+              : appControlled
+                  ? context.l10n.wallet_ticketRevenueCollectsInYour2(policy !=
+                              null &&
+                          policy.maturationDays > 0
+                      ? ' ${context.l10n.wallet_recentRevenueMaturesOverDays(policy.maturationDays)}'
+                      : '')
+                  : context.l10n.wallet_ticketMoneySettlesStraightTo3,
           style: TextStyle(color: p.heroMuted, fontSize: 11.5, height: 1.5),
         ),
         const SizedBox(height: 8),
         Row(children: [
           Icon(Icons.receipt_long_rounded, size: 14, color: p.heroMuted),
           const SizedBox(width: 6),
-          Text(
-              context.l10n.wallet_ticketPaymentsToDate(o.ticketCount),
+          Text(context.l10n.wallet_ticketPaymentsToDate(o.ticketCount),
               style: TextStyle(color: p.heroMuted, fontSize: 12)),
         ]),
+      ]),
+    );
+  }
+
+  /// The Earnings action slot (2A §7.2), same place as Withdraw: the next
+  /// payout (weekday and time on the Lagos clock, the server's amount), or
+  /// what stands in the way — review, delay, a hold with SportPadi's reason,
+  /// a bank problem (with "These details are right"), a bank-change pause
+  /// with its end, a missing bank account, money carried below the minimum,
+  /// debt, a paused run. Every state and figure is the server's.
+  Widget _earningsSlot(WalletOverview o, WithdrawalPolicy? policy,
+      PaymentAccount? acct, AppPalette p) {
+    final slot = earningsSlot(policy, o.currency, o.currencyExponent);
+    if (slot == null) return const SizedBox.shrink();
+    const warm = Color(0xFFFFB57D);
+    const mint = Color(0xFF6EDC9E);
+    final fg = slot.warn ? warm : p.onHero;
+    final icon = switch (slot.kind) {
+      SlotKind.next => Icons.event_available_rounded,
+      SlotKind.bankProblem => Icons.warning_amber_rounded,
+      SlotKind.noAccount => Icons.account_balance_rounded,
+      SlotKind.carried => Icons.schedule_rounded,
+      SlotKind.sentence ||
+      SlotKind.bankChangePause =>
+        slot.warn ? Icons.pause_circle_outline_rounded : Icons.schedule_rounded,
+    };
+    final open = policy?.openPayout;
+    final busy = _payoutConfirmSending;
+    return Padding(
+      padding: const EdgeInsets.only(top: 12),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Container(
+          width: double.infinity,
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+          decoration: BoxDecoration(
+            color: slot.warn ? warm.withAlpha(36) : p.onHero.withAlpha(22),
+            borderRadius: BorderRadius.circular(18),
+          ),
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Padding(
+                padding: const EdgeInsets.only(top: 1),
+                child: Icon(icon,
+                    size: 16, color: slot.kind == SlotKind.next ? mint : fg),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(slot.text,
+                    style: TextStyle(
+                        color: fg,
+                        fontSize: 13,
+                        height: 1.4,
+                        fontWeight: slot.kind == SlotKind.bankProblem
+                            ? FontWeight.w800
+                            : FontWeight.w600)),
+              ),
+            ]),
+            if (slot.kind == SlotKind.bankProblem) ...[
+              const SizedBox(height: 6),
+              Text(context.l10n.wallet_earningsBankProblemHelp,
+                  style: TextStyle(color: fg, fontSize: 12.5, height: 1.45)),
+              const SizedBox(height: 10),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                SpPill(
+                  label: context.l10n.wallet_earningsDetailsAreRight,
+                  icon:
+                      busy ? Icons.hourglass_top_rounded : Icons.check_rounded,
+                  tone: SpPillTone.soft,
+                  height: 34,
+                  onTap: busy ? null : () => _confirmPayoutAccount(acct),
+                ),
+                SpPill(
+                  label: context.l10n.wallet_replace,
+                  icon: Icons.open_in_new_rounded,
+                  tone: SpPillTone.outline,
+                  height: 34,
+                  onTap: () =>
+                      _openWeb('/groups/${widget.groupId}/wallet/activate'),
+                ),
+              ]),
+            ],
+            if (slot.kind == SlotKind.noAccount) ...[
+              const SizedBox(height: 10),
+              SpPill(
+                label: context.l10n.wallet_connectBank,
+                icon: Icons.account_balance_rounded,
+                tone: SpPillTone.soft,
+                height: 34,
+                onTap: () =>
+                    _openWeb('/groups/${widget.groupId}/wallet/activate'),
+              ),
+            ],
+          ]),
+        ),
+        if (slot.kind == SlotKind.next || slot.kind == SlotKind.carried) ...[
+          const SizedBox(height: 8),
+          Text(context.l10n.wallet_earningsAutomaticNote,
+              style:
+                  TextStyle(color: p.heroMuted, fontSize: 11.5, height: 1.4)),
+        ],
+        if (open != null &&
+            open.reference.isNotEmpty &&
+            (slot.kind == SlotKind.sentence ||
+                slot.kind == SlotKind.bankProblem)) ...[
+          const SizedBox(height: 6),
+          Text(context.l10n.wallet_earningsOpenPayoutRef(open.reference),
+              style: TextStyle(color: p.heroMuted, fontSize: 11.5)),
+        ],
       ]),
     );
   }
@@ -853,6 +1370,13 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
               overflow: TextOverflow.ellipsis,
               style: TextStyle(color: p.muted, fontSize: 12),
             ),
+            if (a.bankAccountName != null)
+              Text(
+                context.l10n.wallet_bankChangeNameAtBank(a.bankAccountName!),
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(color: p.muted, fontSize: 12),
+              ),
           ]),
         ),
         SpBadge(a.payoutEnabled ? context.l10n.wallet_ready : a.status,
@@ -868,10 +1392,16 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
   /// Entry to the transparent withdrawal log (its own page, like the web
   /// `/wallet/approvals`): who requested, who approved or rejected, and when
   /// each payout reached the bank.
-  Widget _withdrawalsSection(AppPalette p) {
-    final page =
-        ref.watch(walletWithdrawalsProvider(widget.groupId)).valueOrNull;
-    final pending = page?.pending.length ?? 0;
+  Widget _withdrawalsSection(AppPalette p, {bool earnings = false}) {
+    // An Earnings group has no requests to approve: its entry opens the
+    // payouts SportPadi made (2A §7.3), and nothing is counted here.
+    final page = earnings
+        ? null
+        : ref.watch(walletWithdrawalsProvider(widget.groupId)).valueOrNull;
+    // Only what an admin can act on is "awaiting approval"; a payout the group
+    // approved that waits only for SportPadi's review is counted apart.
+    final pending = page?.awaitingAdmins ?? 0;
+    final withSportpadi = page?.withSportpadi ?? 0;
     return GlassCard(
       padding: const EdgeInsets.all(14),
       onTap: () => context.push('/groups/${widget.groupId}/wallet/withdrawals'),
@@ -883,20 +1413,35 @@ class _GroupWalletScreenState extends ConsumerState<GroupWalletScreen>
         Expanded(
           child:
               Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            TipText(context.l10n.wallet_withdrawalRequests,
-                tip: WalletTips().withdrawalRequests,
+            TipText(
+                earnings
+                    ? context.l10n.wallet_withdrawalRequestsEarnings
+                    : context.l10n.wallet_withdrawalRequests,
+                tip: WalletTips(earnings: earnings).withdrawalRequests,
                 style: TextStyle(
                     color: p.ink, fontSize: 14, fontWeight: FontWeight.w700)),
             const SizedBox(height: 2),
             Text(
               pending > 0
                   ? context.l10n.wallet_awaitingApproval2(pending)
-                  : context.l10n.wallet_whoRequestedWhoApprovedOr,
+                  : withSportpadi > 0
+                      ? context.l10n
+                          .wallet_waitingForSportpadiCount(withSportpadi)
+                      : earnings
+                          ? context
+                              .l10n.wallet_whoRequestedWhoApprovedOrEarnings
+                          : context.l10n.wallet_whoRequestedWhoApprovedOr,
               style: TextStyle(
                   color: pending > 0 ? p.orangeInk : p.muted,
                   fontSize: 11.5,
                   fontWeight: pending > 0 ? FontWeight.w700 : FontWeight.w400),
             ),
+            if (pending > 0 && withSportpadi > 0)
+              Text(context.l10n.wallet_waitingForSportpadiCount(withSportpadi),
+                  style: TextStyle(
+                      color: p.muted,
+                      fontSize: 11.5,
+                      fontWeight: FontWeight.w600)),
           ]),
         ),
         const SizedBox(width: 8),
@@ -1032,7 +1577,9 @@ class _WithdrawSheetState extends State<_WithdrawSheet> {
 
   void _submit() {
     final v = double.tryParse(_amount.text.trim());
-    if (v == null || v <= 0) return setState(() => _error = context.l10n.wallet_enterAnAmount);
+    if (v == null || v <= 0) {
+      return setState(() => _error = context.l10n.wallet_enterAnAmount);
+    }
     final minor = (v * _pow10(widget.exponent)).round();
     final pol = widget.policy;
     if (minor > pol.cappedWithdrawable) {
@@ -1040,7 +1587,9 @@ class _WithdrawSheetState extends State<_WithdrawSheet> {
           pol.payableNow < pol.withdrawableMinor &&
           minor <= pol.withdrawableMinor;
       return setState(() => _error = providerCapped
-          ? context.l10n.wallet_onlyHasSettledWithSo(formatMoney(pol.payableNow, widget.currency, widget.exponent), pol.providerLabel)
+          ? context.l10n.wallet_onlyHasSettledWithSo(
+              formatMoney(pol.payableNow, widget.currency, widget.exponent),
+              pol.providerLabel)
           : context.l10n.wallet_amountExceedsWhatYouCan);
     }
     Navigator.pop(context, minor);

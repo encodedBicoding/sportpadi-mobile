@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -27,8 +27,13 @@ class AppTheme {
     );
 
     final base = ThemeData(brightness: brightness);
-    final text = GoogleFonts.poppinsTextTheme(base.textTheme)
-        .apply(bodyColor: p.ink, displayColor: p.ink);
+    // google_fonts still returns the old flutter/material TextTheme type, which
+    // material_ui's ThemeData won't take: apply Poppins to material_ui's own
+    // TextTheme instead (same result — every style gets the Poppins family).
+    final text = base.textTheme.apply(
+        fontFamily: GoogleFonts.poppins().fontFamily,
+        bodyColor: p.ink,
+        displayColor: p.ink);
 
     TextStyle h(TextStyle? s, double size, [FontWeight wt = FontWeight.w700]) =>
         GoogleFonts.poppins(

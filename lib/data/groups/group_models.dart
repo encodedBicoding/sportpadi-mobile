@@ -340,6 +340,7 @@ class GroupOverview {
     this.walletStatus,
     this.walletOnboardingStep,
     this.walletActionNeeded = false,
+    this.walletWording,
     this.outstandingCount = 0,
     this.outstandingTotalMinor = 0,
     this.outstandingCurrency = '',
@@ -359,6 +360,10 @@ class GroupOverview {
 
   /// The payment provider (Stripe) is waiting on the admin to finish a step.
   final bool walletActionNeeded;
+
+  /// `wallet` | `earnings` — the server's one Earnings rule, for admins only
+  /// (null for anyone else, and from an older server). 2A step 6.
+  final String? walletWording;
   final int outstandingCount;
   final int outstandingTotalMinor;
   final String outstandingCurrency;
@@ -388,6 +393,9 @@ class GroupOverview {
           wallet is Map ? wallet['onboardingStep'] as String? : null,
       walletActionNeeded:
           wallet is Map && wallet['onboardingActionNeeded'] == true,
+      walletWording: wallet is Map && wallet['wording'] is String
+          ? wallet['wording'] as String
+          : null,
       outstandingCount: out is Map ? (out['count'] as num?)?.toInt() ?? 0 : 0,
       outstandingTotalMinor:
           out is Map ? (out['totalMinor'] as num?)?.toInt() ?? 0 : 0,
@@ -419,14 +427,20 @@ class GroupInvitation {
   final String? groupDescription;
   final bool verified;
   final int? memberCount;
+
   /// When they (last) invited me.
   final DateTime? invitedAt;
+
   /// The admin who invited me.
   final String? inviterName;
 
   factory GroupInvitation.fromJson(Map<String, dynamic> j) {
-    final g = j['group'] is Map ? Map<String, dynamic>.from(j['group'] as Map) : const <String, dynamic>{};
-    final by = j['invitedBy'] is Map ? Map<String, dynamic>.from(j['invitedBy'] as Map) : null;
+    final g = j['group'] is Map
+        ? Map<String, dynamic>.from(j['group'] as Map)
+        : const <String, dynamic>{};
+    final by = j['invitedBy'] is Map
+        ? Map<String, dynamic>.from(j['invitedBy'] as Map)
+        : null;
     final badge = parseStr(g['verificationBadge']);
     return GroupInvitation(
       id: (j['id'] ?? '') as String,
@@ -453,7 +467,8 @@ class InvitationsPage {
         items: j['items'] is List
             ? [
                 for (final e in j['items'] as List)
-                  if (e is Map) GroupInvitation.fromJson(Map<String, dynamic>.from(e)),
+                  if (e is Map)
+                    GroupInvitation.fromJson(Map<String, dynamic>.from(e)),
               ]
             : const [],
         nextCursor: parseInt(j['nextCursor']),

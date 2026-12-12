@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The languages SportPadi speaks — mirrors packages/lib/src/locales.ts
 /// (docs/design/i18n.md). Codes are BCP-47; Nigerian Pidgin is `pcm`.

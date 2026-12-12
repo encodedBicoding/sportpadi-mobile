@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// SportPadi 2026 palette (see the "SportPadi Mobile 2026" design canvas).
 ///

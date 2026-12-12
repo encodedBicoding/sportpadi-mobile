@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:qr_flutter/qr_flutter.dart';
@@ -10,6 +10,8 @@ import 'package:sportpadi_mobile/core/theme/app_colors.dart';
 import 'package:sportpadi_mobile/data/payments/payment_models.dart';
 import 'package:sportpadi_mobile/data/events/events_repository.dart';
 import 'package:sportpadi_mobile/data/payments/payments_repository.dart';
+import 'package:sportpadi_mobile/features/payments/ask_refund.dart';
+import 'package:sportpadi_mobile/features/wallet/earnings.dart' show lagosDay;
 import 'package:sportpadi_mobile/features/wards/ward_widgets.dart';
 import 'package:sportpadi_mobile/features/share/share_sheet.dart';
 import 'package:sportpadi_mobile/shared/format/formatters.dart';
@@ -35,8 +37,10 @@ class MyTicketsScreen extends ConsumerStatefulWidget {
   ConsumerState<MyTicketsScreen> createState() => _MyTicketsScreenState();
 }
 
-/// Not scanned yet, and its cycle (recurring tickets) hasn't ended.
-bool _isReady(MyTicket t) => t.redeemedAt == null && t.expiredAt == null;
+/// Not scanned yet, and its cycle (recurring tickets) hasn't ended. A refund
+/// row (not `paid`) is never ready.
+bool _isReady(MyTicket t) =>
+    !t.isRefundRow && t.redeemedAt == null && t.expiredAt == null;
 
 class _MyTicketsScreenState extends ConsumerState<MyTicketsScreen> {
   bool _used = false;
@@ -79,7 +83,12 @@ class _MyTicketsScreenState extends ConsumerState<MyTicketsScreen> {
   Widget build(BuildContext context) {
     final p = context.palette;
     final tickets = ref.watch(myTicketsProvider);
-    final all = tickets.valueOrNull ?? const <MyTicket>[];
+    // Refunds (rows that are not `paid`, payments 1.4-R7) are listed apart
+    // and never counted as tickets.
+    final all = [
+      for (final t in tickets.valueOrNull ?? const <MyTicket>[])
+        if (!t.isRefundRow) t
+    ];
     final ready = all.where(_isReady).length;
     final used = all.length - ready;
     return Scaffold(
@@ -120,7 +129,29 @@ class _MyTicketsScreenState extends ConsumerState<MyTicketsScreen> {
                     data: (_) => const SizedBox.shrink(),
                   ),
                 ),
-                data: (list) {
+                data: (rows) {
+                  final list = [
+                    for (final t in rows)
+                      if (!t.isRefundRow) t
+                  ];
+                  // Refunded lately (requested or sent): their own section
+                  // under the tickets, never among them, with no QR.
+                  final refunds = [
+                    for (final t in rows)
+                      if (t.isRefundRow) t
+                  ];
+                  final refundSection = <Widget>[
+                    if (refunds.isNotEmpty) ...[
+                      const SizedBox(height: 8),
+                      SpSectionTitle(context.l10n.wallet_refundsHeading,
+                          count: refunds.length),
+                      const SizedBox(height: 12),
+                      for (final t in refunds) ...[
+                        _TicketStub(ticket: t),
+                        const SizedBox(height: 14),
+                      ],
+                    ],
+                  ];
                   final shown = [
                     for (final t in list)
                       if (_isReady(t) != _used) t
@@ -138,7 +169,9 @@ class _MyTicketsScreenState extends ConsumerState<MyTicketsScreen> {
                   if (shown.isEmpty) {
                     return ListView(
                       physics: const AlwaysScrollableScrollPhysics(),
-                      padding: const EdgeInsets.fromLTRB(32, 70, 32, 32),
+                      padding: refunds.isEmpty
+                          ? const EdgeInsets.fromLTRB(32, 70, 32, 32)
+                          : const EdgeInsets.fromLTRB(20, 40, 20, 36),
                       children: [
                         Center(
                           child: SpIconTile(Icons.confirmation_num_outlined,
@@ -151,7 +184,9 @@ class _MyTicketsScreenState extends ConsumerState<MyTicketsScreen> {
                         Text(
                             _used
                                 ? context.l10n.wallet_noUsedTicketsYet
-                                : list.isEmpty
+                                // Refunds are purchases too: never "No
+                                // purchases yet" above them.
+                                : list.isEmpty && refunds.isEmpty
                                     ? context.l10n.wallet_noPurchasesYet
                                     : context.l10n.wallet_nothingWaitingToBeScanned,
                             textAlign: TextAlign.center,
@@ -167,6 +202,8 @@ class _MyTicketsScreenState extends ConsumerState<MyTicketsScreen> {
                             textAlign: TextAlign.center,
                             style: TextStyle(
                                 color: p.muted, fontSize: 13, height: 1.45)),
+                        if (refunds.isNotEmpty) const SizedBox(height: 28),
+                        ...refundSection,
                       ],
                     );
                   }
@@ -182,6 +219,7 @@ class _MyTicketsScreenState extends ConsumerState<MyTicketsScreen> {
                         _TicketStub(ticket: t),
                         const SizedBox(height: 14),
                       ],
+                      ...refundSection,
                     ],
                   );
                 },
@@ -204,15 +242,21 @@ class _TicketStub extends StatelessWidget {
   Widget build(BuildContext context) {
     final p = context.palette;
     final t = ticket;
+    // A refund (not `paid`): never ready, never a QR — only the receipt.
+    final refundRow = t.isRefundRow;
+    final refundLabel = t.refundLabel;
+    final refundLine = t.refundLine;
     // Its recurring cycle ended before it was scanned: paid, but it no longer
     // admits anyone.
-    final usedUp = t.usedUp;
+    final usedUp = !refundRow && t.usedUp;
     final ready = _isReady(t);
     final bg = ready ? p.hero : p.surface;
     final fg = ready ? p.onHero : p.ink;
     final muted = ready ? p.heroMuted : p.muted;
     final ward = t.forWard;
-    final eyebrow = ward == null && t.giftedByName != null
+    final eyebrow = refundRow
+        ? (refundLabel ?? context.l10n.wallet_refunded).toUpperCase()
+        : ward == null && t.giftedByName != null
         ? context.l10n.wallet_giftedBy2(t.giftedByName!.toUpperCase())
         : ready
             ? context.l10n.wallet_readyToScan.toUpperCase()
@@ -254,7 +298,8 @@ class _TicketStub extends StatelessWidget {
                         style: TextStyle(
                             color: ready
                                 ? const Color(0xFF6EDC9E)
-                                : ward == null && t.giftedByName != null
+                                : refundRow ||
+                                        (ward == null && t.giftedByName != null)
                                     ? p.orangeInk
                                     : p.muted,
                             fontSize: 11,
@@ -291,6 +336,33 @@ class _TicketStub extends StatelessWidget {
                                       fontWeight: FontWeight.w700)),
                             ),
                           ],
+                          // A refund in flight, sent or failed on a ticket
+                          // that is still valid.
+                          if (!refundRow && refundLabel != null) ...[
+                            const SizedBox(width: 8),
+                            Container(
+                              margin: const EdgeInsets.only(top: 2),
+                              padding: const EdgeInsets.symmetric(
+                                  horizontal: 10, vertical: 3),
+                              decoration: BoxDecoration(
+                                color: t.refundState == 'failed'
+                                    ? p.liveTint
+                                    : ready
+                                        ? p.onHero.withAlpha(26)
+                                        : p.orangeTint,
+                                borderRadius: BorderRadius.circular(999),
+                              ),
+                              child: Text(refundLabel,
+                                  style: TextStyle(
+                                      color: t.refundState == 'failed'
+                                          ? p.danger
+                                          : ready
+                                              ? const Color(0xFFFFB57D)
+                                              : p.orangeInk,
+                                      fontSize: 11,
+                                      fontWeight: FontWeight.w700)),
+                            ),
+                          ],
                         ]),
                     if (t.eventTitle != null)
                       Text(t.title,
@@ -306,6 +378,45 @@ class _TicketStub extends StatelessWidget {
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: muted, fontSize: 12.5)),
+                    ],
+                    if (refundLine != null) ...[
+                      const SizedBox(height: 6),
+                      Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Padding(
+                              padding: const EdgeInsets.only(top: 1),
+                              child: Icon(Icons.undo_rounded,
+                                  size: 14,
+                                  color: ready
+                                      ? const Color(0xFFFFB57D)
+                                      : p.orangeInk),
+                            ),
+                            const SizedBox(width: 6),
+                            Expanded(
+                              child: Text(refundLine,
+                                  style: TextStyle(
+                                      color: ready
+                                          ? const Color(0xFFFFB57D)
+                                          : p.orangeInk,
+                                      fontSize: 12.5,
+                                      height: 1.35)),
+                            ),
+                          ]),
+                    ],
+                    // A refund asked of SportPadi and not answered yet (2A).
+                    if (t.refundRequest?.open == true &&
+                        t.refundRequest?.dueAt != null) ...[
+                      const SizedBox(height: 6),
+                      Text(
+                          context.l10n.wallet_askRefundStatusOpenShort(
+                              lagosDay(t.refundRequest!.dueAt!)),
+                          style: TextStyle(
+                              color: ready
+                                  ? const Color(0xFFFFB57D)
+                                  : p.orangeInk,
+                              fontSize: 12.5,
+                              fontWeight: FontWeight.w600)),
                     ],
                     if (ward != null) ...[
                       const SizedBox(height: 8),
@@ -518,6 +629,21 @@ class _LiveTicketSheetState extends ConsumerState<_LiveTicketSheet> {
     super.dispose();
   }
 
+  /// Read this ticket again after a refund request was sent or cancelled, so
+  /// "Ask for a refund" and the request's status follow the server.
+  Future<void> _reloadTicket() async {
+    ref.invalidate(myTicketsProvider);
+    try {
+      final repo = ref.read(paymentsRepositoryProvider);
+      final all = await repo.myTickets();
+      final fresh = all.where((x) => x.code == _t.code).toList();
+      final t = fresh.isNotEmpty ? fresh.first : await repo.receipt(_t.code);
+      if (mounted) setState(() => _t = t);
+    } catch (_) {
+      // Offline for a moment: the panel keeps the server's last answer.
+    }
+  }
+
   Future<void> _refresh() async {
     try {
       final all = await ref.read(paymentsRepositoryProvider).myTickets();
@@ -543,7 +669,12 @@ class _LiveTicketSheetState extends ConsumerState<_LiveTicketSheet> {
     final t = _t;
     final used = t.redeemedAt != null;
     // Its recurring cycle ended: paid, but no longer admits anyone.
-    final usedUp = t.usedUp;
+    final usedUp = !t.isRefundRow && t.usedUp;
+    // A refunded / cancelled / failed purchase admits no one: no QR (a
+    // pending one keeps its "appears once it has gone through" line).
+    final notValid = t.isRefundRow && t.status != 'pending';
+    final refundLabel = t.refundLabel;
+    final refundLine = t.refundLine;
     final valid = validityRange(t.validFrom, t.validUntil);
     final ward = t.forWard;
     return Container(
@@ -642,11 +773,12 @@ class _LiveTicketSheetState extends ConsumerState<_LiveTicketSheet> {
                               child: Text(
                                   used
                                       ? context.l10n.wallet_used
-                                      : usedUp
-                                          ? context.l10n.wallet_usedUp
-                                          : t.status == 'paid'
-                                              ? context.l10n.wallet_valid2
-                                              : capitalizeFirst(t.status),
+                                      : t.isRefundRow && refundLabel != null
+                                          ? refundLabel
+                                          : usedUp
+                                              ? context.l10n.wallet_usedUp
+                                              // Never the raw English status.
+                                              : t.statusLabel,
                                   style: TextStyle(
                                       color: used
                                           ? const Color(0xFF6EDC9E)
@@ -750,6 +882,44 @@ class _LiveTicketSheetState extends ConsumerState<_LiveTicketSheet> {
                                           color: p.muted,
                                           fontSize: 12.5,
                                           height: 1.45)),
+                                ]),
+                              )
+                            : notValid
+                            // Refunded / cancelled / failed — no QR: it would
+                            // only be turned away at the gate.
+                            ? Container(
+                                padding: const EdgeInsets.symmetric(
+                                    vertical: 26, horizontal: 16),
+                                decoration: BoxDecoration(
+                                  color: p.surface2,
+                                  borderRadius: BorderRadius.circular(22),
+                                ),
+                                child: Column(children: [
+                                  Container(
+                                    width: 64,
+                                    height: 64,
+                                    decoration: BoxDecoration(
+                                        color: p.surface,
+                                        shape: BoxShape.circle),
+                                    child: Icon(Icons.event_busy_outlined,
+                                        size: 30, color: p.muted),
+                                  ),
+                                  const SizedBox(height: 12),
+                                  Text(refundLabel ?? t.statusLabel,
+                                      textAlign: TextAlign.center,
+                                      style: TextStyle(
+                                          color: p.ink,
+                                          fontSize: 18,
+                                          fontWeight: FontWeight.w800)),
+                                  if (refundLine != null) ...[
+                                    const SizedBox(height: 2),
+                                    Text(refundLine,
+                                        textAlign: TextAlign.center,
+                                        style: TextStyle(
+                                            color: p.muted,
+                                            fontSize: 12.5,
+                                            height: 1.45)),
+                                  ],
                                 ]),
                               )
                             : !t.showsQr
@@ -863,6 +1033,48 @@ class _LiveTicketSheetState extends ConsumerState<_LiveTicketSheet> {
                   ),
                 ]),
           ),
+          // A refund in flight, sent or failed on this purchase.
+          if (refundLabel != null) ...[
+            const SizedBox(height: 14),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              decoration: BoxDecoration(
+                color: t.refundState == 'failed' ? p.liveTint : p.orangeTint,
+                borderRadius: BorderRadius.circular(18),
+              ),
+              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Padding(
+                  padding: const EdgeInsets.only(top: 1),
+                  child: Icon(Icons.undo_rounded,
+                      size: 16,
+                      color: t.refundState == 'failed' ? p.danger : p.orangeInk),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(refundLabel,
+                            style: TextStyle(
+                                color: t.refundState == 'failed'
+                                    ? p.danger
+                                    : p.orangeInk,
+                                fontSize: 13,
+                                fontWeight: FontWeight.w800)),
+                        if (refundLine != null)
+                          Text(refundLine,
+                              style: TextStyle(
+                                  color: t.refundState == 'failed'
+                                      ? p.danger
+                                      : p.orangeInk,
+                                  fontSize: 13,
+                                  height: 1.4,
+                                  fontWeight: FontWeight.w600)),
+                      ]),
+                ),
+              ]),
+            ),
+          ],
           const SizedBox(height: 14),
           // Full receipt: what was actually paid, and for what.
           GlassCard(
@@ -901,6 +1113,9 @@ class _LiveTicketSheetState extends ConsumerState<_LiveTicketSheet> {
                 _kv(p, context.l10n.wallet_cycleEnded, shortDay(t.validUntil ?? t.expiredAt!)),
             ]),
           ),
+          // Payments 2A (§4.8 R11): on a ticket SportPadi sold, its support
+          // line and — when the server allows it — "Ask for a refund".
+          AskRefundPanel(ticket: t, onChanged: _reloadTicket),
         ]),
       ),
     );

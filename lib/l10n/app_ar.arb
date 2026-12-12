@@ -1194,7 +1194,7 @@
     }
   },
   "event_eventCancelled": "تم إلغاء الفعالية",
-  "event_refundsCouldntBeProcessedCheck": "{count, plural, zero{لا توجد عمليات استرداد متعثرة.} one{تعذّرت معالجة عملية استرداد واحدة — تحقّق من المحفظة.} two{تعذّرت معالجة عمليتَي استرداد — تحقّق من المحفظة.} few{تعذّرت معالجة {count} عمليات استرداد — تحقّق من المحفظة.} many{تعذّرت معالجة {count} عملية استرداد — تحقّق من المحفظة.} other{تعذّرت معالجة {count} عملية استرداد — تحقّق من المحفظة.}}",
+  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{تعذّرت معالجة استرداد واحد — راجع مدفوعات تذاكر المجموعة.} other{تعذّرت معالجة {count} من الاستردادات — راجع مدفوعات تذاكر المجموعة.}}",
   "@event_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -3169,7 +3169,7 @@
   "group_manage": "إدارة",
   "group_following": "تتابعها",
   "group_followGroup": "متابعة المجموعة",
-  "group_unlockTheWalletToReceive": "فعّل المحفظة لاستلام المدفوعات",
+  "group_unlockTheWalletToReceive": "افتح مدفوعات المجموعة لتلقّي الأموال",
   "group_sellTicketsCollectDuesAnd": "بِع التذاكر، واجمع الاشتراكات، واستلم أموالك مباشرة في حسابك المصرفي.",
   "group_rankingsRecords": "الترتيب والأرقام القياسية",
   "group_membershipRequests": "طلبات العضوية",
@@ -3209,7 +3209,7 @@
   "group_actionNeededVerifyYourIdentity": "إجراء مطلوب — تحقّق من هويتك مع Stripe",
   "group_actionNeededFinishStripeSetup": "إجراء مطلوب — أكمل إعداد Stripe",
   "group_stripeIsReviewingYourDetails": "تراجع Stripe بياناتك",
-  "group_collectWithdraw": "التحصيل والسحب",
+  "group_collectWithdraw": "حصّل واحصل على أموالك",
   "group_plan": "الباقة",
   "group_upgradeUnlockMore": "قم بالترقية واحصل على المزيد",
   "group_tickets": "التذاكر",
@@ -3238,7 +3238,7 @@
     }
   },
   "group_pastEvents": "الفعاليات السابقة",
-  "group_getPaidWithTheGroup": "استلم أموالك عبر محفظة المجموعة",
+  "group_getPaidWithTheGroup": "احصل على أموالك عبر مجموعتك",
   "group_upgradeToAPaidPlan": "قم بالترقية إلى باقة مدفوعة لتفعيل المدفوعات لمجموعتك.",
   "group_maybeLater": "ربما لاحقًا",
   "group_proceed": "متابعة",
@@ -3378,7 +3378,7 @@
   "group_confirm": "تأكيد",
   "group_yourFee": "رسومك",
   "group_howTheFeeWorks": "كيف تعمل الرسوم",
-  "group_yourWalletComesFromA": "— محفظتك مفعّلة عبر رمز ترويجي، والرسوم تتبع باقة {name} الخاصة بك، لا الرمز",
+  "group_yourWalletComesFromA": "— مدفوعات مجموعتك مصدرها رمز ترويجي، والرسوم تتبع خطة {name} لا الرمز",
   "@group_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -3481,7 +3481,7 @@
   "group_current": "الحالية",
   "group_planSportPadiKeeps": "، يحتفظ SportPadi بـ",
   "group_ofEachPayment": "من كل دفعة (",
-  "group_theFeeFollowsYourPlan": "). الرسوم تتبع باقتك لا الرمز الترويجي — تظهر في كل دفعة، ويجمعها كشف محفظتك كل شهر.",
+  "group_theFeeFollowsYourPlan": "). الرسوم تتبع باقتك لا الرمز الترويجي — تظهر في كل دفعة، ويجمعها كشفك الشهري.",
   "group_yourCodes": "رموزك",
   "group_noPromoCodesActivatedYet": "لم تُفعَّل أي رموز ترويجية بعد.",
   "group_active": "نشط",
@@ -3868,11 +3868,11 @@
   "group_rulesWhatTeamsShouldKnow": "القواعد وما يجب أن تعرفه الفرق",
   "group_formatSquadSizeKitKick": "النظام، وحجم التشكيلة، والطقم، وموعد الانطلاق، وسياسة الاسترداد…",
   "group_entryFee": "رسوم الاشتراك",
-  "group_activateYourGroupWalletTo": "فعّل محفظة مجموعتك لفرض رسوم اشتراك على الفرق المدعوة.",
-  "group_eachTeamPaysThisInto": "يدفع كل فريق هذا المبلغ إلى محفظتك عند تسجيله.",
+  "group_activateYourGroupWalletTo": "أعدّ مدفوعات مجموعتك لتفرض رسوم مشاركة على الفرق المدعوة.",
+  "group_eachTeamPaysThisInto": "يدفع كل فريق هذا المبلغ لمجموعتك عند التسجيل.",
   "group_eachInvitedTeamPays": "يدفع كل فريق مدعو",
   "group_theInvitedTeamPays": "يدفع الفريق المدعو",
-  "group_thisIntoYourWalletAs": "{value} هذا المبلغ إلى محفظتك كجزء من القبول.",
+  "group_thisIntoYourWalletAs": "{value} هذا المبلغ لمجموعتك كجزء من القبول.",
   "@group_thisIntoYourWalletAs": {
     "placeholders": {
       "value": {
@@ -3958,7 +3958,7 @@
   "group_gotACodeFromSportPadi": "لديك رمز من SportPadi؟ طبّقه على هذه المجموعة.",
   "group_applying": "جارٍ التطبيق…",
   "group_applyCode": "تطبيق الرمز",
-  "group_onThePlanSportPadiKeeps": "في باقة {value}، يحتفظ SportPadi بـ {value2} من كل دفعة ({value3}). الرسوم تتبع باقتك لا الرمز الترويجي — تظهر في كل دفعة، ويجمعها كشف محفظتك كل شهر.",
+  "group_onThePlanSportPadiKeeps": "في باقة {value}، يحتفظ SportPadi بـ{value2} من كل دفعة ({value3}). الرسوم تتبع باقتك لا الرمز الترويجي — تظهر في كل دفعة، ويجمعها كشفك الشهري.",
   "@group_onThePlanSportPadiKeeps": {
     "placeholders": {
       "value": {
@@ -4644,7 +4644,7 @@
   "group_sellTicketsForEvents": "بِع تذاكر للفعاليات",
   "group_chargeForEntryDuesOr": "تقاضَ رسوم الدخول أو الاشتراكات أو أي مناسبة لمرة واحدة مثل حفلة شواء.",
   "group_moneyLandsInYourBank": "تصل الأموال إلى حسابك المصرفي",
-  "group_paymentsCollectInYourGroup": "تُجمع المدفوعات في محفظة مجموعتك وتسحبها إلى حسابك المصرفي.",
+  "group_paymentsCollectInYourGroup": "تُحصَّل المدفوعات لمجموعتك وتُدفع إلى حسابك المصرفي.",
   "group_qrCheckIn": "تسجيل الحضور برمز QR",
   "group_everyPaidTicketGetsA": "كل تذكرة مدفوعة تحصل على إيصال برمز QR تمسحه عند البوابة.",
   "group_fullPaymentRecords": "سجلات مدفوعات كاملة",
@@ -4753,6 +4753,7 @@
       }
     }
   },
+  "group_walletEarnings": "الأرباح",
   "team_teamLogoUpdated": "تم تحديث شعار الفريق",
   "team_couldNotUpdateLogo": "تعذّر تحديث الشعار",
   "team_imageMustBeUnder5mb": "يجب أن يكون حجم الصورة أقل من 5 ميغابايت",
@@ -5270,7 +5271,7 @@
     }
   },
   "tournament_tournamentCancelled": "تم إلغاء البطولة",
-  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, zero{لا توجد عمليات استرداد متعثرة.} one{تعذّرت معالجة عملية استرداد واحدة — تحقّق من المحفظة.} two{تعذّرت معالجة عمليتَي استرداد — تحقّق من المحفظة.} few{تعذّرت معالجة {count} عمليات استرداد — تحقّق من المحفظة.} many{تعذّرت معالجة {count} عملية استرداد — تحقّق من المحفظة.} other{تعذّرت معالجة {count} عملية استرداد — تحقّق من المحفظة.}}",
+  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{تعذّرت معالجة استرداد واحد — راجع مدفوعات تذاكر المجموعة.} other{تعذّرت معالجة {count} من الاستردادات — راجع مدفوعات تذاكر المجموعة.}}",
   "@tournament_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -7272,7 +7273,7 @@
   "auth_whatGetsDeleted": "ما الذي يُحذف",
   "auth_immediatelyYourNameUsernameProfile": "فورًا: اسمك، واسم المستخدم، وصورة الملف الشخصي، والنبذة، وتاريخ الميلاد، وعنوان البريد الإلكتروني، وبيانات تسجيل الدخول والجلسات، وبطاقات الدفع المحفوظة، وعضويات المجموعات والمتابعات، واهتمامات الفعاليات، ورموز الإشعارات والإشعارات. تُحفظ نسخة استرداد لمدة 30 يومًا في حال الحذف عن طريق الخطأ — تواصل مع الدعم خلال هذه المدة لاستعادة حسابك. بعد 30 يومًا تُتلف النسخة ويصبح الحذف نهائيًا ولا رجعة فيه.",
   "auth_whatIsKept": "ما الذي يُحتفظ به",
-  "auth_paymentAndAttendanceRecordsTicket": "سجلات المدفوعات والحضور (مشتريات التذاكر، والغرامات، وعمليات السحب) سجلات مالية يتعين على المجموعات التي دفعت لها الاحتفاظ بها؛ وتبقى في دفاتر تلك المجموعات منسوبة إلى «مستخدم محذوف»، دون أي اسم أو اسم مستخدم أو صورة أو بريد إلكتروني.",
+  "auth_paymentAndAttendanceRecordsTicket": "سجلات المدفوعات والحضور (مشتريات التذاكر، والغرامات، والدفعات) سجلات مالية يتعين على المجموعات التي دفعت لها الاحتفاظ بها؛ وتبقى في دفاتر تلك المجموعات منسوبة إلى «مستخدم محذوف»، دون أي اسم أو اسم مستخدم أو صورة أو بريد إلكتروني.",
   "auth_couldNotSendResetLink": "تعذّر إرسال رابط إعادة التعيين",
   "auth_aNewLinkIsOn": "رابط جديد في الطريق.",
   "auth_checkYourInbox": "تحقّق من بريدك الوارد",
@@ -7429,7 +7430,7 @@
   "auth_myTickets": "تذاكري",
   "auth_myFines": "غراماتي",
   "auth_planBilling": "الباقة والفوترة",
-  "auth_wallet": "المحفظة",
+  "auth_wallet": "مدفوعات المجموعة",
   "auth_ticketSales": "مبيعات التذاكر",
   "auth_promoCodes": "الرموز الترويجية",
   "auth_sportPadiNowLivesInThe": "SportPadi أصبح الآن في التطبيق",
@@ -12244,7 +12245,7 @@
   "inbox_ticketsPayments": "التذاكر والمدفوعات",
   "inbox_purchaseConfirmationsRefundsAndCheck": "تأكيدات الشراء وعمليات الاسترداد وتحديثات تسجيل الحضور.",
   "inbox_groupAdminAlerts": "تنبيهات مشرفي المجموعات",
-  "inbox_withdrawalApprovalsAndNewFollowers": "الموافقات على السحب والمتابعون الجدد للمجموعات التي تديرها.",
+  "inbox_withdrawalApprovalsAndNewFollowers": "إشعارات الدفعات والمتابعون الجدد للمجموعات التي تديرها.",
   "inbox_openSettings": "فتح الإعدادات",
   "inbox_turnOnNotifications": "تفعيل الإشعارات",
   "inbox_notNow": "ليس الآن",
@@ -12564,9 +12565,9 @@
   "wallet_enterAnAmount": "أدخل مبلغًا",
   "wallet_addAtLeastOneUser": "أضف مستخدمًا واحدًا على الأقل",
   "wallet_fines": "الغرامات",
-  "wallet_finesNeedTheWalletFeature": "تتطلب الغرامات ميزة المحفظة",
+  "wallet_finesNeedTheWalletFeature": "تحتاج الغرامات إلى ميزة مدفوعات المجموعة",
   "wallet_upgradePlan": "ترقية الباقة",
-  "wallet_finesAreCollectedIntoThe": "تُحصَّل الغرامات في محفظة المجموعة، لذا تأتي مع الباقات التي تتضمنها. رقِّ باقة المجموعة لإصدار غرامات بعملة محفظتك.",
+  "wallet_finesAreCollectedIntoThe": "تُحصَّل الغرامات عبر مدفوعات مجموعتك، لذا تأتي مع الخطط التي تتضمنها. رقِّ خطة المجموعة لفرض غرامات بعملة مجموعتك.",
   "wallet_onlyGroupAdminsCanManage2": "لا يمكن إدارة الغرامات إلا لمشرفي المجموعة.",
   "wallet_outstanding": "المستحقات",
   "wallet_nothingOwed": "لا مستحقات",
@@ -12577,7 +12578,7 @@
   "wallet_pardon": "عفو",
   "wallet_fineName": "اسم الغرامة",
   "wallet_eGMissedMatchLate": "مثلًا: غياب عن مباراة، تأخر في الوصول",
-  "wallet_amountWalletCurrency": "المبلغ (عملة المحفظة)",
+  "wallet_amountWalletCurrency": "المبلغ (عملة المجموعة)",
   "wallet_whoToFine": "من ستُغرّم",
   "wallet_remove": "إزالة {displayName}",
   "@wallet_remove": {
@@ -12676,7 +12677,7 @@
   "wallet_couldNotUpdateTicket": "تعذّر تحديث التذكرة",
   "wallet_ticketDeleted": "تم حذف التذكرة",
   "wallet_couldNotDeleteTicket": "تعذّر حذف التذكرة",
-  "wallet_activateYourGroupWalletFirst": "فعّل محفظة مجموعتك أولًا — فهي تحدد عملة التذاكر.",
+  "wallet_activateYourGroupWalletFirst": "أعدّ مدفوعات مجموعتك أولًا — فهي تحدّد عملة التذاكر.",
   "wallet_giveTheTicketATitle": "أعطِ التذكرة عنوانًا",
   "wallet_enterAPriceGreaterThan": "أدخل سعرًا أكبر من صفر",
   "wallet_pickTheTournamentThisTicket": "اختر البطولة الخاصة بهذه التذكرة",
@@ -12711,7 +12712,7 @@
   "wallet_event": "فعالية",
   "wallet_tournament": "بطولة",
   "wallet_nextCycleOnSale": "الدورة التالية · معروضة للبيع",
-  "wallet_pausedNeedsGroupWallet": "متوقفة مؤقتًا · تحتاج إلى محفظة المجموعة",
+  "wallet_pausedNeedsGroupWallet": "متوقفة · تحتاج إلى مدفوعات المجموعة",
   "wallet_endedCycle": "دورة منتهية",
   "wallet_hidden": "مخفية",
   "wallet_tickets": "التذاكر",
@@ -12719,9 +12720,9 @@
   "wallet_active": "نشط",
   "wallet_sold3": "المبيعة",
   "wallet_newTicket": "تذكرة جديدة",
-  "wallet_activateYourWalletToSell": "فعّل محفظتك لبيع التذاكر",
-  "wallet_goToWallet": "الانتقال إلى المحفظة",
-  "wallet_ticketPricesUseYourWallets": "تستخدم أسعار التذاكر عملة التسوية في محفظتك، لذا تحتاج إلى محفظة قبل إنشاء التذاكر.",
+  "wallet_activateYourWalletToSell": "أعدّ المدفوعات لبيع التذاكر",
+  "wallet_goToWallet": "إعداد المدفوعات",
+  "wallet_ticketPricesUseYourWallets": "تستخدم أسعار التذاكر عملة دفعات مجموعتك، لذا يجب إعداد المدفوعات قبل إنشاء التذاكر.",
   "wallet_noTicketsYet": "لا توجد تذاكر بعد",
   "wallet_createAPaidTicketFor": "أنشئ تذكرة مدفوعة لفعالية أو اشتراكات أو مناسبة لمرة واحدة مثل حفلة شواء.",
   "wallet_createYourFirstTicket": "أنشئ تذكرتك الأولى",
@@ -12740,7 +12741,7 @@
   "wallet_uploadAFlier": "رفع ملصق",
   "wallet_shownToPlayers169": "يظهر للاعبين · الأفضل بنسبة 16:9",
   "wallet_price": "السعر",
-  "wallet_ticketsAreSoldInYour": "تُباع التذاكر بعملة محفظتك ({walletCurrency}).",
+  "wallet_ticketsAreSoldInYour": "تُباع التذاكر بعملة مجموعتك ({walletCurrency}).",
   "@wallet_ticketsAreSoldInYour": {
     "placeholders": {
       "walletCurrency": {
@@ -13070,7 +13071,7 @@
   "wallet_theFreePlanHasNo": "الباقة المجانية بلا فوترة — يمكنك التبديل إليها في أي وقت.",
   "wallet_chooseABillingCycle": "اختر دورة الفوترة",
   "wallet_secureCheckoutViaStripeCancel": "دفع آمن عبر Stripe · ألغِ في أي وقت",
-  "wallet_upgradeYourPlanToEnable": "رقِّ باقتك لتفعيل محفظة المجموعة",
+  "wallet_upgradeYourPlanToEnable": "رقِّ خطتك لتشغيل مدفوعات المجموعة",
   "wallet_enterABankAndAccount": "أدخل البنك ورقم الحساب أولًا",
   "wallet_accountVerified": "تم التحقق من الحساب: {accountName}",
   "@wallet_accountVerified": {
@@ -13088,13 +13089,13 @@
   "wallet_selectABankAndEnter": "اختر بنكًا وأدخل رقم الحساب",
   "wallet_enterTheOrganizersFirstAnd": "أدخل الاسم الأول واسم العائلة للمنظّم",
   "wallet_accountSavedFinishingSetupWith": "تم حفظ الحساب — جارٍ إكمال الإعداد مع المزوّد…",
-  "wallet_walletActivated": "تم تفعيل المحفظة! 🎉",
-  "wallet_couldNotActivateWallet": "تعذّر تفعيل المحفظة",
+  "wallet_walletActivated": "تم إعداد المدفوعات! 🎉",
+  "wallet_couldNotActivateWallet": "تعذّر إعداد المدفوعات",
   "wallet_addPayoutAccount": "إضافة حساب الصرف",
   "wallet_loadingCountries": "جارٍ تحميل الدول…",
   "wallet_noCountriesEnabledYet": "لا توجد دول مفعّلة بعد",
-  "wallet_noCountriesAreEnabledFor": "لا توجد دول مفعّلة لتفعيل المحفظة بعد. يمكن لمشرف المنصة تفعيل الدول من لوحة تحكم المالك.",
-  "wallet_whereThisGroupsMoneyIs": "الحساب الذي تُسحب إليه أموال هذه المجموعة. تذهب البيانات المصرفية مباشرة إلى مزوّد الدفع؛ وتُجمع الإيرادات في محفظتك وتسحبها من هنا.",
+  "wallet_noCountriesAreEnabledFor": "لم تُفعَّل أي دولة لمدفوعات المجموعات بعد. يمكن لمشرف المنصة تفعيل الدول من وحدة تحكم المالك.",
+  "wallet_whereThisGroupsMoneyIs": "الجهة التي تُدفع إليها أموال هذه المجموعة. تذهب البيانات المصرفية مباشرة إلى مزوّد الدفع.",
   "wallet_payoutDetails": "بيانات الصرف",
   "wallet_country": "الدولة",
   "wallet_selectCountry": "اختر الدولة",
@@ -13121,7 +13122,7 @@
   "wallet_stateRegion": "الولاية/المنطقة",
   "wallet_postalCode": "الرمز البريدي",
   "wallet_wePreFillTheseInto": "نعبّئ هذه البيانات مسبقًا في حسابك على Stripe لتكون الخطوات التالية قصيرة. بعد الإرسال، يتولى Stripe الأمر على مرحلتين: أولًا نموذجه (قبول الشروط وإضافة بنكك)، ثم التحقق من الهوية — صورة هوية وصورة سيلفي مباشرة. لا يُفعَّل الصرف إلا بعد إتمام الخطوتين؛ وتتابع صفحة محفظتك أين وصلت. يذهب الصرف مباشرة إلى بنكك — ولا تحتفظ SportPadi بأموالك أبدًا.",
-  "wallet_activateWallet": "تفعيل المحفظة",
+  "wallet_activateWallet": "إعداد المدفوعات",
   "wallet_createAccountContinue": "إنشاء الحساب والمتابعة",
   "wallet_onlyGroupAdminsCanReview": "لا يمكن مراجعة عمليات السحب إلا لمشرفي المجموعة",
   "wallet_approvedProcessingThePayout": "تمت الموافقة — جارٍ معالجة الصرف.",
@@ -13182,7 +13183,7 @@
   "wallet_approved": "تمت الموافقة",
   "wallet_rejected": "مرفوض",
   "wallet_by": "بواسطة",
-  "wallet_walletActivated2": "تم تفعيل المحفظة 🎉",
+  "wallet_walletActivated2": "تم إعداد المدفوعات 🎉",
   "wallet_stripeStillNeedsTakingYou": "لا يزال Stripe يحتاج إلى {value} — جارٍ نقلك إلى هناك…",
   "@wallet_stripeStillNeedsTakingYou": {
     "placeholders": {
@@ -13208,8 +13209,8 @@
   "wallet_addAPrimaryCard": "أضف بطاقة أساسية",
   "wallet_planRenewalsAreTakenFrom": "تُخصم تجديدات الباقة من هذه المحفظة أولًا — لكن إن لم يكفِ الرصيد، نحتاج إلى بطاقة احتياطية. وبدونها، يؤدي تكرار فشل التجديد إلى خفض المجموعة إلى الفئة المجانية.",
   "wallet_loadingWallet": "جارٍ تحميل المحفظة…",
-  "wallet_theWalletIsAPaid": "المحفظة ميزة مدفوعة",
-  "wallet_yourGroupsCurrentPlanDoesnt": "لا تتضمن الباقة الحالية لمجموعتك محفظة المجموعة. رقِّ إلى Basic أو Pro لبيع التذاكر وتحصيل المدفوعات.",
+  "wallet_theWalletIsAPaid": "مدفوعات المجموعة ميزة مدفوعة",
+  "wallet_yourGroupsCurrentPlanDoesnt": "لا تتضمن خطة مجموعتك الحالية مدفوعات المجموعة. رقِّ الخطة إلى Basic أو Pro لبيع التذاكر وتحصيل المدفوعات.",
   "wallet_seePlans": "عرض الباقات",
   "wallet_accountDetails": "بيانات الحساب",
   "wallet_identityCheck": "التحقق من الهوية",
@@ -13282,7 +13283,7 @@
   "wallet_checksAgainAutomatically": "يُعاد التحقق تلقائيًا",
   "wallet_orStartOverWithDifferent": "أو ابدأ من جديد ببيانات مختلفة",
   "wallet_setUpPaymentCollection": "إعداد تحصيل المدفوعات",
-  "wallet_connectYourGroupsBankOnce": "اربط بنك مجموعتك مرة واحدة. تُجمع أموال التذاكر في محفظتك، وتُحتجز لفترة قصيرة لتغطية عمليات الاسترداد، ثم تسحبها إلى ذلك البنك — تأخذ SportPadi رسومها عند الدفع (نسبة باقتك إضافة إلى معالجة البطاقات، وتظهر في كل دفعة).",
+  "wallet_connectYourGroupsBankOnce": "اربط بنك مجموعتك مرة واحدة. تُحجز أموال التذاكر لفترة قصيرة لتغطية الاستردادات، ثم تُدفع إلى ذلك البنك — يأخذ SportPadi رسومه عند الدفع (نسبة خطتك إضافةً إلى معالجة البطاقة، وتظهر في كل دفعة).",
   "wallet_connectBank": "ربط البنك",
   "wallet_testModeNoRealMoney": "وضع الاختبار — لا تتحرك أموال حقيقية",
   "wallet_paymentsPaused": "المدفوعات متوقفة مؤقتًا",
@@ -13691,7 +13692,7 @@
   "wallet_manageSubscription": "إدارة الاشتراك",
   "wallet_withApplePrices": "مع Apple، الأسعار",
   "wallet_prices": "الأسعار",
-  "wallet_areSetAndBilledBy": "{value} تحددها Apple وتفوترها بعملة بلدك في App Store — لا بعملة محفظة المجموعة. تتجدد الباقات تلقائيًا حتى إلغائها. يمكنك الإلغاء في أي وقت من إعدادات اشتراكات Apple؛ الإلغاء يوقف التجديد التالي وتستمر الباقة حتى نهاية الفترة التي دفعت ثمنها.",
+  "wallet_areSetAndBilledBy": "{value} تحددها Apple وتفوترها بعملة بلدك في App Store — لا بعملة المجموعة. تتجدد الباقات تلقائيًا حتى إلغائها. يمكنك الإلغاء في أي وقت من إعدادات اشتراكات Apple؛ الإلغاء يوقف التجديد التالي وتستمر الباقة حتى نهاية الفترة التي دفعت ثمنها.",
   "@wallet_areSetAndBilledBy": {
     "placeholders": {
       "value": {
@@ -13942,8 +13943,8 @@
   "wallet_everythingIsSubmittedTheProvider": "تم إرسال كل شيء — يراجعه مزوّد الدفع الآن.",
   "wallet_theProviderDeclinedThisAccount": "رفض مزوّد الدفع هذا الحساب. تواصل مع الدعم.",
   "wallet_withdrawalRequestedEveryGroupAdmin2": "تم طلب السحب — أُبلغ جميع مشرفي المجموعة. المبلغ محجوز حتى تتم الموافقة عليه أو رفضه.",
-  "wallet_theWalletIsntEnabledFor": "المحفظة غير مفعّلة لهذه المجموعة",
-  "wallet_ticketSalesAGroupBalance": "بيع التذاكر ورصيد المجموعة والسحب إلى حسابك المصرفي غير مفعّلة لهذه المجموعة بعد.",
+  "wallet_theWalletIsntEnabledFor": "المدفوعات غير مفعّلة لهذه المجموعة",
+  "wallet_ticketSalesAGroupBalance": "بيع التذاكر والدفعات إلى حسابك المصرفي غير مفعّلين لهذه المجموعة بعد.",
   "wallet_connectBankOpensBrowser": "ربط الحساب المصرفي (يفتح المتصفح)",
   "wallet_bankDetailsAreEnteredOn": "تُدخل البيانات المصرفية في نموذج ويب آمن. عُد إلى هنا عند الانتهاء.",
   "wallet_testModeNoRealMoney2": "🧪 وضع الاختبار — لا تنتقل أموال حقيقية",
@@ -14349,7 +14350,7 @@
   "wallet_theGroupPaysTheFeesQ": "تدفع المجموعة الرسوم؟",
   "wallet_feesAreAddedOnTopOfYourPrice": "تُضاف الرسوم فوق سعرك عند الدفع. تستلم السعر كاملًا.",
   "wallet_buyersSeeAndPayExactly": "يرى المشترون سعرك ويدفعونه تمامًا. تُقتطع الرسوم مما تستلمه.",
-  "wallet_yourWalletComesFromA": "— محفظتك مفعّلة عبر رمز ترويجي، والرسوم تتبع باقة {name} الخاصة بك، لا الرمز",
+  "wallet_yourWalletComesFromA": "— مدفوعات مجموعتك مصدرها رمز ترويجي، والرسوم تتبع خطة {name} لا الرمز",
   "@wallet_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -14676,6 +14677,677 @@
       }
     }
   },
+  "wallet_heldByDispute": "محجوز بسبب اعتراض",
+  "wallet_heldByDisputeTip": "اعترض مشترٍ على دفعة لدى بنكه. هذا المبلغ محجوز حتى يُحسم الاعتراض.",
+  "wallet_payoutsPausedUntil": "عمليات الصرف متوقفة حتى {date} لأن حساب الصرف تغيّر.",
+  "@wallet_payoutsPausedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_withdrawalWithSportpadi": "{amount} بانتظار مراجعة SportPadi.",
+  "@wallet_withdrawalWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutsAreAutomatic": "يصرف SportPadi مستحقات هذه المجموعة تلقائيًا.",
+  "wallet_bankChangePending": "طلب {name} تغيير حساب الصرف إلى {bank} المنتهي بـ{last4}. لا يسري التغيير إلا إذا أكده مشرف آخر قبل {date}.",
+  "@wallet_bankChangePending": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeConfirm": "تأكيد",
+  "wallet_bankChangeReject": "رفض",
+  "wallet_bankChangePendingMine": "تغيير حساب الصرف الذي طلبته بانتظار تأكيد مشرف آخر. حتى ذلك الحين تستمر عمليات الصرف إلى الحساب الحالي.",
+  "wallet_bankChangeApplied": "تم تأكيد حساب الصرف الجديد.",
+  "wallet_bankChangeWasRejected": "رُفض التغيير. تستمر عمليات الصرف إلى الحساب الحالي.",
+  "wallet_payoutsUnavailable": "عمليات الصرف غير متاحة مؤقتًا — يرتّب SportPadi الأمر مع مزوّد الدفع. لم يُخصم أي مبلغ.",
+  "wallet_frozenCanStillWithdraw": "لم تعد هذه الخطة تشمل المدفوعات، لذلك لا يمكن للمجموعة البيع — لكن يمكن صرف المال الذي أُفرج عنه.",
+  "wallet_bankChangeWarning": "تغيير حساب الصرف يلغي أي عملية صرف قيد الانتظار، ويُبلَّغ جميع المشرفين.",
+  "wallet_bankChangeNeedsConfirm": "تم الحفظ. يجب أن يؤكد مشرف آخر التغيير قبل أن يسري.",
+  "wallet_bankChangePendingHolder": "طلب {name} تغيير بيانات صاحب حساب الصرف {bank} المنتهي بـ{last4}، ويبقى الحساب المصرفي نفسه. لا يسري التغيير إلا إذا أكده مشرف آخر قبل {date}.",
+  "@wallet_bankChangePendingHolder": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangePendingOther": "طلب {name} تغيير حساب الصرف. لا يمكن تأكيده إلا لمشرف كان مشرفًا بالفعل عند طلبه، ومشرفًا منذ 7 أيام على الأقل.",
+  "@wallet_bankChangePendingOther": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeAccount": "الحساب: {bank} المنتهي بـ{last4}",
+  "@wallet_bankChangeAccount": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeWhatChanges": "ما الذي يتغيّر:",
+  "wallet_bankChangeChangedDestination": "الحساب المصرفي",
+  "wallet_bankChangeNameEntered": "الاسم الذي أدخله المشرف: {name}",
+  "@wallet_bankChangeNameEntered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBank": "الاسم لدى البنك: {name}",
+  "@wallet_bankChangeNameAtBank": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBankUnknown": "الاسم لدى البنك: غير متاح",
+  "wallet_bankChangeNewEmail": "البريد الإلكتروني الجديد للتواصل: {email}",
+  "@wallet_bankChangeNewEmail": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameMismatch": "الاسم لدى البنك لا يطابق الاسم المُدخل. تحقّق من أن هذا الحساب يخص المجموعة قبل تأكيده.",
+  "wallet_withdrawalNameMismatch": "الاسم لدى البنك لا يطابق الاسم المُدخل لهذا الحساب. تحقّق من أنه يخص المجموعة.",
+  "wallet_waitingForSportpadiReview": "بانتظار مراجعة SportPadi",
+  "wallet_waitingForSportpadiReviewLine": "يراجع SportPadi عملية الصرف هذه قبل إرسالها. يبقى {value} محجوزًا في الأثناء.",
+  "@wallet_waitingForSportpadiReviewLine": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_notApprovedBySportpadi": "لم يوافق عليه SportPadi{note}",
+  "@wallet_notApprovedBySportpadi": {
+    "placeholders": {
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_cancelledBankChanged": "أُلغي — تغيّر حساب الصرف",
+  "wallet_cancelledNotProcessed": "أُلغي — تعذّرت معالجته. لم يُخصم أي مبلغ.",
+  "wallet_approvedWaitingForSportpadi": "تمت الموافقة — بانتظار مراجعة SportPadi",
+  "wallet_payoutBeingChecked": "يجري التحقق من الصرف إلى البنك مع مزوّد الدفع.",
+  "wallet_refundRequested": "طُلب الاسترداد",
+  "wallet_refundRequestedLine": "طُلب استرداد {amount}. يصل عادةً خلال 10 أيام عمل.",
+  "@wallet_refundRequestedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundSent": "أُرسل الاسترداد",
+  "wallet_refundSentLine": "أُعيد {amount} إلى وسيلة الدفع الأصلية.",
+  "@wallet_refundSentLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundFailed": "فشل الاسترداد",
+  "wallet_refundFailedLine": "لم يكتمل استرداد {amount}. أُبلغ المنظم ويمكنه المحاولة مرة أخرى.",
+  "@wallet_refundFailedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundsHeading": "الاستردادات",
+  "wallet_paymentRefundedNoTicket": "لم تُصدر أي تذكرة لهذه الدفعة — يجري ردّ المبلغ إلى وسيلة الدفع الأصلية.",
+  "wallet_purchaseCancelledNoTicket": "أُلغيت عملية الشراء هذه، لذلك لم تُصدر أي تذكرة. إن خُصم منك مبلغ، فسيتواصل معك SportPadi بشأنه.",
+  "wallet_paymentConfirmedNotIssued": "تم تأكيد الدفع. {notIssued, plural, one{تعذّر إصدار تذكرة واحدة — يردّ SportPadi ما دُفع مقابلها أو سيتواصل معك.} two{تعذّر إصدار تذكرتين — يردّ SportPadi ما دُفع مقابلهما أو سيتواصل معك.} few{تعذّر إصدار {notIssued} تذاكر — يردّ SportPadi ما دُفع مقابلها أو سيتواصل معك.} many{تعذّر إصدار {notIssued} تذكرة — يردّ SportPadi ما دُفع مقابلها أو سيتواصل معك.} other{تعذّر إصدار {notIssued} تذكرة — يردّ SportPadi ما دُفع مقابلها أو سيتواصل معك.}}",
+  "@wallet_paymentConfirmedNotIssued": {
+    "placeholders": {
+      "notIssued": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_waitingForSportpadiCount": "{withSportpadi, plural, other{{withSportpadi} بانتظار مراجعة SportPadi}}",
+  "@wallet_waitingForSportpadiCount": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_withSportpadiShort": "{withSportpadi, plural, other{{withSportpadi} لدى SportPadi}}",
+  "@wallet_withSportpadiShort": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_ofWhichWithSportpadi": "من هذا المبلغ، {amount} بانتظار مراجعة SportPadi.",
+  "@wallet_ofWhichWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_walletEarnings": "الأرباح",
+  "wallet_loadingWalletEarnings": "جارٍ تحميل الأرباح…",
+  "wallet_onlyGroupAdminsCanManage3Earnings": "يمكن لمشرفي المجموعة فقط رؤية أرباح المجموعة",
+  "wallet_availableToWithdrawEarnings": "مستحق — في دفعتك التالية",
+  "wallet_availableToWithdraw2Earnings": "مستحق — في دفعتك التالية",
+  "wallet_tipAvailableToWithdrawEarnings": "{count, plural, =0{أموال التذاكر التي انتهت فترة انتظارها. يرسلها SportPadi إلى حسابك المصرفي في دفعتك التالية.} other{أموال التذاكر التي انتهت فترة انتظارها البالغة {count} يوم. يرسلها SportPadi إلى حسابك المصرفي في دفعتك التالية.}}",
+  "@wallet_tipAvailableToWithdrawEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_maturingEarnings": "في الطريق",
+  "wallet_maturingDHoldEarnings": "في الطريق (انتظار {maturationDays} يوم)",
+  "@wallet_maturingDHoldEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_maturingDaysEarnings": "في الطريق ({maturationDays} يوم)",
+  "@wallet_maturingDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_recentRevenueMaturesOverDaysEarnings": "تبقى الإيرادات الحديثة في الطريق لمدة {maturationDays} يوم لتغطية الاستردادات، ثم تصبح مستحقة في دفعتك التالية.",
+  "@wallet_recentRevenueMaturesOverDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipMaturingEarnings": "{count, plural, =0{إيرادات التذاكر الحديثة التي ما زالت في فترة الانتظار. تُحجز لتغطية الاستردادات، ثم تصبح مستحقة في دفعتك التالية.} other{إيرادات التذاكر الحديثة التي ما زالت في فترة الانتظار البالغة {count} يوم. تُحجز لتغطية الاستردادات، ثم تصبح مستحقة في دفعتك التالية.}}",
+  "@wallet_tipMaturingEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_settledToBankEarnings": "مدفوع",
+  "wallet_settledToYourBankEarnings": "مدفوع إلى حسابك المصرفي",
+  "wallet_tipSettledToBankEarnings": "كل ما دفعه SportPadi بالفعل إلى حسابك المصرفي.",
+  "wallet_withdrawalsEarnings": "الدفعات",
+  "wallet_withdrawalRequestsEarnings": "الدفعات",
+  "wallet_loadingWithdrawalsEarnings": "جارٍ تحميل الدفعات…",
+  "wallet_noWithdrawalsYetEarnings": "لا توجد دفعات بعد",
+  "wallet_noWithdrawalsYet2Earnings": "لا توجد دفعات بعد.",
+  "wallet_onlyGroupAdminsCanReviewEarnings": "يمكن لمشرفي المجموعة فقط رؤية الدفعات",
+  "wallet_requestsToPayTheWalletEarnings": "تظهر هنا دفعات SportPadi إلى حسابك المصرفي، مع ما غطّته كل منها.",
+  "wallet_whoRequestedWhoApprovedOrEarnings": "ما غطّته كل دفعة والرسوم المقتطعة وموعد وصولها إلى البنك.",
+  "wallet_everyRequestWillShowUpEarnings": "ستظهر هنا كل دفعة مع ما غطّته وموعد وصولها إلى البنك.",
+  "wallet_tipWithdrawalRequestsEarnings": "سجلّ الدفعات. يدفع SportPadi المستحق في كل يوم دفع؛ وتسجّل كل دفعة ما غطّته ورسوم التحويل المقتطعة وموعد استلام البنك لها.",
+  "wallet_tipActivityEarnings": "كل حركة في أرباحك: قيود التذاكر والاستردادات والرسوم والدفعات — السجل الكامل.",
+  "wallet_tipSettlementAccountEarnings": "الحساب المصرفي الذي يرسل إليه SportPadi دفعاتك. يوجد حساب واحد فقط لكل مجموعة؛ واستبداله يعيد تحقّق {provider} ويوقف الدفعات 72 ساعة على الأقل.",
+  "@wallet_tipSettlementAccountEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipTestModeEarnings": "هذه المجموعة متصلة في وضع الاختبار لدى {provider} — المدفوعات والدفعات محاكاة ولا تتحرك أموال حقيقية.",
+  "@wallet_tipTestModeEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_connectAPayoutEnabledBankEarnings": "أضف بياناتك المصرفية لتتلقّى الدفعات.",
+  "wallet_ticketRevenueCollectsInYourEarnings": "تُحتسب إيرادات التذاكر ضمن أرباحك بالسعر الكامل الذي تحدّده — يدفع المشترون الرسوم فوقه، وتُقتطع تكاليف معالجة البطاقات من تلك الرسوم، لا مما ربحته أبدًا. يدفعها SportPadi إلى حسابك المصرفي في يوم الدفع.",
+  "wallet_ticketRevenueCollectsInYour2Earnings": "تُحتسب إيرادات التذاكر ضمن أرباحك بالسعر الكامل الذي تحدّده — يدفع المشترون الرسوم فوقه، وتُقتطع تكاليف معالجة البطاقات من تلك الرسوم، لا مما ربحته أبدًا.{value}",
+  "@wallet_ticketRevenueCollectsInYour2Earnings": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_yourGroupsPlanHasEndedEarnings": "انتهت خطة مجموعتك، لذا أصبحت على الخطة المجانية وتوقّفت مدفوعات التذاكر والغرامات الجديدة. ما ربحته بالفعل يُدفع إلى حسابك المصرفي كالمعتاد، وسجلاتك آمنة — استأنف الخطة لتبدأ التحصيل من جديد.",
+  "wallet_newPaymentsAndWithdrawalsAreEarnings": "المدفوعات والدفعات الجديدة معلّقة لهذه المجموعة. كل ما دُفع سابقًا موجود في حسابك المصرفي وسجلاتك آمنة. مرّر الشاشة إلى الأسفل للتحديث — وإذا بقيت معلّقة فتواصل مع الدعم.",
+  "wallet_liveSalesAndWithdrawalsAreEarnings": "نشطة — المبيعات والدفعات مفعّلة.",
+  "wallet_pausedRecordsStayVisibleSalesEarnings": "متوقفة مؤقتًا — تبقى السجلات ظاهرة؛ والمبيعات والدفعات معلّقة.",
+  "wallet_planRenewalsAreTakenFromEarnings": "تُدفع تجديدات الخطة أولًا مما ربحته المجموعة — لكن إن لم يكفِ ذلك يومًا فنحتاج إلى بطاقة احتياطية. ومن دونها تؤدي التجديدات الفاشلة المتكررة إلى تخفيض المجموعة إلى المستوى المجاني.",
+  "wallet_walletDebitedEarnings": "أُعدّت الدفعة",
+  "wallet_earningsNextPayout": "الدفعة التالية: {date} · {amount}",
+  "@wallet_earningsNextPayout": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsInReview": "بانتظار مراجعة SportPadi",
+  "wallet_earningsDelayed": "متأخرة — يرتّبها SportPadi",
+  "wallet_earningsOnHold": "معلّقة: {reason}",
+  "@wallet_earningsOnHold": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsOnHoldBySportPadi": "علّق SportPadi دفعات هذه المجموعة.",
+  "wallet_earningsBankProblem": "لم نتمكّن من الدفع إلى حسابك المصرفي",
+  "wallet_earningsDetailsAreRight": "هذه البيانات صحيحة",
+  "wallet_earningsCarried": "مبلغ {amount} مستحق — يُرسل حين يبلغ {minimum}، أو بعد 30 يومًا دون جديد",
+  "@wallet_earningsCarried": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRefundsSinceLastPayout": "المبالغ المستردّة منذ دفعتك الأخيرة: {amount}",
+  "@wallet_earningsRefundsSinceLastPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRunPaused": "الدفعات التلقائية متوقفة مؤقتًا",
+  "wallet_earningsNextPayoutNothingDue": "الدفعة التالية: {date} · لا شيء مستحق بعد",
+  "@wallet_earningsNextPayoutNothingDue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsAutomaticNote": "يدفع SportPadi المستحق إلى حسابك المصرفي في كل يوم دفع — لا حاجة إلى أي طلب.",
+  "wallet_earningsInDebt": "تجاوزت المبالغ المستردّة والرسوم ما ربحته، لذا لا شيء مستحق بعد. تغطّي المبيعات الجديدة الفرق أولًا.",
+  "wallet_earningsOpenPayoutRef": "الدفعة {reference}",
+  "@wallet_earningsOpenPayoutRef": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsBankProblemHelp": "أعاد البنك الدفعة الأخيرة. إذا كان حساب استلام الدفعات أدناه صحيحًا فأكّد ذلك، وسيراجع SportPadi الدفعة قبل إرسالها مجددًا. وإذا كان خاطئًا فاستبدل الحساب.",
+  "wallet_earningsConfirmTitle": "هل بيانات حساب استلام الدفعات صحيحة؟",
+  "wallet_earningsConfirmBody": "أكّد فقط إذا كان حساب {bank} المنتهي بـ{last4} هو حساب المجموعة وكان الاسم لدى البنك صحيحًا. يراجع SportPadi الدفعة قبل إرسالها مجددًا.",
+  "@wallet_earningsConfirmBody": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsConfirmDone": "شكرًا — سيراجع SportPadi الدفعة قبل إرسالها مجددًا.",
+  "wallet_earningsConfirmNothing": "لم تكن هناك مشكلة مصرفية لتأكيدها — تعرض هذه الصفحة الآن الوضع الحالي.",
+  "wallet_payoutOutcomePaid": "مدفوعة",
+  "wallet_payoutOutcomeSending": "قيد الإرسال",
+  "wallet_payoutOutcomeConfirming": "جارٍ التأكيد مع البنك",
+  "wallet_payoutOutcomeFailed": "فشلت لدى البنك",
+  "wallet_payoutOutcomePartlyFailed": "فشلت جزئيًا لدى البنك",
+  "wallet_payoutOutcomeCancelled": "أُلغيت",
+  "wallet_payoutOutcomeWaiting": "بانتظار",
+  "wallet_payoutWaitFreeze": "متوقفة بعد تغيير حساب استلام الدفعات",
+  "wallet_payoutWaitOwnerHold": "علّقها SportPadi",
+  "wallet_payoutWaitAccount": "بانتظار بياناتك المصرفية",
+  "wallet_payoutWaitNone": "قيد التجهيز للإرسال",
+  "wallet_payoutCancelBankChange": "أُلغيت لأن حساب استلام الدفعات تغيّر. يبقى المبلغ مستحقًا.",
+  "wallet_payoutCancelNothingDue": "أُلغيت — لم يكن هناك شيء مستحق وقت الإرسال.",
+  "wallet_payoutCancelBelowMinimum": "لم تُرسل — كان المستحق أقل من الحدّ الأدنى للدفعة. يبقى المبلغ مستحقًا.",
+  "wallet_payoutCancelOwnerRejected": "لم يوافق عليها SportPadi. الدفعات معلّقة — توضّح صفحة الأرباح السبب.",
+  "wallet_payoutCancelPilotUndone": "أُلغيت — توقّف SportPadi عن الدفع لهذه المجموعة تلقائيًا. يبقى المبلغ مستحقًا.",
+  "wallet_payoutAmountLine": "المبلغ {amount} · الرسوم {fee} · إلى حسابك {net}",
+  "@wallet_payoutAmountLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "fee": {
+        "type": "Object"
+      },
+      "net": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountOnly": "المبلغ {amount} — تُعرف الرسوم وما يصل إلى حسابك بعد إرسالها",
+  "@wallet_payoutAmountOnly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountNotYet": "يتحدّد المبلغ عند إرسال الدفعة",
+  "wallet_payoutTo": "إلى {bank} المنتهي بـ{last4}",
+  "@wallet_payoutTo": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutWhen": "{date}، {time} بتوقيت لاغوس",
+  "@wallet_appPayoutWhen": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutPreparedAt": "أُعدّت في {date}، {time}",
+  "@wallet_appPayoutPreparedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutSentAt": "سُلّمت إلى البنك في {date}، {time}",
+  "@wallet_appPayoutSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appCouldNotLoadThisPage": "تعذّر تحميل هذه الصفحة.",
+  "wallet_appCouldNotLoadPayouts": "تعذّر تحميل الدفعات.",
+  "wallet_payoutTransferCount": "{count, plural, =0{لا تحويلات} zero{لا تحويلات} one{تحويل واحد} two{تحويلان} few{{count} تحويلات} many{{count} تحويلًا} other{{count} تحويل}}",
+  "@wallet_payoutTransferCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_payoutStatementOpen": "ما غطّته",
+  "wallet_payoutStatementTitle": "الدفعة {reference}",
+  "@wallet_payoutStatementTitle": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutStatementEmpty": "لا توجد بنود مسجّلة لهذه الدفعة بعد.",
+  "wallet_payoutItemBroughtForward": "مُرحَّل",
+  "wallet_payoutItemSale": "بيع",
+  "wallet_payoutItemRefund": "استرداد",
+  "wallet_payoutItemReturned": "أعاده البنك",
+  "wallet_payoutItemOther": "أخرى",
+  "wallet_payoutItemDisputeHeld": "محجوز بسبب نزاع",
+  "wallet_payoutItemTransferFee": "رسوم التحويل",
+  "wallet_payoutItemSetOff": "مقاصّة",
+  "wallet_payoutItemRetention": "مبلغ محتجز",
+  "wallet_payoutItemTax": "ضريبة",
+  "wallet_payoutTotalAmount": "مبلغ الدفعة",
+  "wallet_payoutTotalFee": "رسوم التحويل",
+  "wallet_payoutTotalNet": "إلى حسابك المصرفي",
+  "wallet_payoutTransfersHeading": "التحويلات",
+  "wallet_payoutsShowOlder": "عرض الدفعات الأقدم",
+  "wallet_payoutCouldNotLoad": "تعذّر تحميل هذه الدفعة. حاول مرة أخرى.",
+  "wallet_ticketSupportLine": "لديك أسئلة عن هذه الدفعة أو تحتاج إلى استرداد؟ راسل SportPadi على {email}.",
+  "@wallet_ticketSupportLine": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundButton": "طلب استرداد",
+  "wallet_askRefundTitle": "طلب استرداد من SportPadi",
+  "wallet_askRefundIntro": "باع SportPadi هذه التذكرة، لذا يقرّر SportPadi الاسترداد. يمكن للمنظّم إضافة تعليق أولًا.",
+  "wallet_askRefundClock": "يردّ SportPadi قبل نهاية يوم العمل الثالث (من الاثنين إلى الجمعة) بعد يوم طلبك.",
+  "wallet_askRefundReasonLabel": "لماذا تطلب الاسترداد؟",
+  "wallet_askRefundReasonTooShort": "اكتب 10 أحرف على الأقل.",
+  "wallet_askRefundPrivacy": "سيرى المنظّم اسمك وسببك. لا تكتب بيانات مصرفية أو أرقام هواتف — يعود الاسترداد دائمًا إلى البطاقة أو الحساب الذي دفعت به.",
+  "wallet_askRefundSend": "إرسال الطلب",
+  "wallet_askRefundSent": "أُرسل طلبك. سيردّ SportPadi قبل نهاية {due}.",
+  "@wallet_askRefundSent": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundHeading": "طلب الاسترداد",
+  "wallet_askRefundStatusOpen": "سيردّ SportPadi قبل نهاية {due}.",
+  "@wallet_askRefundStatusOpen": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusOpenShort": "طُلب الاسترداد · الردّ قبل نهاية {due}",
+  "@wallet_askRefundStatusOpenShort": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusRefunded": "وافق SportPadi على ردّ مبلغ {amount}.",
+  "@wallet_askRefundStatusRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusPartly": "وافق SportPadi على ردّ جزء من هذه الدفعة: {amount}.",
+  "@wallet_askRefundStatusPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusDeclined": "قرّر SportPadi عدم ردّ مبلغ هذه الدفعة.",
+  "wallet_askRefundStatusWithdrawn": "ألغيت طلب الاسترداد.",
+  "wallet_askRefundStatusClosed": "رُدّ مبلغ هذه الدفعة بطريقة أخرى، لذا أُغلق الطلب.",
+  "wallet_askRefundDecidedShort": "صدر القرار في طلب الاسترداد",
+  "wallet_askRefundMessage": "رسالة SportPadi: {message}",
+  "@wallet_askRefundMessage": {
+    "placeholders": {
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundYourReason": "سببك: {reason}",
+  "@wallet_askRefundYourReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundCancel": "إلغاء طلبي",
+  "wallet_askRefundCancelConfirm": "هل تريد إلغاء طلب الاسترداد؟ سيتوقف SportPadi عن النظر فيه.",
+  "wallet_askRefundCancelled": "أُلغي طلب الاسترداد.",
+  "wallet_askRefundKeep": "الإبقاء عليه",
+  "wallet_refundRequestsTitle": "طلبات الاسترداد",
+  "wallet_refundRequestsIntro": "يمكن لمشتري تذاكرك طلب الاسترداد من SportPadi. يقرّر SportPadi، ويمكنك إضافة تعليق لـSportPadi أولًا.",
+  "wallet_refundRequestsOpenTab": "مفتوحة",
+  "wallet_refundRequestsDecidedTab": "تمّ البتّ فيها (30 يومًا)",
+  "wallet_refundRequestsLoading": "جارٍ تحميل طلبات الاسترداد…",
+  "wallet_refundRequestsEmptyOpen": "لا توجد طلبات استرداد مفتوحة.",
+  "wallet_refundRequestsEmptyDecided": "لم يُبتّ في أي طلب خلال آخر 30 يومًا.",
+  "wallet_refundRequestsOnlyAdmins": "يمكن لمشرفي المجموعة فقط رؤية طلبات الاسترداد.",
+  "wallet_refundRequestsLinkSub": "{count, plural, =0{لا طلبات مفتوحة} zero{لا طلبات مفتوحة} one{طلب مفتوح واحد} two{طلبان مفتوحان} few{{count} طلبات مفتوحة} many{{count} طلبًا مفتوحًا} other{{count} طلب مفتوح}}",
+  "@wallet_refundRequestsLinkSub": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_refundRequestsDue": "يردّ SportPadi قبل نهاية {due}",
+  "@wallet_refundRequestsDue": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_refundRequestsBuyer": "من {name}",
+  "@wallet_refundRequestsBuyer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsRefundable": "قابل للاسترداد: {amount}",
+  "@wallet_refundRequestsRefundable": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsReason": "السبب: «{reason}»",
+  "@wallet_refundRequestsReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsMaskedNote": "تُخفى أرقام الهواتف وعناوين البريد الإلكتروني الواردة في السبب.",
+  "wallet_refundRequestsCommentLabel": "تعليقك لـSportPadi",
+  "wallet_refundRequestsCommentHint": "يقرأ SportPadi هذا؛ ولا يقرؤه المشتري.",
+  "wallet_refundRequestsRecommendRefund": "التوصية بالاسترداد",
+  "wallet_refundRequestsRecommendNoRefund": "التوصية بعدم الاسترداد",
+  "wallet_refundRequestsRecommendNone": "دون توصية",
+  "wallet_refundRequestsSendComment": "إرسال التعليق",
+  "wallet_refundRequestsCommentSent": "أُرسل التعليق إلى SportPadi.",
+  "wallet_refundRequestsCommentOnFile": "تعليق مجموعتك: «{comment}»",
+  "@wallet_refundRequestsCommentOnFile": {
+    "placeholders": {
+      "comment": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionRefunded": "قرّر SportPadi ردّ مبلغ {amount}.",
+  "@wallet_refundRequestsDecisionRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionPartly": "قرّر SportPadi ردّ جزء منه: {amount}.",
+  "@wallet_refundRequestsDecisionPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionDeclined": "قرّر SportPadi عدم ردّ المبلغ.",
+  "wallet_refundRequestsDecisionWithdrawn": "ألغى المشتري الطلب.",
+  "wallet_refundRequestsDecisionClosed": "مغلق — رُدّ مبلغ الدفعة بطريقة أخرى.",
+  "wallet_refundRequestsDecidedOn": "صدر القرار في {at}",
+  "@wallet_refundRequestsDecidedOn": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_payoutLineDate": "{at}",
+  "@wallet_payoutLineDate": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_earningsHeroDue": "مستحق",
+  "wallet_earningsHeroCarried": "مكتسب — يُرسل حين يبلغ {minimum}",
+  "@wallet_earningsHeroCarried": {
+    "placeholders": {
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsHeroOnHold": "معلّق",
   "game_gameCompleted": "انتهت المباراة",
   "game_deleted": "تم الحذف",
   "game_updated": "تم التحديث",
@@ -17060,9 +17732,9 @@
   "manage_rulesWhatTeamsShouldKnow": "القواعد وما يجب أن تعرفه الفرق (اختياري)",
   "manage_formatSquadSizeKitKick": "النظام، وحجم التشكيلة، والطقم، وموعد الانطلاق، وسياسة الاسترداد…",
   "manage_entryFee": "رسوم الاشتراك",
-  "manage_optionalEachTeamPaysThis": "اختياري. يدفع كل فريق هذا المبلغ إلى محفظة مجموعتك عند تسجيله.",
-  "manage_optionalEachInvitedTeamPays": "اختياري. يدفع كل فريق مدعو هذا المبلغ إلى محفظة مجموعتك عند قبوله.",
-  "manage_optionalTheInvitedTeamPays": "اختياري. يدفع الفريق المدعو هذا المبلغ إلى محفظة مجموعتك عند قبوله.",
+  "manage_optionalEachTeamPaysThis": "اختياري. يدفع كل فريق هذا المبلغ لمجموعتك عند التسجيل.",
+  "manage_optionalEachInvitedTeamPays": "اختياري. يدفع كل فريق مدعو هذا المبلغ لمجموعتك عند القبول.",
+  "manage_optionalTheInvitedTeamPays": "اختياري. يدفع الفريق المدعو هذا المبلغ لمجموعتك عند القبول.",
   "manage_creating": "جارٍ الإنشاء…",
   "manage_team2": "فريق",
   "manage_player": "لاعب",
@@ -17107,8 +17779,8 @@
     }
   },
   "manage_fines": "الغرامات",
-  "manage_finesNeedTheWalletFeature": "تتطلب الغرامات ميزة المحفظة",
-  "manage_finesAreCollectedIntoThe": "تُحصَّل الغرامات في محفظة المجموعة، لذا تأتي مع الباقات التي تتضمنها.",
+  "manage_finesNeedTheWalletFeature": "تحتاج الغرامات إلى ميزة مدفوعات المجموعة",
+  "manage_finesAreCollectedIntoThe": "تُحصَّل الغرامات عبر مدفوعات مجموعتك، لذا تأتي مع الخطط التي تتضمنها.",
   "manage_outstanding": "المستحقات",
   "manage_nothingOwed": "لا شيء مستحق",
   "manage_unpaid": "غير مدفوعة",
@@ -17126,7 +17798,7 @@
   "manage_pickAtLeastOnePerson": "اختر شخصًا واحدًا على الأقل لتغريمه.",
   "manage_fineName": "اسم الغرامة",
   "manage_eGMissedMatchLate": "مثال: غياب عن مباراة، تأخّر",
-  "manage_amountWalletCurrency": "المبلغ (عملة المحفظة)",
+  "manage_amountWalletCurrency": "المبلغ (عملة المجموعة)",
   "manage_whoToFine": "من تريد تغريمه{value}",
   "@manage_whoToFine": {
     "placeholders": {
@@ -17156,9 +17828,9 @@
   "manage_hidden": "مخفية",
   "manage_sold": "المبيعة",
   "manage_newTicket": "تذكرة جديدة",
-  "manage_activateYourWalletToSell": "فعّل محفظتك لبيع التذاكر",
-  "manage_ticketPricesUseYourWallets": "تستخدم أسعار التذاكر عملة التسوية في محفظتك، لذا تحتاج إلى محفظة قبل إنشاء التذاكر.",
-  "manage_goToWallet": "الانتقال إلى المحفظة",
+  "manage_activateYourWalletToSell": "أعدّ المدفوعات لبيع التذاكر",
+  "manage_ticketPricesUseYourWallets": "تستخدم أسعار التذاكر عملة دفعات مجموعتك، لذا يجب إعداد المدفوعات قبل إنشاء التذاكر.",
+  "manage_goToWallet": "إعداد المدفوعات",
   "manage_noTicketsYet": "لا تذاكر بعد",
   "manage_createAPaidTicketFor": "أنشئ تذكرة مدفوعة لفعالية، أو اشتراكات، أو مناسبة لمرة واحدة مثل حفل شواء.",
   "manage_yourTickets": "تذاكرك",
@@ -17371,7 +18043,7 @@
   "manage_whatsThisTicketFor": "لأي غرض هذه التذكرة؟",
   "manage_flierOptional": "منشور دعائي (اختياري)",
   "manage_price": "السعر",
-  "manage_ticketsAreSoldInYour": "تُباع التذاكر بعملة محفظتك ({currency}).",
+  "manage_ticketsAreSoldInYour": "تُباع التذاكر بعملة مجموعتك ({currency}).",
   "@manage_ticketsAreSoldInYour": {
     "placeholders": {
       "currency": {
@@ -17441,8 +18113,8 @@
   "manage_uploadAFlier": "رفع منشور دعائي",
   "manage_shownToPlayers169": "يظهر للاعبين · الأفضل بنسبة 16:9",
   "manage_thisPriceIsTooLow": "هذا السعر منخفض جدًا — ستأخذ الرسوم أكثر من نصفه. ارفع السعر.",
-  "manage_yourGroupPaysTheFees": "تدفع مجموعتك الرسوم، لذا تُقتطع مما تستلمه. غيّر ذلك من المحفظة.",
-  "manage_buyersPayTheFeesOn": "يدفع المشترون الرسوم فوق سعرك. حدّد من يدفع من المحفظة.",
+  "manage_yourGroupPaysTheFees": "تدفع مجموعتك الرسوم، لذا تُقتطع مما تتلقّاه. غيّر ذلك في إعداد الرسوم للمجموعة.",
+  "manage_buyersPayTheFeesOn": "يدفع المشترون الرسوم فوق سعرك. حدّد من يدفع في إعداد الرسوم للمجموعة.",
   "manage_buyersPay": "يدفع المشترون",
   "manage_youReceive": "· تستلم",
   "manage_invitationCancelled": "تم إلغاء الدعوة.",
@@ -17789,8 +18461,8 @@
   "league_goDown": "هبوط",
   "league_entryFeePerTeam": "رسوم الاشتراك لكل فريق",
   "league_free": "مجاني",
-  "league_activateYourGroupWalletTo": "فعّل محفظة مجموعتك لفرض رسوم اشتراك.",
-  "league_invitedTeamsPayItTo": "تدفعها الفرق المدعوة لقبول الدعوة، بالبطاقة، إلى محفظة مجموعتك. فرق مجموعتك لا تدفع. والفريق الذي تزيله قبل بدء الموسم تُعاد إليه الرسوم.",
+  "league_activateYourGroupWalletTo": "أعدّ مدفوعات مجموعتك لتفرض رسوم مشاركة.",
+  "league_invitedTeamsPayItTo": "تدفعها الفرق المدعوة لقبول الدعوة، بالبطاقة، لمجموعتك. فرق مجموعتك لا تدفع. والفريق الذي تزيله قبل بدء الموسم تُعاد إليه الرسوم.",
   "league_mvpPoll": "تصويت MVP",
   "league_afterEachResultAVote": "بعد كل نتيجة، تصويت على أفضل لاعب في المباراة. يغذّي ترشيحك — لكنك أنت من يختار وينشر.",
   "league_whoVotes": "من يصوّت",
@@ -17817,7 +18489,7 @@
     }
   },
   "league_inThisLeague": "في هذا الدوري",
-  "league_entryFeePerInvitedTeam": "رسوم الاشتراك {value} لكل فريق مدعو — تُدفع لقبول الدعوة، إلى محفظة مجموعتك.",
+  "league_entryFeePerInvitedTeam": "رسوم مشاركة {value} لكل فريق مدعو — تُدفع لمجموعتك للقبول.",
   "@league_entryFeePerInvitedTeam": {
     "placeholders": {
       "value": {
@@ -18832,9 +19504,9 @@
   "league_partner": "شريك",
   "league_buySponsorSpots": "شراء أماكن رعاية",
   "league_oneSpotOneSponsorOn": "مكان واحد = راعٍ واحد في موسم هذا الدوري (راعٍ رئيسي أو شريك). يُدفع لـ SportPadi بالبطاقة.",
-  "league_setUpYourGroupWallet": "أعدّ محفظة مجموعتك أولًا — فهي تحدد العملة التي تدفع بها وطريقة الدفع.",
-  "league_setUpTheWallet": "إعداد المحفظة",
-  "league_sponsorSpotsArentOnSale": "أماكن الرعاية غير معروضة للبيع بعملة محفظتك بعد. عُد قريبًا.",
+  "league_setUpYourGroupWallet": "أعدّ مدفوعات مجموعتك أولًا — فهي تحدّد العملة التي تدفع بها وطريقة الدفع.",
+  "league_setUpTheWallet": "إعداد المدفوعات",
+  "league_sponsorSpotsArentOnSale": "أماكن الرعاية غير معروضة للبيع بعملة مجموعتك بعد. عد قريبًا.",
   "league_thisSeasonAlreadyHasThe": "لدى هذا الموسم بالفعل الحد الأقصى من أماكن الرعاية ({max}).",
   "@league_thisSeasonAlreadyHasThe": {
     "placeholders": {
@@ -18892,8 +19564,8 @@
   "league_everyPublishedFixtureAlreadyHas": "كل مباراة منشورة لديها تذكرة بالفعل",
   "league_matchTickets": "تذاكر المباريات",
   "league_sellTickets": "بيع التذاكر",
-  "league_activateYourGroupWalletFirst": "فعّل محفظة مجموعتك أولًا — فهي تحدد العملة التي تُباع بها التذاكر.",
-  "league_openWallet": "فتح المحفظة",
+  "league_activateYourGroupWalletFirst": "أعدّ مدفوعات مجموعتك أولًا — فهي تحدّد العملة التي تُباع بها التذاكر.",
+  "league_openWallet": "إعداد المدفوعات",
   "league_eachFixtureGetsASpectator": "تحصل كل مباراة على تذكرة متفرجين عند نشرها — تُباع في صفحة المباراة وتُمسح عند البوابة. لا يحتاجها اللاعبون للعب.",
   "league_ticketName": "اسم التذكرة",
   "league_price": "السعر ({currency})",
@@ -19267,8 +19939,8 @@
   "league_leaguesPlayingNow": "الدوريات — جارية الآن",
   "league_pastLeagueSeasons": "مواسم الدوري السابقة",
   "league_noNewPaymentYetIt": "لا دفعة جديدة بعد — قد يستغرق ذلك دقيقة.",
-  "league_setUpYourGroupWallet2": "أعدّ محفظة مجموعتك أولًا — فهي تحدد العملة وطريقة الدفع.",
-  "league_sponsorSpotsArentOnSale2": "أماكن الرعاية غير معروضة للبيع بعملة محفظتك بعد.",
+  "league_setUpYourGroupWallet2": "أعدّ مدفوعات مجموعتك أولًا — فهي تحدّد العملة وطريقة الدفع.",
+  "league_sponsorSpotsArentOnSale2": "أماكن الرعاية غير معروضة للبيع بعملة مجموعتك بعد.",
   "league_showATitleSponsorPresented2": "اعرض راعيًا رئيسيًا («برعاية») وشركاء في هذا الموسم — في صفحة الدوري، وأداة الموقع، وصورة الجدول، وبطاقات الدوري. يشغل كل راعٍ مكان رعاية يُشترى من SportPadi. للبدء، اقبل شروط الرعاية نيابةً عن مجموعتك.",
   "league_theTitleSponsorShowsAs": "يظهر الراعي الرئيسي بعبارة «برعاية» في صفحة الدوري، وأداة الموقع، وصورة الجدول، وبطاقات الدوري. ويظهر الشركاء في صفحة الدوري.",
   "league_sportPadiHasSuspendedThisLeagues2": "علّق SportPadi رعاة هذا الدوري: {suspended}. لن يظهروا حتى يُرفع التعليق — تواصل مع support@sportpadi.com إن كنت تعتقد أن هذا خطأ.",

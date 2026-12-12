@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -93,9 +93,8 @@ class _FeeBearerCardState extends ConsumerState<FeeBearerCard> {
       await ref
           .read(walletRepositoryProvider)
           .setFeeBearer(widget.groupId, bearer);
-      messenger.showSnackBar(SnackBar(
-          content: Text(
-              l10n.wallet_savedThisNowAppliesTo)));
+      messenger.showSnackBar(
+          SnackBar(content: Text(l10n.wallet_savedThisNowAppliesTo)));
     } catch (e) {
       messenger.showSnackBar(SnackBar(content: Text('$e')));
     } finally {
@@ -238,7 +237,8 @@ class _FeeBearerCardState extends ConsumerState<FeeBearerCard> {
           ),
           const SizedBox(width: 10),
           locked
-              ? SpBadge(context.l10n.wallet_locked, icon: Icons.lock_rounded, tone: p.muted)
+              ? SpBadge(context.l10n.wallet_locked,
+                  icon: Icons.lock_rounded, tone: p.muted)
               : SpBadge(context.l10n.wallet_oneTime, tone: p.orange),
         ]),
         const SizedBox(height: 14),
@@ -255,7 +255,9 @@ class _FeeBearerCardState extends ConsumerState<FeeBearerCard> {
                   crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
                     Text(
-                      context.l10n.wallet_toChangeItContact((s.setAt != null ? 'Set on ${_date(s.setAt!)}. ' : '')),
+                      context.l10n.wallet_toChangeItContact((s.setAt != null
+                          ? 'Set on ${_date(s.setAt!)}. '
+                          : '')),
                       style: TextStyle(color: p.muted, fontSize: 12),
                     ),
                     GestureDetector(
@@ -271,12 +273,13 @@ class _FeeBearerCardState extends ConsumerState<FeeBearerCard> {
             ),
           ])
         else ...[
-          Text(
-              context.l10n.wallet_untilYouChooseBuyersPay,
+          Text(context.l10n.wallet_untilYouChooseBuyersPay,
               style: TextStyle(color: p.muted, fontSize: 12)),
           const SizedBox(height: 10),
           SpButton(
-            label: _saving ? context.l10n.wallet_saving : context.l10n.wallet_saveChoice,
+            label: _saving
+                ? context.l10n.wallet_saving
+                : context.l10n.wallet_saveChoice,
             expand: true,
             onTap:
                 widget.disabled || _saving ? null : () => _confirm(s, selected),

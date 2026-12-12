@@ -1194,7 +1194,7 @@
     }
   },
   "event_eventCancelled": "An soke taro",
-  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{An kasa aiwatar da maida kuɗi {count} — duba walat.} other{An kasa aiwatar da maida kuɗi {count} — duba walat.}}",
+  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{Ba a iya sarrafa maida kuɗi {count} ba — duba biyan tikitin ƙungiyar.} other{Ba a iya sarrafa maida kuɗi {count} ba — duba biyan tikitin ƙungiyar.}}",
   "@event_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -3169,7 +3169,7 @@
   "group_manage": "Sarrafa",
   "group_following": "Kana bi",
   "group_followGroup": "Bi ƙungiya",
-  "group_unlockTheWalletToReceive": "Buɗe walat don karɓar kuɗi",
+  "group_unlockTheWalletToReceive": "Buɗe biyan kuɗin ƙungiya don karɓar kuɗi",
   "group_sellTicketsCollectDuesAnd": "Sayar da tikiti, karɓi kuɗin membobi, kuma a biya ka kai tsaye zuwa bankinka.",
   "group_rankingsRecords": "Matsayi & bayanai",
   "group_membershipRequests": "Buƙatun zama memba",
@@ -3209,7 +3209,7 @@
   "group_actionNeededVerifyYourIdentity": "Ana buƙatar mataki — tabbatar da kai a Stripe",
   "group_actionNeededFinishStripeSetup": "Ana buƙatar mataki — kammala saitin Stripe",
   "group_stripeIsReviewingYourDetails": "Stripe tana duba bayananka",
-  "group_collectWithdraw": "Karɓa & cire kuɗi",
+  "group_collectWithdraw": "Karɓa & a biya ka",
   "group_plan": "Tsari",
   "group_upgradeUnlockMore": "Ɗaukaka & buɗe ƙari",
   "group_tickets": "Tikiti",
@@ -3238,7 +3238,7 @@
     }
   },
   "group_pastEvents": "Tarukan da suka wuce",
-  "group_getPaidWithTheGroup": "Karɓi kuɗi ta walat ɗin ƙungiya",
+  "group_getPaidWithTheGroup": "A biya ka ta ƙungiyarka",
   "group_upgradeToAPaidPlan": "Ɗaukaka zuwa tsarin biya don kunna biyan kuɗi a ƙungiyarka.",
   "group_maybeLater": "Wataƙila daga baya",
   "group_proceed": "Ci gaba",
@@ -3378,7 +3378,7 @@
   "group_confirm": "Tabbatar",
   "group_yourFee": "Kuɗinka",
   "group_howTheFeeWorks": "Yadda kuɗin ke aiki",
-  "group_yourWalletComesFromA": "— walat ɗinka ya fito ne daga lambar tallatawa, kuma kuɗin yana bin tsarinka na {name}, ba lambar ba",
+  "group_yourWalletComesFromA": "— biyan kuɗin ƙungiyarka ya fito ne daga lambar tallatawa, kuma kuɗin sabis yana bin tsarinka na {name}, ba lambar ba",
   "@group_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -3481,7 +3481,7 @@
   "group_current": "na yanzu",
   "group_planSportPadiKeeps": ", SportPadi tana riƙe",
   "group_ofEachPayment": "na kowace biya (",
-  "group_theFeeFollowsYourPlan": "). Kuɗin yana bin tsarinka, ba lambar tallatawa ba — kowace biya tana nuna shi, kuma bayanin walat ɗinka yana haɗa shi kowane wata.",
+  "group_theFeeFollowsYourPlan": "). Kuɗin yana bin tsarinka, ba lambar tallatawa ba — kowace biya tana nuna shi, kuma bayanin wata-wata naka yana haɗa shi.",
   "group_yourCodes": "Lambobinka",
   "group_noPromoCodesActivatedYet": "Ba a kunna wata lambar tallatawa ba tukuna.",
   "group_active": "Yana aiki",
@@ -3868,11 +3868,11 @@
   "group_rulesWhatTeamsShouldKnow": "Dokoki & abin da tawagogi ya kamata su sani",
   "group_formatSquadSizeKitKick": "Tsari, yawan ’yan tawaga, kaya, lokacin farawa, manufar maida kuɗi…",
   "group_entryFee": "Kuɗin shiga",
-  "group_activateYourGroupWalletTo": "Kunna walat ɗin ƙungiyarka don karɓar kuɗin shiga daga tawagogin da aka gayyata.",
-  "group_eachTeamPaysThisInto": "Kowace tawaga tana biyan wannan cikin walat ɗinka idan ta yi rajista.",
+  "group_activateYourGroupWalletTo": "Saita biyan kuɗin ƙungiyarka don karɓar kuɗin shiga daga tawagogin da aka gayyata.",
+  "group_eachTeamPaysThisInto": "Kowace tawaga tana biyan wannan ga ƙungiyarka idan ta yi rajista.",
   "group_eachInvitedTeamPays": "Kowace tawagar da aka gayyata tana biyan",
   "group_theInvitedTeamPays": "Tawagar da aka gayyata tana biyan",
-  "group_thisIntoYourWalletAs": "{value} wannan kuɗin zuwa walat ɗinka yayin karɓar gayyata.",
+  "group_thisIntoYourWalletAs": "{value} wannan kuɗin ga ƙungiyarka yayin karɓar gayyata.",
   "@group_thisIntoYourWalletAs": {
     "placeholders": {
       "value": {
@@ -3958,7 +3958,7 @@
   "group_gotACodeFromSportPadi": "Ka samu lamba daga SportPadi? Saka ta a wannan ƙungiya.",
   "group_applying": "Ana sakawa…",
   "group_applyCode": "Saka lamba",
-  "group_onThePlanSportPadiKeeps": "A tsarin {value}, SportPadi tana riƙe {value2} na kowace biya ({value3}). Kuɗin yana bin tsarinka, ba lambar tallatawa ba — kowace biya tana nuna shi, kuma bayanin walat ɗinka yana haɗa shi kowane wata.",
+  "group_onThePlanSportPadiKeeps": "A tsarin {value}, SportPadi tana riƙe {value2} na kowace biya ({value3}). Kuɗin yana bin tsarinka, ba lambar tallatawa ba — kowace biya tana nuna shi, kuma bayanin wata-wata naka yana haɗa shi.",
   "@group_onThePlanSportPadiKeeps": {
     "placeholders": {
       "value": {
@@ -4644,7 +4644,7 @@
   "group_sellTicketsForEvents": "Sayar da tikitin taruka",
   "group_chargeForEntryDuesOr": "Karɓi kuɗin shiga, kuɗin membobi, ko na lokaci ɗaya kamar gashi (BBQ).",
   "group_moneyLandsInYourBank": "Kuɗi yana shiga bankinka",
-  "group_paymentsCollectInYourGroup": "Biyan kuɗi yana taruwa a walat ɗin ƙungiyarka, kai kuma ka cire shi zuwa bankinka.",
+  "group_paymentsCollectInYourGroup": "Ana karɓar biyan kuɗi don ƙungiyarka kuma a biya su zuwa bankinka.",
   "group_qrCheckIn": "Check-in da QR",
   "group_everyPaidTicketGetsA": "Kowane tikitin da aka biya yana samun rasidin QR da za ka duba a ƙofa.",
   "group_fullPaymentRecords": "Cikakken bayanan biyan kuɗi",
@@ -4753,6 +4753,7 @@
       }
     }
   },
+  "group_walletEarnings": "Kuɗin Shiga",
   "team_teamLogoUpdated": "An sabunta tambarin tawaga",
   "team_couldNotUpdateLogo": "An kasa sabunta tambari",
   "team_imageMustBeUnder5mb": "Dole hoto ya kasance ƙasa da 5MB",
@@ -5270,7 +5271,7 @@
     }
   },
   "tournament_tournamentCancelled": "An soke gasa",
-  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{An kasa aiwatar da maida kuɗi {count} — duba walat.} other{An kasa aiwatar da maida kuɗi {count} — duba walat.}}",
+  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{Ba a iya sarrafa maida kuɗi {count} ba — duba biyan tikitin ƙungiyar.} other{Ba a iya sarrafa maida kuɗi {count} ba — duba biyan tikitin ƙungiyar.}}",
   "@tournament_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -7272,7 +7273,7 @@
   "auth_whatGetsDeleted": "Abin da ake gogewa",
   "auth_immediatelyYourNameUsernameProfile": "Nan take: sunanka, sunan mai amfani, hoton bayanan kai, tarihin kai, ranar haihuwa, adireshin imel, bayanan shiga da zamanni, katunan biyan kuɗi da aka ajiye, membobin ƙungiyoyi da bibiya, sha’awar taruka, alamomin sanarwar waya da sanarwa. Ana ajiye kwafin dawowa na kwanaki 30 idan an goge bisa kuskure — tuntuɓi tallafi cikin wannan lokaci don dawo da asusunka. Bayan kwanaki 30 ana lalata kwafin, kuma gogewar ta zama ta dindindin, ba za a iya mayar da ita ba.",
   "auth_whatIsKept": "Abin da ake ajiyewa",
-  "auth_paymentAndAttendanceRecordsTicket": "Bayanan biyan kuɗi da halarta (sayen tikiti, tara, cire kuɗi) bayanan kuɗi ne da ƙungiyoyin da ka biya dole su ajiye; suna nan a littattafan waɗannan ƙungiyoyi da sunan “Mai amfani da aka goge”, ba tare da suna, sunan mai amfani, hoto ko imel ba.",
+  "auth_paymentAndAttendanceRecordsTicket": "Bayanan biyan kuɗi da halarta (sayen tikiti, tara, biyan kuɗi zuwa banki) bayanan kuɗi ne da ƙungiyoyin da ka biya dole su ajiye; suna nan a littattafan waɗannan ƙungiyoyi da sunan “Mai amfani da aka goge”, ba tare da suna, sunan mai amfani, hoto ko imel ba.",
   "auth_couldNotSendResetLink": "An kasa aika mahaɗin sake saitawa",
   "auth_aNewLinkIsOn": "Sabon mahaɗi yana kan hanya.",
   "auth_checkYourInbox": "Duba akwatin imel ɗinka",
@@ -7429,7 +7430,7 @@
   "auth_myTickets": "Tikitina",
   "auth_myFines": "Tarar da aka ci ni",
   "auth_planBilling": "Tsari & biyan kuɗi",
-  "auth_wallet": "Walat",
+  "auth_wallet": "Biyan kuɗin ƙungiya",
   "auth_ticketSales": "Sayar da tikiti",
   "auth_promoCodes": "Lambobin tallatawa",
   "auth_sportPadiNowLivesInThe": "SportPadi yanzu tana cikin app",
@@ -12244,7 +12245,7 @@
   "inbox_ticketsPayments": "Tikiti & biyan kuɗi",
   "inbox_purchaseConfirmationsRefundsAndCheck": "Tabbacin saye, maida kuɗi da labarin check-in.",
   "inbox_groupAdminAlerts": "Faɗakarwar admin na ƙungiya",
-  "inbox_withdrawalApprovalsAndNewFollowers": "Amincewar cire kuɗi da sababbin mabiya na ƙungiyoyin da kake gudanarwa.",
+  "inbox_withdrawalApprovalsAndNewFollowers": "Sanarwar biyan kuɗi da sababbin mabiya ga ƙungiyoyin da kake gudanarwa.",
   "inbox_openSettings": "Buɗe Saituna",
   "inbox_turnOnNotifications": "Kunna sanarwa",
   "inbox_notNow": "Ba yanzu ba",
@@ -12564,9 +12565,9 @@
   "wallet_enterAnAmount": "Shigar da adadi",
   "wallet_addAtLeastOneUser": "Ƙara aƙalla mai amfani ɗaya",
   "wallet_fines": "Tara",
-  "wallet_finesNeedTheWalletFeature": "Tara tana buƙatar fasalin walat",
+  "wallet_finesNeedTheWalletFeature": "Tara tana buƙatar fasalin biyan kuɗin ƙungiya",
   "wallet_upgradePlan": "Ɗaukaka tsari",
-  "wallet_finesAreCollectedIntoThe": "Ana karɓar tara cikin walat ɗin ƙungiya, don haka tana zuwa da tsare-tsaren da ke ɗauke da shi. Ɗaukaka tsarin ƙungiya don bayar da tara a kuɗin walat ɗinka.",
+  "wallet_finesAreCollectedIntoThe": "Ana karɓar tara ta hanyar biyan kuɗin ƙungiyarka, don haka tana zuwa tare da tsare-tsaren da suka haɗa da shi. Haɓaka tsarin ƙungiya don sanya tara da kuɗin ƙungiyarka.",
   "wallet_onlyGroupAdminsCanManage2": "Admin na ƙungiya kaɗai ne za su iya sarrafa tara.",
   "wallet_outstanding": "Ba a biya ba",
   "wallet_nothingOwed": "Babu bashi",
@@ -12577,7 +12578,7 @@
   "wallet_pardon": "Yafe",
   "wallet_fineName": "Sunan tara",
   "wallet_eGMissedMatchLate": "misali, Rashin zuwa wasa, Makara",
-  "wallet_amountWalletCurrency": "Adadi (kuɗin walat)",
+  "wallet_amountWalletCurrency": "Adadi (kuɗin ƙungiya)",
   "wallet_whoToFine": "Wanda za a ci tara",
   "wallet_remove": "Cire {displayName}",
   "@wallet_remove": {
@@ -12676,7 +12677,7 @@
   "wallet_couldNotUpdateTicket": "An kasa sabunta tikiti",
   "wallet_ticketDeleted": "An goge tikiti",
   "wallet_couldNotDeleteTicket": "An kasa goge tikiti",
-  "wallet_activateYourGroupWalletFirst": "Kunna walat ɗin ƙungiyarka da farko — shi ne ke saita kuɗin tikiti.",
+  "wallet_activateYourGroupWalletFirst": "Saita biyan kuɗin ƙungiyarka da farko — yana saita kuɗin tikiti.",
   "wallet_giveTheTicketATitle": "Ba tikitin take",
   "wallet_enterAPriceGreaterThan": "Shigar da farashin da ya fi sifili",
   "wallet_pickTheTournamentThisTicket": "Zaɓi gasar da wannan tikitin yake domin ta",
@@ -12711,7 +12712,7 @@
   "wallet_event": "Taro",
   "wallet_tournament": "Gasa",
   "wallet_nextCycleOnSale": "Zagaye na gaba · ana sayarwa",
-  "wallet_pausedNeedsGroupWallet": "An dakata · yana buƙatar walat ɗin ƙungiya",
+  "wallet_pausedNeedsGroupWallet": "An dakatar · yana buƙatar biyan kuɗin ƙungiya",
   "wallet_endedCycle": "Zagayen da ya ƙare",
   "wallet_hidden": "A ɓoye",
   "wallet_tickets": "Tikiti",
@@ -12719,9 +12720,9 @@
   "wallet_active": "Yana aiki",
   "wallet_sold3": "An sayar",
   "wallet_newTicket": "Sabon tikiti",
-  "wallet_activateYourWalletToSell": "Kunna walat ɗinka don sayar da tikiti",
-  "wallet_goToWallet": "Je walat",
-  "wallet_ticketPricesUseYourWallets": "Farashin tikiti yana amfani da kuɗin daidaitawa na walat ɗinka, don haka kana buƙatar walat kafin ƙirƙirar tikiti.",
+  "wallet_activateYourWalletToSell": "Saita biyan kuɗi don sayar da tikiti",
+  "wallet_goToWallet": "Saita biyan kuɗi",
+  "wallet_ticketPricesUseYourWallets": "Farashin tikiti yana amfani da kuɗin biyan ƙungiyarka, don haka dole a saita biyan kuɗi kafin ka ƙirƙiri tikiti.",
   "wallet_noTicketsYet": "Babu tikiti tukuna",
   "wallet_createAPaidTicketFor": "Ƙirƙiri tikitin kuɗi don taro, kuɗin membobi, ko na lokaci ɗaya kamar gashi (BBQ).",
   "wallet_createYourFirstTicket": "Ƙirƙiri tikitinka na farko",
@@ -12740,7 +12741,7 @@
   "wallet_uploadAFlier": "Ɗora fosta",
   "wallet_shownToPlayers169": "Ana nuna wa ’yan wasa · 16:9 ya fi dacewa",
   "wallet_price": "Farashi",
-  "wallet_ticketsAreSoldInYour": "Ana sayar da tikiti a kuɗin walat ɗinka ({walletCurrency}).",
+  "wallet_ticketsAreSoldInYour": "Ana sayar da tikiti da kuɗin ƙungiyarka ({walletCurrency}).",
   "@wallet_ticketsAreSoldInYour": {
     "placeholders": {
       "walletCurrency": {
@@ -13070,7 +13071,7 @@
   "wallet_theFreePlanHasNo": "Tsarin kyauta ba shi da biya — za ka iya komawa gare shi a kowane lokaci.",
   "wallet_chooseABillingCycle": "Zaɓi zagayen biya",
   "wallet_secureCheckoutViaStripeCancel": "Amintaccen biya ta Stripe · soke a kowane lokaci",
-  "wallet_upgradeYourPlanToEnable": "Ɗaukaka tsarinka don kunna walat ɗin ƙungiya",
+  "wallet_upgradeYourPlanToEnable": "Haɓaka tsarinka don kunna biyan kuɗin ƙungiya",
   "wallet_enterABankAndAccount": "Shigar da banki da lambar asusu da farko",
   "wallet_accountVerified": "An tabbatar da asusu: {accountName}",
   "@wallet_accountVerified": {
@@ -13088,13 +13089,13 @@
   "wallet_selectABankAndEnter": "Zaɓi banki ka shigar da lambar asusu",
   "wallet_enterTheOrganizersFirstAnd": "Shigar da sunan farko da na ƙarshe na mai shiryawa",
   "wallet_accountSavedFinishingSetupWith": "An ajiye asusu — ana kammala saitawa da mai sarrafa biyan kuɗi…",
-  "wallet_walletActivated": "An kunna walat! 🎉",
-  "wallet_couldNotActivateWallet": "An kasa kunna walat",
+  "wallet_walletActivated": "An saita biyan kuɗi! 🎉",
+  "wallet_couldNotActivateWallet": "Ba a iya saita biyan kuɗi ba",
   "wallet_addPayoutAccount": "Ƙara asusun karɓar kuɗi",
   "wallet_loadingCountries": "Ana loda ƙasashe…",
   "wallet_noCountriesEnabledYet": "Ba a kunna wata ƙasa ba tukuna",
-  "wallet_noCountriesAreEnabledFor": "Ba a kunna wata ƙasa don kunna walat ba tukuna. Admin na dandali zai iya kunna ƙasashe a na’urar mai shi.",
-  "wallet_whereThisGroupsMoneyIs": "Inda ake cire kuɗin wannan ƙungiya zuwa. Bayanan banki suna zuwa kai tsaye ga mai sarrafa biyan kuɗi; kuɗin shiga yana taruwa a walat ɗinka kuma kana cire shi a nan.",
+  "wallet_noCountriesAreEnabledFor": "Ba a kunna wata ƙasa don biyan kuɗin ƙungiya ba tukuna. Mai gudanar da dandali zai iya kunna ƙasashe a na’urar mai shi.",
+  "wallet_whereThisGroupsMoneyIs": "Inda ake biyan kuɗin wannan ƙungiyar. Bayanan banki suna zuwa kai tsaye ga mai ba da sabis na biyan kuɗi.",
   "wallet_payoutDetails": "Bayanan karɓar kuɗi",
   "wallet_country": "Ƙasa",
   "wallet_selectCountry": "Zaɓi ƙasa",
@@ -13121,7 +13122,7 @@
   "wallet_stateRegion": "Jiha/Yanki",
   "wallet_postalCode": "Lambar gidan waya",
   "wallet_wePreFillTheseInto": "Muna cike waɗannan a asusunka na Stripe tun da wuri don matakan gaba su yi gajere. Bayan ka aika, Stripe za ta karɓi ragamar a sassa biyu: na farko fom ɗinta (amincewa da sharuɗɗa, ƙara bankinka), sannan tabbatar da kai — katin shaida mai hoto da selfie kai tsaye. Tura kuɗi zuwa banki yana kunnuwa ne kawai idan an gama duka biyun; shafin walat ɗinka yana nuna inda kake. Ana tura kuɗi kai tsaye zuwa bankinka — sportpadi ba ta taɓa riƙe kuɗinka.",
-  "wallet_activateWallet": "Kunna walat",
+  "wallet_activateWallet": "Saita biyan kuɗi",
   "wallet_createAccountContinue": "Buɗe asusu & ci gaba",
   "wallet_onlyGroupAdminsCanReview": "Admin na ƙungiya kaɗai ne za su iya duba buƙatun cire kuɗi",
   "wallet_approvedProcessingThePayout": "An amince — ana tura kuɗin.",
@@ -13182,7 +13183,7 @@
   "wallet_approved": "An amince",
   "wallet_rejected": "An ƙi",
   "wallet_by": "daga",
-  "wallet_walletActivated2": "An kunna walat 🎉",
+  "wallet_walletActivated2": "An saita biyan kuɗi 🎉",
   "wallet_stripeStillNeedsTakingYou": "Stripe har yanzu tana buƙatar {value} — ana kai ka can…",
   "@wallet_stripeStillNeedsTakingYou": {
     "placeholders": {
@@ -13208,8 +13209,8 @@
   "wallet_addAPrimaryCard": "Ƙara babban kati",
   "wallet_planRenewalsAreTakenFrom": "Ana karɓar kuɗin sabunta tsari daga wannan walat da farko — amma idan ma’auni ya gaza, muna buƙatar kati a madadin. Idan babu, gazawar sabuntawa akai-akai za ta mayar da ƙungiyar zuwa matakin kyauta.",
   "wallet_loadingWallet": "Ana loda walat…",
-  "wallet_theWalletIsAPaid": "Walat fasali ne na kuɗi",
-  "wallet_yourGroupsCurrentPlanDoesnt": "Tsarin ƙungiyarka na yanzu bai ƙunshi walat ɗin ƙungiya ba. Ɗaukaka zuwa Basic ko Pro don sayar da tikiti da karɓar kuɗi.",
+  "wallet_theWalletIsAPaid": "Biyan kuɗin ƙungiya fasali ne na biya",
+  "wallet_yourGroupsCurrentPlanDoesnt": "Tsarin ƙungiyarka na yanzu bai haɗa da biyan kuɗin ƙungiya ba. Haɓaka zuwa Basic ko Pro don sayar da tikiti da karɓar biyan kuɗi.",
   "wallet_seePlans": "Duba tsare-tsare",
   "wallet_accountDetails": "Bayanan asusu",
   "wallet_identityCheck": "Tabbatar da kai",
@@ -13282,7 +13283,7 @@
   "wallet_checksAgainAutomatically": "Za a sake dubawa kai tsaye",
   "wallet_orStartOverWithDifferent": "Ko sake farawa da wasu bayanai",
   "wallet_setUpPaymentCollection": "Saita karɓar kuɗi",
-  "wallet_connectYourGroupsBankOnce": "Haɗa bankin ƙungiyarka sau ɗaya. Kuɗin tikiti yana taruwa a walat ɗinka, yana ɗan jira kafin ya cika don maida kuɗi ya kasance a rufe, kuma kana cire shi zuwa wannan bankin — SportPadi tana ɗaukar kuɗinta a lokacin biya (adadin tsarinka da kuɗin sarrafa kati, ana nuna shi a kowace biya).",
+  "wallet_connectYourGroupsBankOnce": "Haɗa bankin ƙungiyarka sau ɗaya. Ana riƙe kuɗin tikiti na ɗan lokaci don rufe maida kuɗi, sannan a biya shi zuwa wannan bankin — SportPadi yana karɓar kuɗin sabis ɗinsa a lokacin biya (adadin tsarinka da kuɗin sarrafa kati, ana nuna su a kowace biya).",
   "wallet_connectBank": "Haɗa banki",
   "wallet_testModeNoRealMoney": "Yanayin gwaji — babu kuɗi na gaske da ke motsi",
   "wallet_paymentsPaused": "An dakatar da biyan kuɗi",
@@ -13691,7 +13692,7 @@
   "wallet_manageSubscription": "Sarrafa biyan rajista",
   "wallet_withApplePrices": "Da Apple, farashi",
   "wallet_prices": "Farashi",
-  "wallet_areSetAndBilledBy": "{value} Apple ne ke saita su kuma yake caje su da kuɗin ƙasar App Store ɗinka — ba kuɗin walat ɗin ƙungiya ba. Tsare-tsare suna sabuntawa da kansu har sai an soke. Za ka iya soke a kowane lokaci a saitunan biyan rajista na Apple; soke wa yana dakatar da sabuntawa ta gaba kuma tsarin zai ci gaba har ƙarshen lokacin da ka biya.",
+  "wallet_areSetAndBilledBy": "{value} Apple ne ke saita su kuma yake caje su da kuɗin ƙasar App Store ɗinka — ba kuɗin ƙungiya ba. Tsare-tsare suna sabuntawa da kansu har sai an soke. Za ka iya soke a kowane lokaci a saitunan biyan rajista na Apple; soke wa yana dakatar da sabuntawa ta gaba kuma tsarin zai ci gaba har ƙarshen lokacin da ka biya.",
   "@wallet_areSetAndBilledBy": {
     "placeholders": {
       "value": {
@@ -13942,8 +13943,8 @@
   "wallet_everythingIsSubmittedTheProvider": "An aika komai — mai sarrafa biya yana dubawa yanzu.",
   "wallet_theProviderDeclinedThisAccount": "Mai sarrafa biya ya ƙi wannan asusu. Tuntuɓi tallafi.",
   "wallet_withdrawalRequestedEveryGroupAdmin2": "An nemi cire kuɗi — an sanar da duk admin na ƙungiya. An kulle kuɗin har sai an amince ko an ƙi.",
-  "wallet_theWalletIsntEnabledFor": "Ba a kunna walat ga wannan ƙungiya ba",
-  "wallet_ticketSalesAGroupBalance": "Sayar da tikiti, ma’aunin kuɗin ƙungiya da cire kuɗi zuwa bankinka ba a kunna su ga wannan ƙungiya ba tukuna.",
+  "wallet_theWalletIsntEnabledFor": "Ba a kunna biyan kuɗi ga wannan ƙungiyar ba",
+  "wallet_ticketSalesAGroupBalance": "Ba a kunna sayar da tikiti da biyan kuɗi zuwa bankinka ga wannan ƙungiyar ba tukuna.",
   "wallet_connectBankOpensBrowser": "Haɗa banki (yana buɗe burauza)",
   "wallet_bankDetailsAreEnteredOn": "Ana shigar da bayanan banki a fom na yanar gizo mai tsaro. Dawo nan idan ka gama.",
   "wallet_testModeNoRealMoney2": "🧪 Yanayin gwaji — babu ainihin kuɗin da ke motsi",
@@ -14349,7 +14350,7 @@
   "wallet_theGroupPaysTheFeesQ": "Ƙungiya ce za ta biya kuɗaɗen sabis?",
   "wallet_feesAreAddedOnTopOfYourPrice": "Ana ƙara kuɗaɗen sabis a kan farashinka a wurin biya. Za ka karɓi cikakken farashin.",
   "wallet_buyersSeeAndPayExactly": "Masu saye suna gani kuma suna biyan farashinka daidai. Kuɗaɗen sabis suna fitowa daga abin da kake karɓa.",
-  "wallet_yourWalletComesFromA": "— walat ɗinka ya fito ne daga lambar tallatawa, kuma kuɗin yana bin tsarinka na {name}, ba lambar ba",
+  "wallet_yourWalletComesFromA": "— biyan kuɗin ƙungiyarka ya fito ne daga lambar tallatawa, kuma kuɗin sabis yana bin tsarinka na {name}, ba lambar ba",
   "@wallet_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -14676,6 +14677,677 @@
       }
     }
   },
+  "wallet_heldByDispute": "An riƙe saboda jayayya",
+  "wallet_heldByDisputeTip": "Wani mai saye ya ƙalubalanci wani biya a bankinsa. An riƙe wannan adadin har sai an warware jayayyar.",
+  "wallet_payoutsPausedUntil": "An dakatar da tura kuɗi har zuwa {date} saboda an canza asusun karɓar kuɗi.",
+  "@wallet_payoutsPausedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_withdrawalWithSportpadi": "{amount} yana jiran binciken SportPadi.",
+  "@wallet_withdrawalWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutsAreAutomatic": "SportPadi ne ke tura kuɗin wannan ƙungiyar kai tsaye.",
+  "wallet_bankChangePending": "{name} ya nemi a canza asusun karɓar kuɗi zuwa {bank} mai ƙarewa da {last4}. Ba zai fara aiki ba sai wani admin ya tabbatar da shi kafin {date}.",
+  "@wallet_bankChangePending": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeConfirm": "Tabbatar",
+  "wallet_bankChangeReject": "Ƙi",
+  "wallet_bankChangePendingMine": "Canjin asusun karɓar kuɗi da ka nema yana jiran wani admin ya tabbatar da shi. Har zuwa lokacin, tura kuɗi zai ci gaba da zuwa asusun da ake amfani da shi yanzu.",
+  "wallet_bankChangeApplied": "An tabbatar da sabon asusun karɓar kuɗi.",
+  "wallet_bankChangeWasRejected": "An ƙi canjin. Tura kuɗi zai ci gaba da zuwa asusun da ake amfani da shi yanzu.",
+  "wallet_payoutsUnavailable": "Ba a iya tura kuɗi na ɗan lokaci — SportPadi yana shirya wannan tare da mai ba da sabis na biyan kuɗi. Ba a cire komai ba.",
+  "wallet_frozenCanStillWithdraw": "Wannan tsarin ba ya ƙunshe da biyan kuɗi yanzu, don haka ƙungiyar ba za ta iya sayarwa ba — amma ana iya tura kuɗin da aka saki.",
+  "wallet_bankChangeWarning": "Canza asusun karɓar kuɗi yana soke duk wani tura kuɗi da ke jira, kuma ana sanar da kowane admin.",
+  "wallet_bankChangeNeedsConfirm": "An adana. Dole ne wani admin ya tabbatar da canjin kafin ya fara aiki.",
+  "wallet_bankChangePendingHolder": "{name} ya nemi a canza bayanan mai asusun karɓar kuɗi {bank} mai ƙarewa da {last4} — asusun bankin ba zai canza ba. Ba zai fara aiki ba sai wani admin ya tabbatar da shi kafin {date}.",
+  "@wallet_bankChangePendingHolder": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangePendingOther": "{name} ya nemi a canza asusun karɓar kuɗi. Admin wanda ya riga ya zama admin lokacin da aka nema, kuma ya yi aƙalla kwana 7 a matsayin admin, ne kaɗai zai iya tabbatar da shi.",
+  "@wallet_bankChangePendingOther": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeAccount": "Asusu: {bank} mai ƙarewa da {last4}",
+  "@wallet_bankChangeAccount": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeWhatChanges": "Abin da zai canza:",
+  "wallet_bankChangeChangedDestination": "Asusun banki",
+  "wallet_bankChangeNameEntered": "Sunan da admin ya rubuta: {name}",
+  "@wallet_bankChangeNameEntered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBank": "Suna a banki: {name}",
+  "@wallet_bankChangeNameAtBank": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBankUnknown": "Suna a banki: babu shi",
+  "wallet_bankChangeNewEmail": "Sabon imel na tuntuɓa: {email}",
+  "@wallet_bankChangeNewEmail": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameMismatch": "Sunan da ke banki bai yi daidai da sunan da aka rubuta ba. Ka duba cewa wannan asusun na ƙungiyar ne kafin a tabbatar da shi.",
+  "wallet_withdrawalNameMismatch": "Sunan da ke banki bai yi daidai da sunan da aka rubuta wa wannan asusun ba. Ka duba cewa na ƙungiyar ne.",
+  "wallet_waitingForSportpadiReview": "Yana jiran binciken SportPadi",
+  "wallet_waitingForSportpadiReviewLine": "SportPadi yana duba wannan tura kuɗin kafin a tura shi. {value} zai kasance a ajiye a halin yanzu.",
+  "@wallet_waitingForSportpadiReviewLine": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_notApprovedBySportpadi": "SportPadi bai amince ba{note}",
+  "@wallet_notApprovedBySportpadi": {
+    "placeholders": {
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_cancelledBankChanged": "An soke — asusun karɓar kuɗi ya canza",
+  "wallet_cancelledNotProcessed": "An soke — ba a iya aiwatar da shi ba. Ba a cire komai ba.",
+  "wallet_approvedWaitingForSportpadi": "An amince — yana jiran binciken SportPadi",
+  "wallet_payoutBeingChecked": "Ana duba tura kuɗi zuwa banki tare da mai ba da sabis na biyan kuɗi.",
+  "wallet_refundRequested": "An nemi maida kuɗi",
+  "wallet_refundRequestedLine": "An nemi maida {amount}. Yawanci yana isowa cikin kwanakin aiki 10.",
+  "@wallet_refundRequestedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundSent": "An tura maida kuɗi",
+  "wallet_refundSentLine": "An mayar da {amount} zuwa hanyar biyan da aka yi amfani da ita.",
+  "@wallet_refundSentLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundFailed": "Maida kuɗi ya gaza",
+  "wallet_refundFailedLine": "Maida {amount} bai yi nasara ba. An sanar da mai shirya taron kuma zai iya sake gwadawa.",
+  "@wallet_refundFailedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundsHeading": "Maida kuɗi",
+  "wallet_paymentRefundedNoTicket": "Ba a ba da tikiti don wannan biyan ba — ana maida kuɗin zuwa hanyar biyan da ka yi amfani da ita.",
+  "wallet_purchaseCancelledNoTicket": "An soke wannan sayayyar, don haka ba a ba da tikiti ba. Idan an cire maka kuɗi, SportPadi za ta tuntuɓe ka game da shi.",
+  "wallet_paymentConfirmedNotIssued": "An tabbatar da biyan. {notIssued, plural, one{Ba a iya ba da tikiti {notIssued} ba — SportPadi tana maida abin da aka biya masa, ko za ta tuntuɓe ka.} other{Ba a iya ba da tikiti {notIssued} ba — SportPadi tana maida abin da aka biya musu, ko za ta tuntuɓe ka.}}",
+  "@wallet_paymentConfirmedNotIssued": {
+    "placeholders": {
+      "notIssued": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_waitingForSportpadiCount": "{withSportpadi, plural, one{{withSportpadi} yana jiran binciken SportPadi} other{{withSportpadi} suna jiran binciken SportPadi}}",
+  "@wallet_waitingForSportpadiCount": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_withSportpadiShort": "{withSportpadi, plural, one{{withSportpadi} a hannun SportPadi} other{{withSportpadi} a hannun SportPadi}}",
+  "@wallet_withSportpadiShort": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_ofWhichWithSportpadi": "Daga cikin wannan, {amount} yana jiran binciken SportPadi.",
+  "@wallet_ofWhichWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_walletEarnings": "Kuɗin Shiga",
+  "wallet_loadingWalletEarnings": "Ana loda kuɗin shiga…",
+  "wallet_onlyGroupAdminsCanManage3Earnings": "Masu gudanar da ƙungiya ne kawai za su iya ganin kuɗin shigar ƙungiyar",
+  "wallet_availableToWithdrawEarnings": "Abin da ya kamata a biya — a biyan kuɗinka na gaba",
+  "wallet_availableToWithdraw2Earnings": "ABIN DA YA KAMATA A BIYA — A BIYAN KUƊINKA NA GABA",
+  "wallet_tipAvailableToWithdrawEarnings": "{count, plural, =0{Kuɗin tikiti da lokacin jiransa ya ƙare. SportPadi yana tura shi zuwa bankinka a biyan kuɗinka na gaba.} other{Kuɗin tikiti da jiran kwanaki {count} ɗinsa ya ƙare. SportPadi yana tura shi zuwa bankinka a biyan kuɗinka na gaba.}}",
+  "@wallet_tipAvailableToWithdrawEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_maturingEarnings": "Kan hanya",
+  "wallet_maturingDHoldEarnings": "Kan hanya (jiran kwanaki {maturationDays})",
+  "@wallet_maturingDHoldEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_maturingDaysEarnings": "Kan hanya (kwanaki {maturationDays})",
+  "@wallet_maturingDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_recentRevenueMaturesOverDaysEarnings": "Sabon kuɗin shiga yana kan hanya na kwanaki {maturationDays} don rufe maida kuɗi, sannan ya zama abin da ya kamata a biya a biyan kuɗinka na gaba.",
+  "@wallet_recentRevenueMaturesOverDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipMaturingEarnings": "{count, plural, =0{Sabon kuɗin tikiti da ke cikin lokacin jira. Ana riƙe shi don rufe maida kuɗi, sannan ya zama abin da ya kamata a biya a biyan kuɗinka na gaba.} other{Sabon kuɗin tikiti da ke cikin jiran kwanaki {count}. Ana riƙe shi don rufe maida kuɗi, sannan ya zama abin da ya kamata a biya a biyan kuɗinka na gaba.}}",
+  "@wallet_tipMaturingEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_settledToBankEarnings": "An biya",
+  "wallet_settledToYourBankEarnings": "An biya zuwa bankinka",
+  "wallet_tipSettledToBankEarnings": "Duk abin da SportPadi ya riga ya biya zuwa bankinka.",
+  "wallet_withdrawalsEarnings": "Biyan kuɗi",
+  "wallet_withdrawalRequestsEarnings": "Biyan kuɗi",
+  "wallet_loadingWithdrawalsEarnings": "Ana loda biyan kuɗi…",
+  "wallet_noWithdrawalsYetEarnings": "Babu biyan kuɗi tukuna",
+  "wallet_noWithdrawalsYet2Earnings": "Babu biyan kuɗi tukuna.",
+  "wallet_onlyGroupAdminsCanReviewEarnings": "Masu gudanar da ƙungiya ne kawai za su iya ganin biyan kuɗi",
+  "wallet_requestsToPayTheWalletEarnings": "Biyan kuɗin SportPadi zuwa bankinka suna bayyana a nan, tare da abin da kowanne ya biya.",
+  "wallet_whoRequestedWhoApprovedOrEarnings": "Abin da kowane biyan kuɗi ya biya, kuɗin sabis da aka rage, da lokacin da ya isa banki.",
+  "wallet_everyRequestWillShowUpEarnings": "Kowane biyan kuɗi zai bayyana a nan tare da abin da ya biya da lokacin da ya isa banki.",
+  "wallet_tipWithdrawalRequestsEarnings": "Rajistar biyan kuɗi. SportPadi yana biyan abin da ya kamata a biya a kowace ranar biyan kuɗi; kowane biyan yana rubuta abin da ya biya, kuɗin tura kuɗi da aka rage da lokacin da banki ya karɓa.",
+  "wallet_tipActivityEarnings": "Kowane motsi a kuɗin shigarka: shigar kuɗin tikiti, maida kuɗi, kuɗaɗen sabis da biyan kuɗi — cikakken littafin lissafi.",
+  "wallet_tipSettlementAccountEarnings": "Asusun bankin da SportPadi ke tura biyan kuɗinka zuwa gare shi. Akwai guda ɗaya kacal ga kowace ƙungiya; canza shi yana sake binciken {provider} kuma yana dakatar da biyan kuɗi na aƙalla awa 72.",
+  "@wallet_tipSettlementAccountEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipTestModeEarnings": "An haɗa wannan ƙungiyar a yanayin gwaji na {provider} — biyan kuɗi da tura kuɗi na kwaikwayo ne kuma babu kuɗi na gaskiya da ke motsawa.",
+  "@wallet_tipTestModeEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_connectAPayoutEnabledBankEarnings": "Ƙara bayanan bankinka don a biya ka.",
+  "wallet_ticketRevenueCollectsInYourEarnings": "Kuɗin tikiti yana shiga cikin kuɗin shigarka da cikakken farashin da ka saka — masu saye suna biyan kuɗaɗen sabis a kai, kuma kuɗin sarrafa kati yana fitowa daga waɗannan kuɗaɗen, ba daga abin da ka samu ba. SportPadi yana biyan shi zuwa bankinka a ranar biyan kuɗi.",
+  "wallet_ticketRevenueCollectsInYour2Earnings": "Kuɗin tikiti yana shiga cikin kuɗin shigarka da cikakken farashin da ka saka — masu saye suna biyan kuɗaɗen sabis a kai, kuma kuɗin sarrafa kati yana fitowa daga waɗannan kuɗaɗen, ba daga abin da ka samu ba.{value}",
+  "@wallet_ticketRevenueCollectsInYour2Earnings": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_yourGroupsPlanHasEndedEarnings": "Tsarin ƙungiyarka ya ƙare, don haka tana kan tsarin kyauta kuma an dakatar da sababbin biyan tikiti da tara. Abin da ka riga ka samu ana ci gaba da biyan shi zuwa bankinka, kuma bayananka suna lafiya — ci gaba da tsarin don sake fara karɓar kuɗi.",
+  "wallet_newPaymentsAndWithdrawalsAreEarnings": "An dakatar da sababbin biyan kuɗi da biyan kuɗi zuwa banki ga wannan ƙungiyar. Duk abin da aka riga aka biya yana bankinka kuma bayananka suna lafiya. Ja ƙasa don sabuntawa — idan ya ci gaba da tsayawa, tuntuɓi tallafi.",
+  "wallet_liveSalesAndWithdrawalsAreEarnings": "Yana aiki — sayarwa da biyan kuɗi suna gudana.",
+  "wallet_pausedRecordsStayVisibleSalesEarnings": "An dakatar — bayanai suna nan a gani; sayarwa da biyan kuɗi sun tsaya.",
+  "wallet_planRenewalsAreTakenFromEarnings": "Ana fara biyan sabunta tsari daga abin da ƙungiyar ta samu — amma idan hakan bai isa ba wata rana, muna buƙatar kati a matsayin madadi. Idan babu shi, gazawar sabuntawa akai-akai za ta mayar da ƙungiyar zuwa matakin kyauta.",
+  "wallet_walletDebitedEarnings": "An shirya biyan kuɗi",
+  "wallet_earningsNextPayout": "Biyan kuɗi na gaba: {date} · {amount}",
+  "@wallet_earningsNextPayout": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsInReview": "Yana jiran binciken SportPadi",
+  "wallet_earningsDelayed": "An jinkirta — SportPadi yana shirya shi",
+  "wallet_earningsOnHold": "An dakatar: {reason}",
+  "@wallet_earningsOnHold": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsOnHoldBySportPadi": "SportPadi ya dakatar da biyan kuɗin wannan ƙungiyar.",
+  "wallet_earningsBankProblem": "Ba mu iya biyan asusun bankinka ba",
+  "wallet_earningsDetailsAreRight": "Waɗannan bayanan daidai ne",
+  "wallet_earningsCarried": "Ana bin ka {amount} — ana aika shi da zarar ya kai {minimum}, ko bayan kwanaki 30 ba tare da sabon abu ba",
+  "@wallet_earningsCarried": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRefundsSinceLastPayout": "Maida kuɗi tun biyan kuɗinka na ƙarshe: {amount}",
+  "@wallet_earningsRefundsSinceLastPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRunPaused": "An dakatar da biyan kuɗi kai tsaye",
+  "wallet_earningsNextPayoutNothingDue": "Biyan kuɗi na gaba: {date} · babu abin da ya kamata a biya tukuna",
+  "@wallet_earningsNextPayoutNothingDue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsAutomaticNote": "SportPadi yana biyan abin da ya kamata a biya zuwa bankinka a kowace ranar biyan kuɗi — babu abin da za ka nema.",
+  "wallet_earningsInDebt": "Maida kuɗi da kuɗaɗen sabis sun fi abin da ka samu, don haka babu abin da ya kamata a biya tukuna. Sababbin sayayya ne za su fara rufe bambancin.",
+  "wallet_earningsOpenPayoutRef": "Biyan kuɗi {reference}",
+  "@wallet_earningsOpenPayoutRef": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsBankProblemHelp": "Banki ya dawo da biyan kuɗi na ƙarshe. Idan asusun karɓar kuɗi da ke ƙasa daidai ne, ka tabbatar, kuma SportPadi zai duba biyan kafin ya sake aika shi. Idan ba daidai ba ne, ka canza asusun.",
+  "wallet_earningsConfirmTitle": "Shin bayanan asusun karɓar kuɗi daidai ne?",
+  "wallet_earningsConfirmBody": "Ka tabbatar ne kawai idan asusun {bank} mai ƙarewa da {last4} na ƙungiyar ne kuma sunan da ke banki daidai ne. SportPadi yana duba biyan kafin ya sake aika shi.",
+  "@wallet_earningsConfirmBody": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsConfirmDone": "Na gode — SportPadi zai duba biyan kafin ya sake aika shi.",
+  "wallet_earningsConfirmNothing": "Babu matsalar banki da za a tabbatar — wannan shafin yanzu yana nuna halin da ake ciki.",
+  "wallet_payoutOutcomePaid": "An biya",
+  "wallet_payoutOutcomeSending": "Ana aikawa",
+  "wallet_payoutOutcomeConfirming": "Ana tabbatarwa da banki",
+  "wallet_payoutOutcomeFailed": "Ya gaza a banki",
+  "wallet_payoutOutcomePartlyFailed": "Ya gaza a wani ɓangare a banki",
+  "wallet_payoutOutcomeCancelled": "An soke",
+  "wallet_payoutOutcomeWaiting": "Yana jira",
+  "wallet_payoutWaitFreeze": "An dakatar bayan canza asusun karɓar kuɗi",
+  "wallet_payoutWaitOwnerHold": "SportPadi ya dakatar",
+  "wallet_payoutWaitAccount": "Yana jiran bayanan bankinka",
+  "wallet_payoutWaitNone": "Ana shirya shi don aikawa",
+  "wallet_payoutCancelBankChange": "An soke saboda an canza asusun karɓar kuɗi. Kuɗin suna nan a bin ka.",
+  "wallet_payoutCancelNothingDue": "An soke — babu abin da ake bin ka lokacin aikawa.",
+  "wallet_payoutCancelBelowMinimum": "Ba a aika ba — abin da ake bin ka bai kai mafi ƙarancin biyan kuɗi ba. Kuɗin suna nan a bin ka.",
+  "wallet_payoutCancelOwnerRejected": "SportPadi bai amince ba. An dakatar da biyan kuɗi — shafin Kuɗin Shiga ya faɗi dalili.",
+  "wallet_payoutCancelPilotUndone": "An soke — SportPadi ya daina biyan wannan ƙungiyar kai tsaye. Kuɗin suna nan a bin ka.",
+  "wallet_payoutAmountLine": "Adadi {amount} · kuɗin sabis {fee} · zuwa bankinka {net}",
+  "@wallet_payoutAmountLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "fee": {
+        "type": "Object"
+      },
+      "net": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountOnly": "Adadi {amount} — kuɗin sabis da abin da zai isa bankinka ana sanin su da zarar an aika",
+  "@wallet_payoutAmountOnly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountNotYet": "Ana tabbatar da adadin lokacin da aka aika biyan",
+  "wallet_payoutTo": "Zuwa {bank} mai ƙarewa da {last4}",
+  "@wallet_payoutTo": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutWhen": "{date}, {time} lokacin Lagos",
+  "@wallet_appPayoutWhen": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutPreparedAt": "An shirya {date}, {time}",
+  "@wallet_appPayoutPreparedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutSentAt": "An miƙa wa banki {date}, {time}",
+  "@wallet_appPayoutSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appCouldNotLoadThisPage": "An kasa loda wannan shafin.",
+  "wallet_appCouldNotLoadPayouts": "An kasa loda biyan kuɗi.",
+  "wallet_payoutTransferCount": "{count, plural, =0{Babu tura kuɗi} one{Tura kuɗi {count}} other{Tura kuɗi {count}}}",
+  "@wallet_payoutTransferCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_payoutStatementOpen": "Abin da ya biya",
+  "wallet_payoutStatementTitle": "Biyan kuɗi {reference}",
+  "@wallet_payoutStatementTitle": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutStatementEmpty": "Babu layukan da aka rubuta don wannan biyan tukuna.",
+  "wallet_payoutItemBroughtForward": "An kawo daga baya",
+  "wallet_payoutItemSale": "Sayarwa",
+  "wallet_payoutItemRefund": "Maida kuɗi",
+  "wallet_payoutItemReturned": "Banki ya dawo da shi",
+  "wallet_payoutItemOther": "Wani",
+  "wallet_payoutItemDisputeHeld": "An riƙe saboda ƙorafi",
+  "wallet_payoutItemTransferFee": "Kuɗin tura kuɗi",
+  "wallet_payoutItemSetOff": "Daidaitawa",
+  "wallet_payoutItemRetention": "Abin da aka riƙe",
+  "wallet_payoutItemTax": "Haraji",
+  "wallet_payoutTotalAmount": "Adadin biyan kuɗi",
+  "wallet_payoutTotalFee": "Kuɗin tura kuɗi",
+  "wallet_payoutTotalNet": "Zuwa bankinka",
+  "wallet_payoutTransfersHeading": "Tura kuɗi",
+  "wallet_payoutsShowOlder": "Nuna tsofaffin biyan kuɗi",
+  "wallet_payoutCouldNotLoad": "Ba a iya loda wannan biyan kuɗin ba. Sake gwadawa.",
+  "wallet_ticketSupportLine": "Kana da tambayoyi game da wannan biyan, ko kana buƙatar maida kuɗi? Tuntuɓi SportPadi a {email}.",
+  "@wallet_ticketSupportLine": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundButton": "Nemi maida kuɗi",
+  "wallet_askRefundTitle": "Nemi SportPadi ya maida kuɗi",
+  "wallet_askRefundIntro": "SportPadi ne ya sayar da wannan tikitin, don haka SportPadi ne ke yanke shawara kan maida kuɗi. Mai shirya taron zai iya ƙara sharhi da farko.",
+  "wallet_askRefundClock": "SportPadi yana amsawa kafin ƙarshen rana ta 3 ta aiki (Litinin zuwa Juma’a) bayan ranar da ka nema.",
+  "wallet_askRefundReasonLabel": "Me ya sa kake neman maida kuɗi?",
+  "wallet_askRefundReasonTooShort": "Rubuta aƙalla haruffa 10.",
+  "wallet_askRefundPrivacy": "Mai shirya taron zai ga sunanka da dalilinka. Kada ka saka bayanan banki ko lambobin waya — maida kuɗi koyaushe yana komawa katin ko asusun da ka biya da shi.",
+  "wallet_askRefundSend": "Aika buƙata",
+  "wallet_askRefundSent": "An aika buƙatarka. SportPadi zai amsa kafin ƙarshen {due}.",
+  "@wallet_askRefundSent": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundHeading": "Buƙatar maida kuɗi",
+  "wallet_askRefundStatusOpen": "SportPadi zai amsa kafin ƙarshen {due}.",
+  "@wallet_askRefundStatusOpen": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusOpenShort": "An nemi maida kuɗi · amsa kafin ƙarshen {due}",
+  "@wallet_askRefundStatusOpenShort": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusRefunded": "SportPadi ya amince ya maida {amount}.",
+  "@wallet_askRefundStatusRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusPartly": "SportPadi ya amince ya maida wani ɓangare na wannan biyan: {amount}.",
+  "@wallet_askRefundStatusPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusDeclined": "SportPadi ya yanke shawarar kada ya maida kuɗin wannan biyan.",
+  "wallet_askRefundStatusWithdrawn": "Ka soke buƙatar maida kuɗinka.",
+  "wallet_askRefundStatusClosed": "An maida kuɗin wannan biyan ta wata hanya, don haka an rufe buƙatar.",
+  "wallet_askRefundDecidedShort": "An yanke shawara kan buƙatar maida kuɗi",
+  "wallet_askRefundMessage": "Saƙon SportPadi: {message}",
+  "@wallet_askRefundMessage": {
+    "placeholders": {
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundYourReason": "Dalilinka: {reason}",
+  "@wallet_askRefundYourReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundCancel": "Soke buƙatata",
+  "wallet_askRefundCancelConfirm": "Ka soke buƙatar maida kuɗinka? SportPadi zai daina duba ta.",
+  "wallet_askRefundCancelled": "An soke buƙatar maida kuɗinka.",
+  "wallet_askRefundKeep": "Bar ta",
+  "wallet_refundRequestsTitle": "Buƙatun maida kuɗi",
+  "wallet_refundRequestsIntro": "Masu sayen tikitinka za su iya neman SportPadi ya maida kuɗi. SportPadi ne ke yanke shawara; kai kuma za ka iya fara ƙara sharhi ga SportPadi.",
+  "wallet_refundRequestsOpenTab": "A buɗe",
+  "wallet_refundRequestsDecidedTab": "An yanke shawara (kwanaki 30)",
+  "wallet_refundRequestsLoading": "Ana loda buƙatun maida kuɗi…",
+  "wallet_refundRequestsEmptyOpen": "Babu buƙatun maida kuɗi a buɗe.",
+  "wallet_refundRequestsEmptyDecided": "Babu buƙatar da aka yanke shawara a kanta a kwanaki 30 da suka wuce.",
+  "wallet_refundRequestsOnlyAdmins": "Masu gudanar da ƙungiya ne kawai za su iya ganin buƙatun maida kuɗi.",
+  "wallet_refundRequestsLinkSub": "{count, plural, =0{Babu a buɗe} one{{count} a buɗe} other{{count} a buɗe}}",
+  "@wallet_refundRequestsLinkSub": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_refundRequestsDue": "SportPadi zai amsa kafin ƙarshen {due}",
+  "@wallet_refundRequestsDue": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_refundRequestsBuyer": "Daga {name}",
+  "@wallet_refundRequestsBuyer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsRefundable": "Ana iya maidawa: {amount}",
+  "@wallet_refundRequestsRefundable": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsReason": "Dalili: “{reason}”",
+  "@wallet_refundRequestsReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsMaskedNote": "Ana ɓoye lambobin waya da adireshin imel da ke cikin dalili.",
+  "wallet_refundRequestsCommentLabel": "Sharhinka ga SportPadi",
+  "wallet_refundRequestsCommentHint": "SportPadi yana karanta wannan; mai saye ba ya karantawa.",
+  "wallet_refundRequestsRecommendRefund": "Ba da shawarar a maida kuɗi",
+  "wallet_refundRequestsRecommendNoRefund": "Ba da shawarar kada a maida kuɗi",
+  "wallet_refundRequestsRecommendNone": "Babu shawara",
+  "wallet_refundRequestsSendComment": "Aika sharhi",
+  "wallet_refundRequestsCommentSent": "An aika sharhi ga SportPadi.",
+  "wallet_refundRequestsCommentOnFile": "Sharhin ƙungiyarka: “{comment}”",
+  "@wallet_refundRequestsCommentOnFile": {
+    "placeholders": {
+      "comment": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionRefunded": "SportPadi ya yanke shawarar maida {amount}.",
+  "@wallet_refundRequestsDecisionRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionPartly": "SportPadi ya yanke shawarar maida wani ɓangare: {amount}.",
+  "@wallet_refundRequestsDecisionPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionDeclined": "SportPadi ya yanke shawarar kada ya maida kuɗin.",
+  "wallet_refundRequestsDecisionWithdrawn": "Mai saye ya soke buƙatar.",
+  "wallet_refundRequestsDecisionClosed": "An rufe — an maida kuɗin biyan ta wata hanya.",
+  "wallet_refundRequestsDecidedOn": "An yanke shawara {at}",
+  "@wallet_refundRequestsDecidedOn": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_payoutLineDate": "{at}",
+  "@wallet_payoutLineDate": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_earningsHeroDue": "Abin da ya kamata a biya",
+  "wallet_earningsHeroCarried": "Abin da ka samu — ana aika shi da zarar ya kai {minimum}",
+  "@wallet_earningsHeroCarried": {
+    "placeholders": {
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsHeroOnHold": "An dakatar",
   "game_gameCompleted": "An kammala wasa",
   "game_deleted": "An goge",
   "game_updated": "An sabunta",
@@ -17060,9 +17732,9 @@
   "manage_rulesWhatTeamsShouldKnow": "Dokoki & abin da tawagogi ya kamata su sani (na zaɓi)",
   "manage_formatSquadSizeKitKick": "Tsari, yawan ’yan tawaga, kaya, lokacin farawa, manufar maida kuɗi…",
   "manage_entryFee": "Kuɗin shiga",
-  "manage_optionalEachTeamPaysThis": "Na zaɓi. Kowace tawaga za ta biya wannan zuwa walat ɗin ƙungiyarka idan ta yi rajista.",
-  "manage_optionalEachInvitedTeamPays": "Na zaɓi. Kowace tawagar da aka gayyata za ta biya wannan zuwa walat ɗin ƙungiyarka idan ta karɓa.",
-  "manage_optionalTheInvitedTeamPays": "Na zaɓi. Tawagar da aka gayyata za ta biya wannan zuwa walat ɗin ƙungiyarka idan ta karɓa.",
+  "manage_optionalEachTeamPaysThis": "Na zaɓi. Kowace tawaga tana biyan wannan ga ƙungiyarka idan ta yi rajista.",
+  "manage_optionalEachInvitedTeamPays": "Na zaɓi. Kowace tawagar da aka gayyata tana biyan wannan ga ƙungiyarka idan ta karɓa.",
+  "manage_optionalTheInvitedTeamPays": "Na zaɓi. Tawagar da aka gayyata tana biyan wannan ga ƙungiyarka idan ta karɓa.",
   "manage_creating": "Ana ƙirƙira…",
   "manage_team2": "Tawaga",
   "manage_player": "Ɗan wasa",
@@ -17107,8 +17779,8 @@
     }
   },
   "manage_fines": "Tara",
-  "manage_finesNeedTheWalletFeature": "Tara tana buƙatar fasalin walat",
-  "manage_finesAreCollectedIntoThe": "Ana karɓar tara zuwa walat ɗin ƙungiya, don haka tana zuwa tare da tsare-tsaren da suka ƙunshi walat.",
+  "manage_finesNeedTheWalletFeature": "Tara tana buƙatar fasalin biyan kuɗin ƙungiya",
+  "manage_finesAreCollectedIntoThe": "Ana karɓar tara ta hanyar biyan kuɗin ƙungiyarka, don haka tana zuwa tare da tsare-tsaren da suka haɗa da shi.",
   "manage_outstanding": "Ba a biya ba",
   "manage_nothingOwed": "Babu bashi",
   "manage_unpaid": "Ba a biya ba",
@@ -17126,7 +17798,7 @@
   "manage_pickAtLeastOnePerson": "Zaɓi aƙalla mutum ɗaya da za a ci tara.",
   "manage_fineName": "Sunan tara",
   "manage_eGMissedMatchLate": "misali, Rashin zuwa wasa, Jinkiri",
-  "manage_amountWalletCurrency": "Adadi (kuɗin walat)",
+  "manage_amountWalletCurrency": "Adadi (kuɗin ƙungiya)",
   "manage_whoToFine": "Wa za a ci tara{value}",
   "@manage_whoToFine": {
     "placeholders": {
@@ -17156,9 +17828,9 @@
   "manage_hidden": "A ɓoye",
   "manage_sold": "An sayar",
   "manage_newTicket": "Sabon tikiti",
-  "manage_activateYourWalletToSell": "Kunna walat ɗinka don sayar da tikiti",
-  "manage_ticketPricesUseYourWallets": "Farashin tikiti suna amfani da kuɗin daidaitawa na walat ɗinka, don haka kana buƙatar walat kafin ƙirƙirar tikiti.",
-  "manage_goToWallet": "Je zuwa walat",
+  "manage_activateYourWalletToSell": "Saita biyan kuɗi don sayar da tikiti",
+  "manage_ticketPricesUseYourWallets": "Farashin tikiti yana amfani da kuɗin biyan ƙungiyarka, don haka dole a saita biyan kuɗi kafin ka ƙirƙiri tikiti.",
+  "manage_goToWallet": "Saita biyan kuɗi",
   "manage_noTicketsYet": "Babu tikiti tukuna",
   "manage_createAPaidTicketFor": "Ƙirƙiri tikitin biya don taro, kuɗin membobi, ko abu na sau ɗaya kamar gashi nama.",
   "manage_yourTickets": "Tikitinka",
@@ -17371,7 +18043,7 @@
   "manage_whatsThisTicketFor": "Wannan tikitin na me ne?",
   "manage_flierOptional": "Takardar talla (na zaɓi)",
   "manage_price": "Farashi",
-  "manage_ticketsAreSoldInYour": "Ana sayar da tikiti da kuɗin walat ɗinka ({currency}).",
+  "manage_ticketsAreSoldInYour": "Ana sayar da tikiti da kuɗin ƙungiyarka ({currency}).",
   "@manage_ticketsAreSoldInYour": {
     "placeholders": {
       "currency": {
@@ -17441,8 +18113,8 @@
   "manage_uploadAFlier": "Ɗora takardar talla",
   "manage_shownToPlayers169": "Ana nuna wa ’yan wasa · 16:9 ya fi kyau",
   "manage_thisPriceIsTooLow": "Wannan farashi ya yi ƙasa da yawa — kuɗaɗen sabis za su ɗauki fiye da rabinsa. Ƙara farashin.",
-  "manage_yourGroupPaysTheFees": "Ƙungiyarka ce ke biyan kuɗaɗen sabis, don haka suna fitowa daga abin da kake karɓa. Canja wannan a Walat.",
-  "manage_buyersPayTheFeesOn": "Masu saye suna biyan kuɗaɗen sabis a kan farashinka. Saita wanda zai biya a Walat.",
+  "manage_yourGroupPaysTheFees": "Ƙungiyarka ce ke biyan kuɗaɗen sabis, don haka ana ragewa daga abin da kake karɓa. Canza wannan a saitin kuɗin sabis na ƙungiya.",
+  "manage_buyersPayTheFeesOn": "Masu saye suna biyan kuɗaɗen sabis a kan farashinka. Zaɓi wanda zai biya a saitin kuɗin sabis na ƙungiya.",
   "manage_buyersPay": "Masu saye za su biya",
   "manage_youReceive": "· za ka karɓa",
   "manage_invitationCancelled": "An soke gayyata.",
@@ -17789,8 +18461,8 @@
   "league_goDown": "Sauka",
   "league_entryFeePerTeam": "Kuɗin shiga ga kowace tawaga",
   "league_free": "Kyauta",
-  "league_activateYourGroupWalletTo": "Kunna walat ɗin ƙungiyarka don karɓar kuɗin shiga.",
-  "league_invitedTeamsPayItTo": "Tawagogin da aka gayyata suna biyan shi don karɓa, da kati, zuwa walat ɗin ƙungiyarka. Tawagogin ƙungiyarka ba sa biya. Tawagar da ka cire kafin kaka ta fara za a maida mata kuɗin.",
+  "league_activateYourGroupWalletTo": "Saita biyan kuɗin ƙungiyarka don karɓar kuɗin shiga.",
+  "league_invitedTeamsPayItTo": "Tawagogin da aka gayyata suna biyan shi don karɓa, da kati, ga ƙungiyarka. Tawagogin ƙungiyarka ba sa biya. Tawagar da ka fitar kafin kaka ta fara za a maida mata kuɗin.",
   "league_mvpPoll": "Zaɓen MVP",
   "league_afterEachResultAVote": "Bayan kowane sakamako, zaɓe kan MVP na wasan. Yana taimaka wa shawarar da kake samu — har yanzu kai ne ke zaɓa da wallafawa.",
   "league_whoVotes": "Su wa ke zaɓe",
@@ -17817,7 +18489,7 @@
     }
   },
   "league_inThisLeague": "A wannan lig",
-  "league_entryFeePerInvitedTeam": "Kuɗin shiga {value} ga kowace tawagar da aka gayyata — ana biya don karɓa, zuwa walat ɗin ƙungiyarka.",
+  "league_entryFeePerInvitedTeam": "Kuɗin shiga {value} ga kowace tawagar da aka gayyata — ana biyan shi ga ƙungiyarka don karɓa.",
   "@league_entryFeePerInvitedTeam": {
     "placeholders": {
       "value": {
@@ -18832,9 +19504,9 @@
   "league_partner": "Abokin hulɗa",
   "league_buySponsorSpots": "Saya gurabun ɗaukar nauyi",
   "league_oneSpotOneSponsorOn": "Gurbi ɗaya = mai ɗaukar nauyi ɗaya a wannan kakar lig (babba ko abokin hulɗa). Ana biyan SportPadi da kati.",
-  "league_setUpYourGroupWallet": "Saita walat ɗin ƙungiyarka da farko — yana saita kuɗin da za ka biya da shi da yadda za ka biya.",
-  "league_setUpTheWallet": "Saita walat",
-  "league_sponsorSpotsArentOnSale": "Ba a sayar da gurabun ɗaukar nauyi da kuɗin walat ɗinka ba tukuna. Duba nan gaba kaɗan.",
+  "league_setUpYourGroupWallet": "Saita biyan kuɗin ƙungiyarka da farko — yana saita kuɗin da za ka biya da shi da yadda za ka biya.",
+  "league_setUpTheWallet": "Saita biyan kuɗi",
+  "league_sponsorSpotsArentOnSale": "Ba a fara sayar da wuraren tallafi da kuɗin ƙungiyarka ba tukuna. Dawo nan ba da jimawa ba.",
   "league_thisSeasonAlreadyHasThe": "Wannan kaka ta riga tana da mafi yawan gurabun ɗaukar nauyi da za ta iya ɗauka ({max}).",
   "@league_thisSeasonAlreadyHasThe": {
     "placeholders": {
@@ -18892,8 +19564,8 @@
   "league_everyPublishedFixtureAlreadyHas": "Kowane wasan jadawali da aka wallafa yana da tikiti tuni",
   "league_matchTickets": "Tikitin wasa",
   "league_sellTickets": "Sayar da tikiti",
-  "league_activateYourGroupWalletFirst": "Kunna walat ɗin ƙungiyarka da farko — yana saita kuɗin da ake sayar da tikiti da shi.",
-  "league_openWallet": "Buɗe walat",
+  "league_activateYourGroupWalletFirst": "Saita biyan kuɗin ƙungiyarka da farko — yana saita kuɗin da ake sayar da tikiti da shi.",
+  "league_openWallet": "Saita biyan kuɗi",
   "league_eachFixtureGetsASpectator": "Kowane wasan jadawali yana samun tikitin ’yan kallo idan an wallafa shi — ana sayarwa a shafin wasa, ana dubawa a ƙofa. ’Yan wasa ba sa buƙatarsa don bugawa.",
   "league_ticketName": "Sunan tikiti",
   "league_price": "Farashi ({currency})",
@@ -19267,8 +19939,8 @@
   "league_leaguesPlayingNow": "Lig — ana bugawa yanzu",
   "league_pastLeagueSeasons": "Kakar lig da suka wuce",
   "league_noNewPaymentYetIt": "Babu sabuwar biya tukuna — zai iya ɗaukar minti ɗaya.",
-  "league_setUpYourGroupWallet2": "Saita walat ɗin ƙungiyarka da farko — yana saita kuɗin da yadda za ka biya.",
-  "league_sponsorSpotsArentOnSale2": "Ba a sayar da gurabun ɗaukar nauyi da kuɗin walat ɗinka ba tukuna.",
+  "league_setUpYourGroupWallet2": "Saita biyan kuɗin ƙungiyarka da farko — yana saita kuɗin da yadda za ka biya.",
+  "league_sponsorSpotsArentOnSale2": "Ba a fara sayar da wuraren tallafi da kuɗin ƙungiyarka ba tukuna.",
   "league_showATitleSponsorPresented2": "Nuna babban mai ɗaukar nauyi (“tare da gudummawar”) da abokan hulɗa a wannan kaka — a shafin lig, widget na shafin yanar gizo, hoton tebur da izinin lig. Kowane mai ɗaukar nauyi yana ɗaukar gurbin ɗaukar nauyi da aka saya daga SportPadi. Don farawa, karɓi Sharuɗɗan Ɗaukar Nauyi a madadin ƙungiyarka.",
   "league_theTitleSponsorShowsAs": "Babban mai ɗaukar nauyi yana bayyana a matsayin “tare da gudummawar” a shafin lig, widget na shafin yanar gizo, hoton tebur da izinin lig. Abokan hulɗa suna bayyana a shafin lig.",
   "league_sportPadiHasSuspendedThisLeagues2": "SportPadi ya dakatar da masu ɗaukar nauyin wannan lig: {suspended}. Ba za su bayyana ba har sai an ɗage dakatarwar — tuntuɓi support@sportpadi.com idan kana ganin kuskure ne.",
