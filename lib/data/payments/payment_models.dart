@@ -121,6 +121,75 @@ class OutstandingSummary {
       );
 }
 
+/// Where a refund of one purchase stands (payments 1.4-R7): `requested` (on
+/// its way to the provider or sent, not confirmed), `sent` (confirmed), or
+/// `failed` (the ticket is valid again).
+class TicketRefund {
+  const TicketRefund({
+    required this.state,
+    this.amountMinor,
+    this.requestedAt,
+    this.updatedAt,
+  });
+  final String state;
+
+  /// This purchase's part of the refund; null when the detail came without
+  /// it (the line then uses what was refunded so far, never "0").
+  final int? amountMinor;
+  final DateTime? requestedAt;
+  final DateTime? updatedAt;
+
+  static TicketRefund? fromJson(dynamic v) {
+    if (v is! Map) return null;
+    final state = refundStateOf(v['state']);
+    if (state == null) return null;
+    return TicketRefund(
+      state: state,
+      amountMinor: parseInt(v['amountMinor']),
+      requestedAt: parseDate(v['requestedAt']),
+      updatedAt: parseDate(v['updatedAt']),
+    );
+  }
+}
+
+/// `requested` | `sent` | `failed`, or null — a value this build doesn't know
+/// reads as no refund (today's screen).
+String? refundStateOf(dynamic v) =>
+    v == 'requested' || v == 'sent' || v == 'failed' ? v as String : null;
+
+/// What the return from a hosted checkout found (`POST /api/mobile/payments
+/// { action: "verify" }`): `paid` | `pending` | `failed` | `refunded` |
+/// `cancelled`, and on a pay-all how many lines did NOT become tickets.
+class PaymentVerification {
+  const PaymentVerification({required this.status, this.notIssued = 0});
+  final String status;
+  final int notIssued;
+
+  bool get paid => status == 'paid';
+
+  /// The honest sentence for the outcomes that are neither "paid, every
+  /// ticket issued" nor a plain pending / failed (those keep each screen's
+  /// own line). A refunded or cancelled purchase never reads "didn't go
+  /// through"; a part that couldn't be issued is said, with no promise of
+  /// money back that the product does not make automatically.
+  String? get note {
+    if (status == 'refunded') return l10n.wallet_paymentRefundedNoTicket;
+    if (status == 'cancelled') return l10n.wallet_purchaseCancelledNoTicket;
+    if (status == 'paid' && notIssued > 0) {
+      return l10n.wallet_paymentConfirmedNotIssued(notIssued);
+    }
+    return null;
+  }
+
+  factory PaymentVerification.fromJson(dynamic v) {
+    final m = v is Map ? v : const {};
+    return PaymentVerification(
+      status: parseStr(m['status']) ?? 'pending',
+      notIssued: parseInt(m['notIssued']) ?? 0,
+    );
+  }
+}
+
 /// A paid ticket — the receipt with its gate QR code.
 class MyTicket {
   const MyTicket({
@@ -148,6 +217,11 @@ class MyTicket {
     this.validFrom,
     this.validUntil,
     this.refundedMinor = 0,
+    this.refundState,
+    this.refund,
+    this.canAskRefund = false,
+    this.refundRequest,
+    this.sellerSupportEmail,
   });
   final String id;
   final String code;
@@ -200,7 +274,66 @@ class MyTicket {
   final DateTime? validFrom;
   final DateTime? validUntil;
 
+  /// Where a refund of this purchase stands: `requested` | `sent` | `failed`
+  /// (null: none, or an older server).
+  final String? refundState;
+  final TicketRefund? refund;
+
+  // ── Payments Phase 2A (§4.8 R11, R12): SportPadi sold it (a Paystack
+  // group's ticket). All three are the server's; false / null on an older
+  // server, and for anyone but the payer.
+
+  /// The payer may ask SportPadi for a refund now (requests open, nothing
+  /// blocking, no request open).
+  final bool canAskRefund;
+
+  /// The payer's latest request on this payment.
+  final RefundRequestRef? refundRequest;
+
+  /// SportPadi's support address — set on every payment SportPadi sold.
+  final String? sellerSupportEmail;
+
   int get totalMinor => amountMinor + feeMinor;
+
+  /// Not `paid`: a refund (the list asks with `refunds=1`), never a valid
+  /// ticket — no QR, listed apart.
+  bool get isRefundRow => status != 'paid';
+
+  /// "Refund requested" / "Refund sent" / "Refund failed", or null.
+  String? get refundLabel => switch (refundState) {
+        'requested' => l10n.wallet_refundRequested,
+        'sent' => l10n.wallet_refundSent,
+        'failed' => l10n.wallet_refundFailed,
+        _ => null,
+      };
+
+  /// The sentence under [refundLabel], with this purchase's part of the
+  /// refund (or what was refunded so far when the server sent no amount).
+  /// With no amount at all there is no line — the label alone, never "0".
+  String? get refundLine {
+    final minor =
+        refund?.amountMinor ?? (refundedMinor > 0 ? refundedMinor : null);
+    if (minor == null) return null;
+    final amount = formatMoney(minor, currency, currencyExponent);
+    return switch (refundState) {
+      'requested' => l10n.wallet_refundRequestedLine(amount),
+      'sent' => l10n.wallet_refundSentLine(amount),
+      'failed' => l10n.wallet_refundFailedLine(amount),
+      _ => null,
+    };
+  }
+
+  /// The status in words — never the raw English word: a checkout not yet
+  /// confirmed reads "Pending", and a status this build doesn't know reads
+  /// "Unknown" (existing keys; no wording of its own yet).
+  String get statusLabel => switch (status) {
+        'paid' => l10n.wallet_valid2,
+        'refunded' => l10n.wallet_refunded,
+        'cancelled' => l10n.wallet_cancelled,
+        'failed' => l10n.wallet_failed,
+        'pending' => l10n.group_pending,
+        _ => l10n.common_unknown,
+      };
 
   /// Its cycle ended before it was scanned.
   bool get usedUp => expiredAt != null && redeemedAt == null;
@@ -247,6 +380,34 @@ class MyTicket {
       validFrom: parseDate(j['validFrom']) ?? parseDate(tm['validFrom']),
       validUntil: parseDate(j['validUntil']) ?? parseDate(tm['validUntil']),
       refundedMinor: parseInt(j['refundedMinor']) ?? 0,
+      refundState: refundStateOf(j['refundState']),
+      refund: TicketRefund.fromJson(j['refund']),
+      canAskRefund: j['canAskRefund'] == true,
+      refundRequest: RefundRequestRef.fromJson(j['refundRequest']),
+      sellerSupportEmail: parseStr(j['sellerSupportEmail']),
+    );
+  }
+}
+
+/// A payment's refund request as the ticket row carries it (`refundRequest`):
+/// `open` (the server shows `deciding` as `open`) | `refunded` |
+/// `partly_refunded` | `declined` | `withdrawn` | `closed`.
+class RefundRequestRef {
+  const RefundRequestRef({required this.id, required this.status, this.dueAt});
+  final String id;
+  final String status;
+  final DateTime? dueAt;
+
+  bool get open => status == 'open' || status == 'deciding';
+
+  static RefundRequestRef? fromJson(dynamic v) {
+    if (v is! Map) return null;
+    final id = parseStr(v['id']);
+    if (id == null) return null;
+    return RefundRequestRef(
+      id: id,
+      status: parseStr(v['status']) ?? 'open',
+      dueAt: parseDate(v['dueAt']),
     );
   }
 }

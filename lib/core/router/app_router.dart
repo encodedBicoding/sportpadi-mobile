@@ -66,6 +66,7 @@ import 'package:sportpadi_mobile/features/manage/manage_roster_screen.dart';
 import 'package:sportpadi_mobile/features/manage/tournament_invites_screen.dart';
 import 'package:sportpadi_mobile/features/manage/group_fines_screen.dart';
 import 'package:sportpadi_mobile/features/manage/group_tickets_screen.dart';
+import 'package:sportpadi_mobile/features/manage/group_refund_requests_screen.dart';
 import 'package:sportpadi_mobile/features/wallet/group_wallet_screen.dart';
 import 'package:sportpadi_mobile/features/wallet/wallet_withdrawals_screen.dart';
 import 'package:sportpadi_mobile/features/wallet/wallet_statement_screen.dart';
@@ -663,6 +664,14 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: '/groups/:id/tickets',
         builder: (_, st) =>
             GroupTicketsScreen(groupId: st.pathParameters['id']!),
+      ),
+      // Buyers' refund requests to SportPadi (payments 2A, §4.8 R6): the
+      // notices link `/groups/<id>/refund-requests`, the web page lives at
+      // `…/tickets/refund-requests` — both land here (link_resolver.dart).
+      GoRoute(
+        path: '/groups/:id/refund-requests',
+        builder: (_, st) =>
+            GroupRefundRequestsScreen(groupId: st.pathParameters['id']!),
       ),
       GoRoute(
         path: '/groups/:id/fines',

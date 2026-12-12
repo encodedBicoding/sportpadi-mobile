@@ -41,10 +41,13 @@ class PaymentsRepository {
     }
   }
 
+  /// My purchases, with refunds requested or sent in the last 90 days
+  /// (`refunds=1`): a row whose `status` is not `paid` is a refund — never a
+  /// valid ticket, no QR ([MyTicket.isRefundRow]).
   Future<List<MyTicket>> myTickets() async {
     try {
-      final res = await _dio
-          .get('/api/mobile/payments', queryParameters: {'view': 'tickets'});
+      final res = await _dio.get('/api/mobile/payments',
+          queryParameters: {'view': 'tickets', 'refunds': '1'});
       final list = res.data is List ? res.data as List : const [];
       return [
         for (final t in list)
@@ -135,13 +138,15 @@ class PaymentsRepository {
     }
   }
 
-  /// Verify a ticket payment by its code/batchRef → "paid" | "pending" | "failed".
-  Future<String> verify(String code) async {
+  /// Verify a ticket payment by its code/batchRef → `paid` | `pending` |
+  /// `failed` | `refunded` | `cancelled`, with `notIssued` on a pay-all where
+  /// some lines did not become tickets. Only `failed` means the payment
+  /// didn't go through ([PaymentVerification.note] words the others).
+  Future<PaymentVerification> verify(String code) async {
     try {
       final res = await _dio.post('/api/mobile/payments',
           data: {'action': 'verify', 'code': code});
-      final d = res.data is Map ? res.data as Map : const {};
-      return (d['status'] ?? 'pending') as String;
+      return PaymentVerification.fromJson(res.data);
     } catch (e) {
       throw apiError(e, fallback: 'Could not verify the payment.');
     }

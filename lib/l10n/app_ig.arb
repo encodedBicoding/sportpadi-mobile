@@ -1194,7 +1194,7 @@
     }
   },
   "event_eventCancelled": "Akagbuola mmemme",
-  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{Enweghị ike ịkwụghachi ego {count} — lelee obere akpa ego.} other{Enweghị ike ịkwụghachi ego {count} — lelee obere akpa ego.}}",
+  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{Enweghị ike ịhazi nkwụghachi ego {count} — lelee ịkwụ ụgwọ tiketi otu ahụ.} other{Enweghị ike ịhazi nkwụghachi ego {count} — lelee ịkwụ ụgwọ tiketi otu ahụ.}}",
   "@event_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -3169,7 +3169,7 @@
   "group_manage": "Jikwaa",
   "group_following": "Na-eso",
   "group_followGroup": "Soro otu",
-  "group_unlockTheWalletToReceive": "Meghee obere akpa ego ka ị nata ụgwọ",
+  "group_unlockTheWalletToReceive": "Mepee ịkwụ ụgwọ otu iji nata ego",
   "group_sellTicketsCollectDuesAnd": "Ree tiketi, nakọta ụtụ, ma nweta ego ozugbo n’ụlọ akụ gị.",
   "group_rankingsRecords": "Ọkwa & ndekọ",
   "group_membershipRequests": "Arịrịọ onye otu",
@@ -3209,7 +3209,7 @@
   "group_actionNeededVerifyYourIdentity": "Ihe dị mkpa — kwado onye ị bụ na Stripe",
   "group_actionNeededFinishStripeSetup": "Ihe dị mkpa — mechaa ịhazi Stripe",
   "group_stripeIsReviewingYourDetails": "Stripe na-enyocha nkọwa gị",
-  "group_collectWithdraw": "Nakọta & wepụta",
+  "group_collectWithdraw": "Nakọta ego ma nweta ụgwọ",
   "group_plan": "Atụmatụ",
   "group_upgradeUnlockMore": "Kwalite & meghee ihe ndị ọzọ",
   "group_tickets": "Tiketi",
@@ -3238,7 +3238,7 @@
     }
   },
   "group_pastEvents": "Mmemme gara aga",
-  "group_getPaidWithTheGroup": "Nweta ego site n’obere akpa ego otu",
+  "group_getPaidWithTheGroup": "Nweta ụgwọ site n’otu gị",
   "group_upgradeToAPaidPlan": "Kwalite gaa n’atụmatụ a na-akwụ ụgwọ ka ị gbanye ịkwụ ụgwọ maka otu gị.",
   "group_maybeLater": "Ma eleghị anya emesịa",
   "group_proceed": "Gaa n’ihu",
@@ -3378,7 +3378,7 @@
   "group_confirm": "Kwado",
   "group_yourFee": "Ego ọrụ gị",
   "group_howTheFeeWorks": "Otú ego ọrụ si arụ ọrụ",
-  "group_yourWalletComesFromA": "— obere akpa ego gị sitere na koodu promo, ego ọrụ na-eso atụmatụ {name} gị, ọ bụghị koodu ahụ",
+  "group_yourWalletComesFromA": "— ịkwụ ụgwọ otu gị si na koodu promo, ụgwọ ọrụ na-esokwa atụmatụ {name} gị, ọ bụghị koodu ahụ",
   "@group_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -3481,7 +3481,7 @@
   "group_current": "nke ugbu a",
   "group_planSportPadiKeeps": "— SportPadi na-ewe",
   "group_ofEachPayment": "n’ụgwọ ọ bụla (",
-  "group_theFeeFollowsYourPlan": "). Ego ọrụ na-eso atụmatụ gị, ọ bụghị koodu promo — ụgwọ ọ bụla na-egosi ya, nkọwa obere akpa ego gị na-agbakọkwa ya kwa ọnwa.",
+  "group_theFeeFollowsYourPlan": "). Ego ọrụ na-eso atụmatụ gị, ọ bụghị koodu promo — ụgwọ ọ bụla na-egosi ya, nkọwa ọnwa ọ bụla gị na-agbakọkwa ya.",
   "group_yourCodes": "Koodu gị",
   "group_noPromoCodesActivatedYet": "Agbanyebeghị koodu promo ọ bụla.",
   "group_active": "Na-arụ ọrụ",
@@ -3868,11 +3868,11 @@
   "group_rulesWhatTeamsShouldKnow": "Iwu & ihe tiim kwesịrị ịma",
   "group_formatSquadSizeKitKick": "Ụdị, ọnụ ọgụgụ squad, uwe, mmalite, iwu nkwụghachi ego…",
   "group_entryFee": "Ego ntinye",
-  "group_activateYourGroupWalletTo": "Gbanye obere akpa ego otu gị ka ị nwee ike ịna tiim a kpọrọ òkù ego ntinye.",
-  "group_eachTeamPaysThisInto": "Tiim ọ bụla na-akwụ nke a n’obere akpa ego gị mgbe ọ debanyere aha.",
+  "group_activateYourGroupWalletTo": "Hazie ịkwụ ụgwọ otu gị iji nara tiim a kpọrọ òkù ego ndebanye aha.",
+  "group_eachTeamPaysThisInto": "Tiim ọ bụla na-akwụ nke a nye otu gị mgbe ọ debanyere aha.",
   "group_eachInvitedTeamPays": "Tiim ọ bụla a kpọrọ òkù na-akwụ",
   "group_theInvitedTeamPays": "Tiim a kpọrọ òkù na-akwụ",
-  "group_thisIntoYourWalletAs": "{value} nke a n’obere akpa ego gị dịka akụkụ nke ịnabata.",
+  "group_thisIntoYourWalletAs": "{value} nke a nye otu gị dịka akụkụ nke ịnabata.",
   "@group_thisIntoYourWalletAs": {
     "placeholders": {
       "value": {
@@ -3958,7 +3958,7 @@
   "group_gotACodeFromSportPadi": "Ị nwetara koodu site na SportPadi? Tinye ya n’otu a.",
   "group_applying": "Na-etinye…",
   "group_applyCode": "Tinye koodu",
-  "group_onThePlanSportPadiKeeps": "Na atụmatụ {value}, SportPadi na-ewe {value2} n’ụgwọ ọ bụla ({value3}). Ego ọrụ na-eso atụmatụ gị, ọ bụghị koodu promo — ụgwọ ọ bụla na-egosi ya, nkọwa obere akpa ego gị na-agbakọkwa ya kwa ọnwa.",
+  "group_onThePlanSportPadiKeeps": "Na atụmatụ {value}, SportPadi na-edebe {value2} n’ụgwọ ọ bụla ({value3}). Ego ọrụ na-eso atụmatụ gị, ọ bụghị koodu promo — ụgwọ ọ bụla na-egosi ya, nkọwa ọnwa ọ bụla gị na-agbakọkwa ya.",
   "@group_onThePlanSportPadiKeeps": {
     "placeholders": {
       "value": {
@@ -4644,7 +4644,7 @@
   "group_sellTicketsForEvents": "Ree tiketi maka mmemme",
   "group_chargeForEntryDuesOr": "Nara ego maka ịbanye, ụgwọ otu, ma ọ bụ ihe otu ugboro dịka BBQ.",
   "group_moneyLandsInYourBank": "Ego na-abata n’ụlọ akụ gị",
-  "group_paymentsCollectInYourGroup": "Ụgwọ na-akọkọta na wallet otu gị, ị na-ewepụta ya n’ụlọ akụ gị.",
+  "group_paymentsCollectInYourGroup": "A na-anakọta ụgwọ maka otu gị ma kwụọ ya n’ụlọ akụ gị.",
   "group_qrCheckIn": "QR check-in",
   "group_everyPaidTicketGetsA": "Tiketi ọ bụla a kwụrụ ụgwọ ya na-enweta nnata QR ị na-enyocha n’ọnụ ụzọ.",
   "group_fullPaymentRecords": "Ndekọ ụgwọ zuru ezu",
@@ -4753,6 +4753,7 @@
       }
     }
   },
+  "group_walletEarnings": "Ego Enwetara",
   "team_teamLogoUpdated": "Emelitela logo tiim",
   "team_couldNotUpdateLogo": "Enweghị ike imelite logo",
   "team_imageMustBeUnder5mb": "Foto ga-adị n’okpuru 5MB",
@@ -5270,7 +5271,7 @@
     }
   },
   "tournament_tournamentCancelled": "Akagbuola asọmpi",
-  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{Enweghị ike ịkwụghachi ego {count} — lelee obere akpa ego.} other{Enweghị ike ịkwụghachi ego {count} — lelee obere akpa ego.}}",
+  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{Enweghị ike ịhazi nkwụghachi ego {count} — lelee ịkwụ ụgwọ tiketi otu ahụ.} other{Enweghị ike ịhazi nkwụghachi ego {count} — lelee ịkwụ ụgwọ tiketi otu ahụ.}}",
   "@tournament_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -7272,7 +7273,7 @@
   "auth_whatGetsDeleted": "Ihe a na-ehichapụ",
   "auth_immediatelyYourNameUsernameProfile": "Ozugbo: aha gị, aha njirimara, foto profaịlụ, nkọwa gị, ụbọchị ọmụmụ, adreesị email, ihe njirimara ịbanye na nnọkọ, kaadị ịkwụ ụgwọ echekwara, ịbụ onye otu na ndị ị na-eso, mmasị mmemme, push token na ọkwa. A na-edebe nnomi mgbake ruo ụbọchị 30 ma ọ bụrụ na i hichapụrụ ya na mberede — kpọtụrụ ndị nkwado n’ime oge ahụ ka e weghachi akaụntụ gị. Mgbe ụbọchị 30 gachara, a na-ebibi nnomi ahụ, nhichapụ ahụ ga-adịgide adịgide, enweghịkwa ike ịgbanwe ya.",
   "auth_whatIsKept": "Ihe a na-edebe",
-  "auth_paymentAndAttendanceRecordsTicket": "Ndekọ ụgwọ na ịbịa (ịzụ tiketi, ntaramahụhụ, mwepụta ego) bụ ndekọ ego otu ndị ị kwụrụ ụgwọ ga-edebe n’iwu; ha na-anọgide n’akwụkwọ otu ndị ahụ n’aha “Onye ọrụ ehichapụrụ”, na-enweghị aha, aha njirimara, foto ma ọ bụ email ọ bụla.",
+  "auth_paymentAndAttendanceRecordsTicket": "Ndekọ ụgwọ na ịbịa (ịzụ tiketi, ntaramahụhụ, ịkwụ ego n’ụlọ akụ) bụ ndekọ ego otu ndị ị kwụrụ ụgwọ ga-edebe n’iwu; ha na-anọgide n’akwụkwọ otu ndị ahụ n’aha “Onye ọrụ ehichapụrụ”, na-enweghị aha, aha njirimara, foto ma ọ bụ email ọ bụla.",
   "auth_couldNotSendResetLink": "Enweghị ike iziga njikọ ntọgharị",
   "auth_aNewLinkIsOn": "Njikọ ọhụrụ na-abịa.",
   "auth_checkYourInbox": "Lelee igbe ozi gị",
@@ -7429,7 +7430,7 @@
   "auth_myTickets": "Tiketi m",
   "auth_myFines": "Ntaramahụhụ m",
   "auth_planBilling": "Atụmatụ & ịkwụ ụgwọ",
-  "auth_wallet": "Obere akpa ego",
+  "auth_wallet": "Ịkwụ ụgwọ otu",
   "auth_ticketSales": "Ire tiketi",
   "auth_promoCodes": "Koodu promo",
   "auth_sportPadiNowLivesInThe": "SportPadi dị ugbu a n’app",
@@ -12244,7 +12245,7 @@
   "inbox_ticketsPayments": "Tiketi & ịkwụ ụgwọ",
   "inbox_purchaseConfirmationsRefundsAndCheck": "Nkwado ịzụ ahịa, nkwụghachi ego na mmelite check-in.",
   "inbox_groupAdminAlerts": "Ọkwa onye nchịkwa otu",
-  "inbox_withdrawalApprovalsAndNewFollowers": "Nkwado mwepụta ego na ndị ọhụrụ na-eso otu ị na-achị.",
+  "inbox_withdrawalApprovalsAndNewFollowers": "Ọkwa ịkwụ ego na ndị na-eso ọhụrụ maka otu ndị ị na-achị.",
   "inbox_openSettings": "Mepee Ntọala",
   "inbox_turnOnNotifications": "Gbanye ọkwa",
   "inbox_notNow": "Ọ bụghị ugbu a",
@@ -12564,9 +12565,9 @@
   "wallet_enterAnAmount": "Tinye ego ole",
   "wallet_addAtLeastOneUser": "Tinye opekata mpe otu onye",
   "wallet_fines": "Ntaramahụhụ",
-  "wallet_finesNeedTheWalletFeature": "Ntaramahụhụ chọrọ njirimara wallet",
+  "wallet_finesNeedTheWalletFeature": "Ntaramahụhụ chọrọ njirimara ịkwụ ụgwọ otu",
   "wallet_upgradePlan": "Kwalite atụmatụ",
-  "wallet_finesAreCollectedIntoThe": "A na-anakọta ntaramahụhụ na wallet otu, ya mere ha na-eso atụmatụ ndị gụnyere ya. Kwalite atụmatụ otu ka ị nye ntaramahụhụ n’ego wallet gị.",
+  "wallet_finesAreCollectedIntoThe": "A na-anakọta ntaramahụhụ site n’ịkwụ ụgwọ otu gị, ya mere ha na-abịa na atụmatụ ndị nwere ya. Kwalite atụmatụ otu iji tinye ntaramahụhụ n’ego otu gị.",
   "wallet_onlyGroupAdminsCanManage2": "Naanị ndị nchịkwa otu nwere ike ịchịkwa ntaramahụhụ.",
   "wallet_outstanding": "A kwụbeghị",
   "wallet_nothingOwed": "Enweghị ụgwọ",
@@ -12577,7 +12578,7 @@
   "wallet_pardon": "Gbaghara",
   "wallet_fineName": "Aha ntaramahụhụ",
   "wallet_eGMissedMatchLate": "dịka Egwuregwu a gbaghịrị, Ịbịa n’azụ",
-  "wallet_amountWalletCurrency": "Ego ole (ego wallet)",
+  "wallet_amountWalletCurrency": "Ego (ego otu)",
   "wallet_whoToFine": "Onye a ga-enye ntaramahụhụ",
   "wallet_remove": "Wepụ {displayName}",
   "@wallet_remove": {
@@ -12676,7 +12677,7 @@
   "wallet_couldNotUpdateTicket": "Enweghị ike imelite tiketi",
   "wallet_ticketDeleted": "Ehichapụla tiketi",
   "wallet_couldNotDeleteTicket": "Enweghị ike ihichapụ tiketi",
-  "wallet_activateYourGroupWalletFirst": "Buru ụzọ gbanye wallet otu gị — ọ na-atọ ego tiketi.",
+  "wallet_activateYourGroupWalletFirst": "Buru ụzọ hazie ịkwụ ụgwọ otu gị — ọ na-ekpebi ego tiketi.",
   "wallet_giveTheTicketATitle": "Nye tiketi ahụ aha",
   "wallet_enterAPriceGreaterThan": "Tinye ọnụ ahịa karịrị efu",
   "wallet_pickTheTournamentThisTicket": "Họrọ asọmpi tiketi a bụ maka ya",
@@ -12711,7 +12712,7 @@
   "wallet_event": "Mmemme",
   "wallet_tournament": "Asọmpi",
   "wallet_nextCycleOnSale": "Usoro na-esote · a na-ere ya",
-  "wallet_pausedNeedsGroupWallet": "Akwụsịtụla · ọ chọrọ wallet otu",
+  "wallet_pausedNeedsGroupWallet": "Akwụsịtụrụ · chọrọ ịkwụ ụgwọ otu",
   "wallet_endedCycle": "Usoro gwụrụ",
   "wallet_hidden": "Ezoro ezo",
   "wallet_tickets": "Tiketi",
@@ -12719,9 +12720,9 @@
   "wallet_active": "Na-arụ ọrụ",
   "wallet_sold3": "Erela",
   "wallet_newTicket": "Tiketi ọhụrụ",
-  "wallet_activateYourWalletToSell": "Gbanye wallet gị ka ị ree tiketi",
-  "wallet_goToWallet": "Gaa na wallet",
-  "wallet_ticketPricesUseYourWallets": "Ọnụ ahịa tiketi na-eji ego nkwụnye nke wallet gị, ya mere ị chọrọ wallet tupu ịmepụta tiketi.",
+  "wallet_activateYourWalletToSell": "Hazie ịkwụ ụgwọ iji ree tiketi",
+  "wallet_goToWallet": "Hazie ịkwụ ụgwọ",
+  "wallet_ticketPricesUseYourWallets": "Ọnụahịa tiketi na-eji ego ịkwụ ego otu gị, ya mere a ga-ahazi ịkwụ ụgwọ tupu ị mepụta tiketi.",
   "wallet_noTicketsYet": "Enwebeghị tiketi",
   "wallet_createAPaidTicketFor": "Mepụta tiketi a na-akwụ ụgwọ maka mmemme, ụgwọ otu, ma ọ bụ ihe otu ugboro dịka BBQ.",
   "wallet_createYourFirstTicket": "Mepụta tiketi mbụ gị",
@@ -12740,7 +12741,7 @@
   "wallet_uploadAFlier": "Bugo akwụkwọ mgbasa ozi",
   "wallet_shownToPlayers169": "A na-egosi ndị egwuregwu · 16:9 kacha mma",
   "wallet_price": "Ọnụ ahịa",
-  "wallet_ticketsAreSoldInYour": "A na-ere tiketi n’ego wallet gị ({walletCurrency}).",
+  "wallet_ticketsAreSoldInYour": "A na-ere tiketi n’ego otu gị ({walletCurrency}).",
   "@wallet_ticketsAreSoldInYour": {
     "placeholders": {
       "walletCurrency": {
@@ -13070,7 +13071,7 @@
   "wallet_theFreePlanHasNo": "Atụmatụ N’efu enweghị ịkwụ ụgwọ — ị nwere ike ịgbanwe gaa na ya n’oge ọ bụla.",
   "wallet_chooseABillingCycle": "Họrọ usoro ịkwụ ụgwọ",
   "wallet_secureCheckoutViaStripeCancel": "Ịkwụ ụgwọ echekwara nke ọma site na Stripe · kagbuo n’oge ọ bụla",
-  "wallet_upgradeYourPlanToEnable": "Kwalite atụmatụ gị ka ị gbanye wallet otu",
+  "wallet_upgradeYourPlanToEnable": "Kwalite atụmatụ gị iji gbanye ịkwụ ụgwọ otu",
   "wallet_enterABankAndAccount": "Buru ụzọ tinye ụlọ akụ na nọmba akaụntụ",
   "wallet_accountVerified": "Akwadola akaụntụ: {accountName}",
   "@wallet_accountVerified": {
@@ -13088,13 +13089,13 @@
   "wallet_selectABankAndEnter": "Họrọ ụlọ akụ ma tinye nọmba akaụntụ",
   "wallet_enterTheOrganizersFirstAnd": "Tinye aha mbụ na aha nna onye nhazi",
   "wallet_accountSavedFinishingSetupWith": "Echekwala akaụntụ — na-emecha nhazi n’aka onye na-ahazi ịkwụ ụgwọ…",
-  "wallet_walletActivated": "Agbanyela wallet! 🎉",
-  "wallet_couldNotActivateWallet": "Enweghị ike ịgbanye wallet",
+  "wallet_walletActivated": "Ahaziela ịkwụ ụgwọ! 🎉",
+  "wallet_couldNotActivateWallet": "Enweghị ike ịhazi ịkwụ ụgwọ",
   "wallet_addPayoutAccount": "Tinye akaụntụ nnata ego",
   "wallet_loadingCountries": "Na-ebuli obodo…",
   "wallet_noCountriesEnabledYet": "Agbanyebeghị obodo ọ bụla",
-  "wallet_noCountriesAreEnabledFor": "Agbanyebeghị obodo ọ bụla maka ịgbanye wallet. Onye nchịkwa ikpo okwu nwere ike ịgbanye obodo na console onye nwe ya.",
-  "wallet_whereThisGroupsMoneyIs": "Ebe a na-ewepụta ego otu a. Nkọwa ụlọ akụ na-aga ozugbo n’aka onye na-ahazi ịkwụ ụgwọ; ego a na-enweta na-akọkọta na wallet gị, ị na-ewepụtakwa ya ebe a.",
+  "wallet_noCountriesAreEnabledFor": "Ọ dịbeghị mba e mepere maka ịkwụ ụgwọ otu. Onye nchịkwa ikpo okwu nwere ike imepe mba na njikwa onye nwe ya.",
+  "wallet_whereThisGroupsMoneyIs": "Ebe a na-akwụ ego otu a. Nkọwa ụlọ akụ na-aga ozugbo n’aka onye na-ahụ maka ịkwụ ụgwọ.",
   "wallet_payoutDetails": "Nkọwa nnata ego",
   "wallet_country": "Obodo",
   "wallet_selectCountry": "Họrọ obodo",
@@ -13121,7 +13122,7 @@
   "wallet_stateRegion": "Steeti/Mpaghara",
   "wallet_postalCode": "Koodu nzipu ozi",
   "wallet_wePreFillTheseInto": "Anyị na-ebu ụzọ tinye ihe ndị a n’akaụntụ Stripe gị ka nzọụkwụ ndị na-esote dị mkpụmkpụ. Mgbe i zigachara ya, Stripe ga-eweghara ya n’akụkụ abụọ: nke mbụ bụ fọm ya (nabata usoro, tinye ụlọ akụ gị), wee nyocha njirimara — kaadị njirimara nwere foto na selfie ozugbo. Nnata ego na-agbanye naanị mgbe e mechara ha abụọ; ibe wallet gị na-egosi ebe ị ruru. Nnata ego na-aga ozugbo n’ụlọ akụ gị — sportpadi anaghị ejide ego gị.",
-  "wallet_activateWallet": "Gbanye wallet",
+  "wallet_activateWallet": "Hazie ịkwụ ụgwọ",
   "wallet_createAccountContinue": "Mepụta akaụntụ & gaa n’ihu",
   "wallet_onlyGroupAdminsCanReview": "Naanị ndị nchịkwa otu nwere ike inyocha mwepụta ego",
   "wallet_approvedProcessingThePayout": "Akwadola — a na-ahazi nnata ego ahụ.",
@@ -13182,7 +13183,7 @@
   "wallet_approved": "Akwadola",
   "wallet_rejected": "Ajụrụ",
   "wallet_by": "site n’aka",
-  "wallet_walletActivated2": "Agbanyela wallet 🎉",
+  "wallet_walletActivated2": "Ahaziela ịkwụ ụgwọ 🎉",
   "wallet_stripeStillNeedsTakingYou": "Stripe ka chọrọ {value} — na-akpọga gị ebe ahụ…",
   "@wallet_stripeStillNeedsTakingYou": {
     "placeholders": {
@@ -13208,8 +13209,8 @@
   "wallet_addAPrimaryCard": "Tinye kaadị isi",
   "wallet_planRenewalsAreTakenFrom": "A na-ebu ụzọ ewere ego mmeghari atụmatụ na wallet a — mana ọ bụrụ na ego dị na ya ezughị, anyị chọrọ kaadị a ga-adabere na ya. Ọ bụrụ na ọ dịghị, mmeghari dara ugboro ugboro ga-ebuda otu ahụ gaa n’ọkwa n’efu.",
   "wallet_loadingWallet": "Na-ebuli wallet…",
-  "wallet_theWalletIsAPaid": "Wallet bụ njirimara a na-akwụ ụgwọ",
-  "wallet_yourGroupsCurrentPlanDoesnt": "Atụmatụ otu gị ugbu a agụnyeghị wallet otu. Kwalite gaa na Basic ma ọ bụ Pro ka ị ree tiketi ma nara ụgwọ.",
+  "wallet_theWalletIsAPaid": "Ịkwụ ụgwọ otu bụ njirimara a na-akwụ ụgwọ maka ya",
+  "wallet_yourGroupsCurrentPlanDoesnt": "Atụmatụ otu gị ugbu a enweghị ịkwụ ụgwọ otu. Kwalite gaa na Basic ma ọ bụ Pro iji ree tiketi ma nakọta ụgwọ.",
   "wallet_seePlans": "Lee atụmatụ",
   "wallet_accountDetails": "Nkọwa akaụntụ",
   "wallet_identityCheck": "Nyocha njirimara",
@@ -13282,7 +13283,7 @@
   "wallet_checksAgainAutomatically": "Ọ na-elele ọzọ na-akpaghị aka",
   "wallet_orStartOverWithDifferent": "Ma ọ bụ malitegharịa site na nkọwa dị iche",
   "wallet_setUpPaymentCollection": "Hazie nnakọta ụgwọ",
-  "wallet_connectYourGroupsBankOnce": "Jikọọ ụlọ akụ otu gị otu ugboro. Ego tiketi na-akọkọta na wallet gị, ọ na-eto obere oge ka nkwụghachi ego nwee nchekwa, ị na-ewepụtakwa ya n’ụlọ akụ ahụ — SportPadi na-ewe ego ọrụ ya mgbe a na-akwụ ụgwọ (ọnụ ego atụmatụ gị gbakwunyere nhazi kaadị, a na-egosi ya n’ụgwọ ọ bụla).",
+  "wallet_connectYourGroupsBankOnce": "Jikọọ ụlọ akụ otu gị otu ugboro. A na-ejide ego tiketi obere oge ka e nwee ike ikpuchi nkwụghachi ego, mgbe ahụ a kwụọ ya n’ụlọ akụ ahụ — SportPadi na-ewere ụgwọ ọrụ ya mgbe a na-akwụ ụgwọ (ọnụego atụmatụ gị gbakwunyere ụgwọ kaadị, a na-egosi ya n’ịkwụ ụgwọ ọ bụla).",
   "wallet_connectBank": "Jikọọ ụlọ akụ",
   "wallet_testModeNoRealMoney": "Ọnọdụ nnwale — ọ dịghị ezigbo ego na-agagharị",
   "wallet_paymentsPaused": "Akwụsịtụla ịkwụ ụgwọ",
@@ -13691,7 +13692,7 @@
   "wallet_manageSubscription": "Jikwaa ndenye aha",
   "wallet_withApplePrices": "Na Apple, ọnụahịa",
   "wallet_prices": "Ọnụahịa",
-  "wallet_areSetAndBilledBy": "{value} bụ Apple na-etọ ma na-ana ụgwọ ha n’ego mba App Store gị — ọ bụghị ego obere akpa ego otu. Atụmatụ na-emeghari onwe ha ruo mgbe a kagburu ha. Ị nwere ike ịkagbu mgbe ọ bụla na ntọala ndenye aha Apple gị; ịkagbu na-akwụsị mmeghari nke na-esote, atụmatụ ahụ ga-aga ruo ngwụcha oge ị kwụrụ ụgwọ ya.",
+  "wallet_areSetAndBilledBy": "{value} bụ Apple na-etọ ma na-ana ụgwọ ha n’ego mba App Store gị — ọ bụghị ego otu. Atụmatụ na-emeghari onwe ha ruo mgbe a kagburu ha. Ị nwere ike ịkagbu mgbe ọ bụla na ntọala ndenye aha Apple gị; ịkagbu na-akwụsị mmeghari nke na-esote, atụmatụ ahụ ga-aga ruo ngwụcha oge ị kwụrụ ụgwọ ya.",
   "@wallet_areSetAndBilledBy": {
     "placeholders": {
       "value": {
@@ -13942,8 +13943,8 @@
   "wallet_everythingIsSubmittedTheProvider": "E zigala ihe niile — onye na-enye ọrụ na-enyocha ya ugbu a.",
   "wallet_theProviderDeclinedThisAccount": "Onye na-enye ọrụ jụrụ akaụntụ a. Kpọtụrụ ndị nkwado.",
   "wallet_withdrawalRequestedEveryGroupAdmin2": "Arịọla iwepụta ego — a gwala onye nchịkwa otu ọ bụla. A kpọchiri ego ahụ ruo mgbe a kwadoro ma ọ bụ jụ ya.",
-  "wallet_theWalletIsntEnabledFor": "Agbanyeghị obere akpa ego maka otu a",
-  "wallet_ticketSalesAGroupBalance": "Agbanyebeghị ịre tiketi, ego otu na iwepụta ego n’ụlọ akụ gị maka otu a.",
+  "wallet_theWalletIsntEnabledFor": "Agbanyeghị ịkwụ ụgwọ maka otu a",
+  "wallet_ticketSalesAGroupBalance": "Agbanyebeghị ire tiketi na ịkwụ ego n’ụlọ akụ gị maka otu a.",
   "wallet_connectBankOpensBrowser": "Jikọọ ụlọ akụ (na-emepe ihe nchọgharị)",
   "wallet_bankDetailsAreEnteredOn": "A na-etinye nkọwa ụlọ akụ na fọm web echekwara nke ọma. Laghachi ebe a mgbe ị mechara.",
   "wallet_testModeNoRealMoney2": "🧪 Ọnọdụ nnwale — ezigbo ego anaghị agagharị",
@@ -14349,7 +14350,7 @@
   "wallet_theGroupPaysTheFeesQ": "Otu ga-akwụ ego ọrụ?",
   "wallet_feesAreAddedOnTopOfYourPrice": "A na-agbakwunye ego ọrụ n’elu ọnụahịa gị n’oge ịkwụ ụgwọ. Ị na-anata ọnụahịa zuru oke.",
   "wallet_buyersSeeAndPayExactly": "Ndị zụrụ na-ahụ ma na-akwụ kpọmkwem ọnụahịa gị. Ego ọrụ na-esi n’ihe ị na-anata.",
-  "wallet_yourWalletComesFromA": "— obere akpa ego gị sitere na koodu promo, ego ọrụ na-eso atụmatụ {name} gị, ọ bụghị koodu ahụ",
+  "wallet_yourWalletComesFromA": "— ịkwụ ụgwọ otu gị si na koodu promo, ụgwọ ọrụ na-esokwa atụmatụ {name} gị, ọ bụghị koodu ahụ",
   "@wallet_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -14676,6 +14677,677 @@
       }
     }
   },
+  "wallet_heldByDispute": "Esemokwu jidere ya",
+  "wallet_heldByDisputeTip": "Onye zụrụ ihe gbaghara otu ịkwụ ụgwọ n’ụlọ akụ ya. A na-ejide ego a ruo mgbe e doziri esemokwu ahụ.",
+  "wallet_payoutsPausedUntil": "Akwụsịtụla izipụ ego ruo {date} n’ihi na a gbanwere akaụntụ nnata ego.",
+  "@wallet_payoutsPausedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_withdrawalWithSportpadi": "{amount} na-eche nyocha SportPadi.",
+  "@wallet_withdrawalWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutsAreAutomatic": "SportPadi na-ezipụ ego otu a n’onwe ya.",
+  "wallet_bankChangePending": "{name} rịọrọ ka a gbanwee akaụntụ nnata ego gaa na {bank} nke na-ejedebe na {last4}. Ọ ga-arụ ọrụ naanị ma onye nchịkwa ọzọ kwenye ya tupu {date}.",
+  "@wallet_bankChangePending": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeConfirm": "Kwenye",
+  "wallet_bankChangeReject": "Jụ",
+  "wallet_bankChangePendingMine": "Mgbanwe akaụntụ nnata ego gị na-eche ka onye nchịkwa ọzọ kwenye ya. Ruo mgbe ahụ, izipụ ego ga-aga n’ihu na-aga n’akaụntụ dị ugbu a.",
+  "wallet_bankChangeApplied": "E kwenyela akaụntụ nnata ego ọhụrụ ahụ.",
+  "wallet_bankChangeWasRejected": "A jụrụ mgbanwe ahụ. Izipụ ego ga-aga n’ihu na-aga n’akaụntụ dị ugbu a.",
+  "wallet_payoutsUnavailable": "Izipụ ego adịghị maka obere oge — SportPadi na-ahazi nke a na onye na-ahụ maka ịkwụ ụgwọ. E wepụghị ihe ọ bụla.",
+  "wallet_frozenCanStillWithdraw": "Atụmatụ a anaghịzi agụnye ịkwụ ụgwọ, ya mere otu ahụ enweghị ike ire ihe — mana a ka nwere ike izipụ ego a hapụrụla.",
+  "wallet_bankChangeWarning": "Ịgbanwe akaụntụ nnata ego na-akagbu izipụ ego ọ bụla na-eche, a na-agwakwa onye nchịkwa ọ bụla.",
+  "wallet_bankChangeNeedsConfirm": "Echekwala ya. Onye nchịkwa ọzọ ga-ekwenye mgbanwe ahụ tupu ọ malite ọrụ.",
+  "wallet_bankChangePendingHolder": "{name} rịọrọ ka a gbanwee nkọwa onye nwe akaụntụ nnata ego {bank} nke na-ejedebe na {last4} — akaụntụ ụlọ akụ ahụ agaghị agbanwe. Ọ ga-arụ ọrụ naanị ma onye nchịkwa ọzọ kwenye ya tupu {date}.",
+  "@wallet_bankChangePendingHolder": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangePendingOther": "{name} rịọrọ ka a gbanwee akaụntụ nnata ego. Naanị onye nchịkwa bụbu onye nchịkwa mgbe a rịọrọ ya, ma bụrụ onye nchịkwa ma ọ dịkarịa ala ụbọchị 7, nwere ike ikwenye ya.",
+  "@wallet_bankChangePendingOther": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeAccount": "Akaụntụ: {bank} nke na-ejedebe na {last4}",
+  "@wallet_bankChangeAccount": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeWhatChanges": "Ihe na-agbanwe:",
+  "wallet_bankChangeChangedDestination": "Akaụntụ ụlọ akụ",
+  "wallet_bankChangeNameEntered": "Aha onye nchịkwa tinyere: {name}",
+  "@wallet_bankChangeNameEntered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBank": "Aha dị n’ụlọ akụ: {name}",
+  "@wallet_bankChangeNameAtBank": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBankUnknown": "Aha dị n’ụlọ akụ: adịghị",
+  "wallet_bankChangeNewEmail": "Email nkpọtụrụ ọhụrụ: {email}",
+  "@wallet_bankChangeNewEmail": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameMismatch": "Aha dị n’ụlọ akụ adabaghị n’aha e tinyere. Lelee na akaụntụ a bụ nke otu ahụ tupu e kwenye ya.",
+  "wallet_withdrawalNameMismatch": "Aha dị n’ụlọ akụ adabaghị n’aha e tinyere maka akaụntụ a. Lelee na ọ bụ nke otu ahụ.",
+  "wallet_waitingForSportpadiReview": "Na-eche nyocha SportPadi",
+  "wallet_waitingForSportpadiReviewLine": "SportPadi na-enyocha izipụ ego a tupu e zipụ ya. A na-edebe {value} n’akụkụ ka ọ dị ugbu a.",
+  "@wallet_waitingForSportpadiReviewLine": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_notApprovedBySportpadi": "SportPadi akwadoghị ya{note}",
+  "@wallet_notApprovedBySportpadi": {
+    "placeholders": {
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_cancelledBankChanged": "A kagburu ya — akaụntụ nnata ego gbanwere",
+  "wallet_cancelledNotProcessed": "A kagburu ya — enweghị ike ịhazi ya. E wepụghị ihe ọ bụla.",
+  "wallet_approvedWaitingForSportpadi": "Akwadola ya — na-eche nyocha SportPadi",
+  "wallet_payoutBeingChecked": "A na-enyocha izigara ụlọ akụ ego ahụ na onye na-ahụ maka ịkwụ ụgwọ.",
+  "wallet_refundRequested": "A rịọla nkwụghachi ego",
+  "wallet_refundRequestedLine": "A rịọla nkwụghachi {amount}. Ọ na-erutekarị n’ime ụbọchị ọrụ iri.",
+  "@wallet_refundRequestedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundSent": "E zipụla nkwụghachi ego",
+  "wallet_refundSentLine": "E zighachila {amount} n’ụzọ ịkwụ ụgwọ mbụ.",
+  "@wallet_refundSentLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundFailed": "Nkwụghachi ego adaghị",
+  "wallet_refundFailedLine": "Nkwụghachi {amount} agaghị. A gwala onye nhazi, o nwekwara ike ịnwa ọzọ.",
+  "@wallet_refundFailedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundsHeading": "Nkwụghachi ego",
+  "wallet_paymentRefundedNoTicket": "E nyeghị tiketi maka ịkwụ ụgwọ a — a na-akwụghachi ya n’ụzọ ịkwụ ụgwọ mbụ gị.",
+  "wallet_purchaseCancelledNoTicket": "A kagburu ịzụ ahịa a, ya mere e nyeghị tiketi. Ọ bụrụ na e wepụrụ gị ego, SportPadi ga-akpọtụrụ gị maka okwu a.",
+  "wallet_paymentConfirmedNotIssued": "E kwenyela ịkwụ ụgwọ. {notIssued, plural, other{Ọnụ ọgụgụ tiketi e nweghị ike inye: {notIssued}. SportPadi na-akwụghachi ego a kwụrụ, ma ọ bụ ga-akpọtụrụ gị maka okwu a.}}",
+  "@wallet_paymentConfirmedNotIssued": {
+    "placeholders": {
+      "notIssued": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_waitingForSportpadiCount": "{withSportpadi, plural, other{{withSportpadi} na-eche nyocha SportPadi}}",
+  "@wallet_waitingForSportpadiCount": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_withSportpadiShort": "{withSportpadi, plural, other{{withSportpadi} nọ n’aka SportPadi}}",
+  "@wallet_withSportpadiShort": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_ofWhichWithSportpadi": "N’ime ego ahụ, {amount} na-eche nyocha SportPadi.",
+  "@wallet_ofWhichWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_walletEarnings": "Ego Enwetara",
+  "wallet_loadingWalletEarnings": "A na-ebudata ego enwetara…",
+  "wallet_onlyGroupAdminsCanManage3Earnings": "Ọ bụ naanị ndị nchịkwa otu nwere ike ịhụ ego otu ahụ nwetara",
+  "wallet_availableToWithdrawEarnings": "Ihe a ji gị — n’ịkwụ ego gị na-esote",
+  "wallet_availableToWithdraw2Earnings": "IHE A JI GỊ — N’ỊKWỤ EGO GỊ NA-ESOTE",
+  "wallet_tipAvailableToWithdrawEarnings": "{count, plural, =0{Ego tiketi nke oge nchere ya gwụchara. SportPadi na-ezipụ ya n’ụlọ akụ gị n’ịkwụ ego gị na-esote.} other{Ego tiketi nke nchere ụbọchị {count} ya gwụchara. SportPadi na-ezipụ ya n’ụlọ akụ gị n’ịkwụ ego gị na-esote.}}",
+  "@wallet_tipAvailableToWithdrawEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_maturingEarnings": "Na-abịa",
+  "wallet_maturingDHoldEarnings": "Na-abịa (nchere ụbọchị {maturationDays})",
+  "@wallet_maturingDHoldEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_maturingDaysEarnings": "Na-abịa (ụbọchị {maturationDays})",
+  "@wallet_maturingDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_recentRevenueMaturesOverDaysEarnings": "Ego ọhụrụ batara na-anọ n’ụzọ ụbọchị {maturationDays} ka e nwee ike ikpuchi nkwụghachi ego, mgbe ahụ a ga-eji gị ya n’ịkwụ ego gị na-esote.",
+  "@wallet_recentRevenueMaturesOverDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipMaturingEarnings": "{count, plural, =0{Ego tiketi ọhụrụ ka nọ n’oge nchere. A na-ejide ya ka e nwee ike ikpuchi nkwụghachi ego, mgbe ahụ a ga-eji gị ya n’ịkwụ ego gị na-esote.} other{Ego tiketi ọhụrụ ka nọ na nchere ụbọchị {count}. A na-ejide ya ka e nwee ike ikpuchi nkwụghachi ego, mgbe ahụ a ga-eji gị ya n’ịkwụ ego gị na-esote.}}",
+  "@wallet_tipMaturingEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_settledToBankEarnings": "Akwụọla",
+  "wallet_settledToYourBankEarnings": "Akwụọla n’ụlọ akụ gị",
+  "wallet_tipSettledToBankEarnings": "Ihe niile SportPadi akwụọla n’ụlọ akụ gị.",
+  "wallet_withdrawalsEarnings": "Ịkwụ ego",
+  "wallet_withdrawalRequestsEarnings": "Ịkwụ ego",
+  "wallet_loadingWithdrawalsEarnings": "A na-ebudata ịkwụ ego…",
+  "wallet_noWithdrawalsYetEarnings": "Enweghị ịkwụ ego ọ bụla ugbu a",
+  "wallet_noWithdrawalsYet2Earnings": "Enweghị ịkwụ ego ọ bụla ugbu a.",
+  "wallet_onlyGroupAdminsCanReviewEarnings": "Ọ bụ naanị ndị nchịkwa otu nwere ike ịhụ ịkwụ ego",
+  "wallet_requestsToPayTheWalletEarnings": "Ịkwụ ego SportPadi n’ụlọ akụ gị na-apụta ebe a, ya na ihe nke ọ bụla kwụrụ maka ya.",
+  "wallet_whoRequestedWhoApprovedOrEarnings": "Ihe ịkwụ ego ọ bụla kwụrụ maka ya, ụgwọ ọrụ e belatara, na mgbe o ruru ụlọ akụ.",
+  "wallet_everyRequestWillShowUpEarnings": "Ịkwụ ego ọ bụla ga-apụta ebe a na ihe o kwụrụ maka ya na mgbe o ruru ụlọ akụ.",
+  "wallet_tipWithdrawalRequestsEarnings": "Ndekọ ịkwụ ego. SportPadi na-akwụ ihe a ji n’ụbọchị ịkwụ ego ọ bụla; ịkwụ ego ọ bụla na-edekọ ihe o kwụrụ maka ya, ụgwọ mbufe e belatara, na mgbe ụlọ akụ natara ya.",
+  "wallet_tipActivityEarnings": "Mmegharị ọ bụla n’ego ị nwetara: ego tiketi batara, nkwụghachi ego, ụgwọ ọrụ na ịkwụ ego — akwụkwọ ndekọ zuru oke.",
+  "wallet_tipSettlementAccountEarnings": "Akaụntụ ụlọ akụ SportPadi na-akwụ ịkwụ ego gị na ya. Ọ bụ naanị otu maka otu ọ bụla; ịgbanwe ya na-emegharị nyocha {provider} ma kwụsịtụ ịkwụ ego opekata mpe awa 72.",
+  "@wallet_tipSettlementAccountEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipTestModeEarnings": "E jikọrọ otu a n’ọnọdụ nnwale {provider} — ịkwụ ụgwọ na ịkwụ ego bụ ihe eserese, ọ dịghịkwa ezigbo ego na-aga.",
+  "@wallet_tipTestModeEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_connectAPayoutEnabledBankEarnings": "Tinye nkọwa ụlọ akụ gị ka a kwụọ gị ụgwọ.",
+  "wallet_ticketRevenueCollectsInYourEarnings": "Ego tiketi na-agụnye n’ego ị nwetara na ọnụahịa zuru oke i debere — ndị zụrụ na-akwụ ụgwọ ọrụ n’elu ya, ụgwọ iji kaadị na-esi n’ụgwọ ọrụ ndị ahụ, ọ dịghị mgbe ọ na-esi n’ihe ị nwetara. SportPadi na-akwụ ya n’ụlọ akụ gị n’ụbọchị ịkwụ ego.",
+  "wallet_ticketRevenueCollectsInYour2Earnings": "Ego tiketi na-agụnye n’ego ị nwetara na ọnụahịa zuru oke i debere — ndị zụrụ na-akwụ ụgwọ ọrụ n’elu ya, ụgwọ iji kaadị na-esi n’ụgwọ ọrụ ndị ahụ, ọ dịghị mgbe ọ na-esi n’ihe ị nwetara.{value}",
+  "@wallet_ticketRevenueCollectsInYour2Earnings": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_yourGroupsPlanHasEndedEarnings": "Atụmatụ otu gị agwụla, ya mere ọ nọ n’atụmatụ efu, akwụsịtụkwala ịkwụ ụgwọ tiketi ọhụrụ na ntaramahụhụ. A ka na-akwụ ihe ị nwetalarị n’ụlọ akụ gị, ndekọ gị dịkwa nchebe — maliteghachi atụmatụ ka ị malite ịnakọta ego ọzọ.",
+  "wallet_newPaymentsAndWithdrawalsAreEarnings": "Akwụsịtụla ịkwụ ụgwọ ọhụrụ na ịkwụ ego maka otu a. Ihe niile a kwụrụla dị n’ụlọ akụ gị, ndekọ gị dịkwa nchebe. Dọda ala ka ị megharịa — ọ bụrụ na ọ ka kwụsịtụrụ, kpọtụrụ nkwado.",
+  "wallet_liveSalesAndWithdrawalsAreEarnings": "Na-arụ ọrụ — ọre na ịkwụ ego na-aga.",
+  "wallet_pausedRecordsStayVisibleSalesEarnings": "Akwụsịtụrụ — ndekọ ka na-apụta; ọre na ịkwụ ego akwụsịtụla.",
+  "wallet_planRenewalsAreTakenFromEarnings": "A na-ebu ụzọ were ihe otu ahụ nwetara kwụọ ụgwọ mmeghari atụmatụ — ma ọ bụrụ na ọ ezughị otu ụbọchị, anyị chọrọ kaadị ka ọ bụrụ ndabere. Na-enweghị ya, mmeghari dara ugboro ugboro ga-ebutu otu ahụ n’ọkwa efu.",
+  "wallet_walletDebitedEarnings": "Akwadola ịkwụ ego",
+  "wallet_earningsNextPayout": "Ịkwụ ego na-esote: {date} · {amount}",
+  "@wallet_earningsNextPayout": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsInReview": "Na-eche nyocha SportPadi",
+  "wallet_earningsDelayed": "O gbuola oge — SportPadi na-ahazi ya",
+  "wallet_earningsOnHold": "Akwụsịtụrụ: {reason}",
+  "@wallet_earningsOnHold": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsOnHoldBySportPadi": "SportPadi akwụsịtụla ịkwụ ego otu a.",
+  "wallet_earningsBankProblem": "Anyị enweghị ike ịkwụ ego n’akaụntụ ụlọ akụ gị",
+  "wallet_earningsDetailsAreRight": "Nkọwa ndị a ziri ezi",
+  "wallet_earningsCarried": "A ji gị {amount} — a na-ezipụ ya ozugbo o ruru {minimum}, ma ọ bụ mgbe ụbọchị 30 gachara na-enweghị ihe ọhụrụ",
+  "@wallet_earningsCarried": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRefundsSinceLastPayout": "Nkwụghachi ego kemgbe ịkwụ ego gị ikpeazụ: {amount}",
+  "@wallet_earningsRefundsSinceLastPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRunPaused": "Ịkwụ ego akpaghị aka akwụsịtụla",
+  "wallet_earningsNextPayoutNothingDue": "Ịkwụ ego na-esote: {date} · ọ dịbeghị ihe a ji gị",
+  "@wallet_earningsNextPayoutNothingDue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsAutomaticNote": "SportPadi na-akwụ ihe a ji gị n’ụlọ akụ gị n’ụbọchị ịkwụ ego ọ bụla — ọ dịghị ihe ị ga-arịọ.",
+  "wallet_earningsInDebt": "Nkwụghachi ego na ụgwọ ọrụ karịrị ihe ị nwetara, ya mere ọ dịbeghị ihe a ji gị. Ọre ọhụrụ ga-ebu ụzọ kpuchie ọdịiche ahụ.",
+  "wallet_earningsOpenPayoutRef": "Ịkwụ ego {reference}",
+  "@wallet_earningsOpenPayoutRef": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsBankProblemHelp": "Ụlọ akụ weghachiri ịkwụ ego ikpeazụ. Ọ bụrụ na akaụntụ nnata ego dị n’okpuru ziri ezi, kwado ya, SportPadi ga-elele ịkwụ ego ahụ tupu e zigharịa ya. Ọ bụrụ na ọ ezighi ezi, dochie akaụntụ ahụ.",
+  "wallet_earningsConfirmTitle": "Nkọwa akaụntụ nnata ego ọ ziri ezi?",
+  "wallet_earningsConfirmBody": "Kwado naanị ma ọ bụrụ na akaụntụ {bank} nke na-ejedebe na {last4} bụ nke otu ahụ, aha dị n’ụlọ akụ ziri ezi. SportPadi na-elele ịkwụ ego ahụ tupu e zigharịa ya.",
+  "@wallet_earningsConfirmBody": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsConfirmDone": "Daalụ — SportPadi ga-elele ịkwụ ego ahụ tupu e zigharịa ya.",
+  "wallet_earningsConfirmNothing": "Enweghị nsogbu ụlọ akụ ọ bụla a ga-akwado — ibe a na-egosi ugbu a ọnọdụ ihe dị.",
+  "wallet_payoutOutcomePaid": "Akwụọla",
+  "wallet_payoutOutcomeSending": "A na-ezipụ ya",
+  "wallet_payoutOutcomeConfirming": "A na-akwado ya na ụlọ akụ",
+  "wallet_payoutOutcomeFailed": "Ọ dara n’ụlọ akụ",
+  "wallet_payoutOutcomePartlyFailed": "Otu akụkụ dara n’ụlọ akụ",
+  "wallet_payoutOutcomeCancelled": "A kagburu ya",
+  "wallet_payoutOutcomeWaiting": "Na-eche",
+  "wallet_payoutWaitFreeze": "Akwụsịtụrụ mgbe a gbanwere akaụntụ nnata ego",
+  "wallet_payoutWaitOwnerHold": "SportPadi kwụsịtụrụ ya",
+  "wallet_payoutWaitAccount": "Na-eche nkọwa ụlọ akụ gị",
+  "wallet_payoutWaitNone": "A na-akwado ya maka izipụ",
+  "wallet_payoutCancelBankChange": "A kagburu ya n’ihi na a gbanwere akaụntụ nnata ego. A ka ji gị ego ahụ.",
+  "wallet_payoutCancelNothingDue": "A kagburu ya — ọ dịghị ihe a ji gị mgbe oge izipụ ruru.",
+  "wallet_payoutCancelBelowMinimum": "E zipụghị ya — ihe a ji gị erughị ịkwụ ego kacha nta. A ka ji gị ego ahụ.",
+  "wallet_payoutCancelOwnerRejected": "SportPadi akwadoghị ya. Akwụsịtụla ịkwụ ego — ibe Ego Enwetara kọwara ihe kpatara ya.",
+  "wallet_payoutCancelPilotUndone": "A kagburu ya — SportPadi akwụsịla ịkwụ otu a ego n’onwe ya. A ka ji gị ego ahụ.",
+  "wallet_payoutAmountLine": "Ego {amount} · ụgwọ ọrụ {fee} · n’ụlọ akụ gị {net}",
+  "@wallet_payoutAmountLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "fee": {
+        "type": "Object"
+      },
+      "net": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountOnly": "Ego {amount} — a na-ama ụgwọ ọrụ na ihe ga-eru ụlọ akụ gị ozugbo e zipụrụ ya",
+  "@wallet_payoutAmountOnly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountNotYet": "A na-akwado ego ahụ mgbe e zipụrụ ịkwụ ego ahụ",
+  "wallet_payoutTo": "Na {bank} nke na-ejedebe na {last4}",
+  "@wallet_payoutTo": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutWhen": "{date}, {time} oge Lagos",
+  "@wallet_appPayoutWhen": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutPreparedAt": "Akwadoro {date}, {time}",
+  "@wallet_appPayoutPreparedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutSentAt": "E nyefere ụlọ akụ {date}, {time}",
+  "@wallet_appPayoutSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appCouldNotLoadThisPage": "Enweghị ike ibudata ibe a.",
+  "wallet_appCouldNotLoadPayouts": "Enweghị ike ibudata ịkwụ ego.",
+  "wallet_payoutTransferCount": "{count, plural, =0{Enweghị mbufe} other{Mbufe {count}}}",
+  "@wallet_payoutTransferCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_payoutStatementOpen": "Ihe o kwụrụ maka ya",
+  "wallet_payoutStatementTitle": "Ịkwụ ego {reference}",
+  "@wallet_payoutStatementTitle": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutStatementEmpty": "Enweghị ahịrị e dekọrọ maka ịkwụ ego a ugbu a.",
+  "wallet_payoutItemBroughtForward": "Ego e bufere",
+  "wallet_payoutItemSale": "Ọre",
+  "wallet_payoutItemRefund": "Nkwụghachi ego",
+  "wallet_payoutItemReturned": "Ụlọ akụ weghachiri ya",
+  "wallet_payoutItemOther": "Ọzọ",
+  "wallet_payoutItemDisputeHeld": "E jidere ya n’ihi esemokwu",
+  "wallet_payoutItemTransferFee": "Ụgwọ mbufe",
+  "wallet_payoutItemSetOff": "Mkpụkọ ụgwọ",
+  "wallet_payoutItemRetention": "Ego e jidere",
+  "wallet_payoutItemTax": "Ụtụ isi",
+  "wallet_payoutTotalAmount": "Ego ịkwụ ego",
+  "wallet_payoutTotalFee": "Ụgwọ mbufe",
+  "wallet_payoutTotalNet": "N’ụlọ akụ gị",
+  "wallet_payoutTransfersHeading": "Mbufe",
+  "wallet_payoutsShowOlder": "Gosi ịkwụ ego ochie",
+  "wallet_payoutCouldNotLoad": "Enweghị ike ibudata ịkwụ ego a. Nwaa ọzọ.",
+  "wallet_ticketSupportLine": "Ị nwere ajụjụ gbasara ịkwụ ụgwọ a, ka ị chọrọ nkwụghachi ego? Kpọtụrụ SportPadi na {email}.",
+  "@wallet_ticketSupportLine": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundButton": "Rịọ nkwụghachi ego",
+  "wallet_askRefundTitle": "Rịọ SportPadi nkwụghachi ego",
+  "wallet_askRefundIntro": "SportPadi rere tiketi a, ya mere SportPadi na-ekpebi nkwụghachi ego. Onye nhazi nwere ike ibu ụzọ tinye okwu.",
+  "wallet_askRefundClock": "SportPadi na-aza tupu ụbọchị ọrụ nke atọ (Mọnde ruo Fraịde) agwụ mgbe ụbọchị ị rịọrọ gachara.",
+  "wallet_askRefundReasonLabel": "Gịnị mere ị na-arịọ nkwụghachi ego?",
+  "wallet_askRefundReasonTooShort": "Dee opekata mpe mkpụrụedemede 10.",
+  "wallet_askRefundPrivacy": "Onye nhazi ga-ahụ aha gị na ihe kpatara gị. Etinyela nkọwa ụlọ akụ ma ọ bụ nọmba ekwentị — nkwụghachi ego na-alaghachi mgbe niile n’kaadị ma ọ bụ akaụntụ i ji kwụọ ụgwọ.",
+  "wallet_askRefundSend": "Zipu arịrịọ",
+  "wallet_askRefundSent": "E zigala arịrịọ gị. SportPadi ga-aza tupu {due} agwụ.",
+  "@wallet_askRefundSent": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundHeading": "Arịrịọ nkwụghachi ego",
+  "wallet_askRefundStatusOpen": "SportPadi ga-aza tupu {due} agwụ.",
+  "@wallet_askRefundStatusOpen": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusOpenShort": "A rịọrọ nkwụghachi · azịza tupu {due} agwụ",
+  "@wallet_askRefundStatusOpenShort": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusRefunded": "SportPadi kwetara ịkwụghachi {amount}.",
+  "@wallet_askRefundStatusRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusPartly": "SportPadi kwetara ịkwụghachi otu akụkụ nke ịkwụ ụgwọ a: {amount}.",
+  "@wallet_askRefundStatusPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusDeclined": "SportPadi kpebiri ịghara ịkwụghachi ego ịkwụ ụgwọ a.",
+  "wallet_askRefundStatusWithdrawn": "Ị kagburu arịrịọ nkwụghachi ego gị.",
+  "wallet_askRefundStatusClosed": "E kwụghachiri ego ịkwụ ụgwọ a n’ụzọ ọzọ, ya mere e mechiri arịrịọ ahụ.",
+  "wallet_askRefundDecidedShort": "E kpebiela arịrịọ nkwụghachi ego",
+  "wallet_askRefundMessage": "Ozi SportPadi: {message}",
+  "@wallet_askRefundMessage": {
+    "placeholders": {
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundYourReason": "Ihe kpatara gị: {reason}",
+  "@wallet_askRefundYourReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundCancel": "Kagbuo arịrịọ m",
+  "wallet_askRefundCancelConfirm": "Ị chọrọ ịkagbu arịrịọ nkwụghachi ego gị? SportPadi ga-akwụsị ilele ya.",
+  "wallet_askRefundCancelled": "A kagburu arịrịọ nkwụghachi ego gị.",
+  "wallet_askRefundKeep": "Hapụ ya",
+  "wallet_refundRequestsTitle": "Arịrịọ nkwụghachi ego",
+  "wallet_refundRequestsIntro": "Ndị zụrụ tiketi gị nwere ike ịrịọ SportPadi nkwụghachi ego. SportPadi na-ekpebi; ị nwere ike ibu ụzọ tinye okwu maka SportPadi.",
+  "wallet_refundRequestsOpenTab": "Meghere emeghe",
+  "wallet_refundRequestsDecidedTab": "Ndị e kpebiri (ụbọchị 30)",
+  "wallet_refundRequestsLoading": "A na-ebudata arịrịọ nkwụghachi ego…",
+  "wallet_refundRequestsEmptyOpen": "Enweghị arịrịọ nkwụghachi ego meghere emeghe.",
+  "wallet_refundRequestsEmptyDecided": "Ọ dịghị arịrịọ e kpebiri n’ụbọchị 30 gara aga.",
+  "wallet_refundRequestsOnlyAdmins": "Ọ bụ naanị ndị nchịkwa otu nwere ike ịhụ arịrịọ nkwụghachi ego.",
+  "wallet_refundRequestsLinkSub": "{count, plural, =0{Enweghị nke meghere emeghe} other{{count} meghere emeghe}}",
+  "@wallet_refundRequestsLinkSub": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_refundRequestsDue": "SportPadi ga-aza tupu {due} agwụ",
+  "@wallet_refundRequestsDue": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_refundRequestsBuyer": "Site n’aka {name}",
+  "@wallet_refundRequestsBuyer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsRefundable": "Enwere ike ịkwụghachi: {amount}",
+  "@wallet_refundRequestsRefundable": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsReason": "Ihe kpatara ya: “{reason}”",
+  "@wallet_refundRequestsReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsMaskedNote": "A na-ezo nọmba ekwentị na adreesị email dị n’ihe kpatara ya.",
+  "wallet_refundRequestsCommentLabel": "Okwu gị maka SportPadi",
+  "wallet_refundRequestsCommentHint": "SportPadi na-agụ nke a; onye zụrụ ihe anaghị agụ ya.",
+  "wallet_refundRequestsRecommendRefund": "Tụọ aro ka a kwụghachi",
+  "wallet_refundRequestsRecommendNoRefund": "Tụọ aro ka a ghara ịkwụghachi",
+  "wallet_refundRequestsRecommendNone": "Enweghị aro",
+  "wallet_refundRequestsSendComment": "Zipu okwu",
+  "wallet_refundRequestsCommentSent": "E zigara SportPadi okwu ahụ.",
+  "wallet_refundRequestsCommentOnFile": "Okwu otu gị: “{comment}”",
+  "@wallet_refundRequestsCommentOnFile": {
+    "placeholders": {
+      "comment": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionRefunded": "SportPadi kpebiri ịkwụghachi {amount}.",
+  "@wallet_refundRequestsDecisionRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionPartly": "SportPadi kpebiri ịkwụghachi otu akụkụ ya: {amount}.",
+  "@wallet_refundRequestsDecisionPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionDeclined": "SportPadi kpebiri ịghara ịkwụghachi ya.",
+  "wallet_refundRequestsDecisionWithdrawn": "Onye zụrụ ihe kagburu arịrịọ ahụ.",
+  "wallet_refundRequestsDecisionClosed": "E mechiri ya — e kwụghachiri ego ịkwụ ụgwọ ahụ n’ụzọ ọzọ.",
+  "wallet_refundRequestsDecidedOn": "E kpebiri ya {at}",
+  "@wallet_refundRequestsDecidedOn": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_payoutLineDate": "{at}",
+  "@wallet_payoutLineDate": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_earningsHeroDue": "Ihe a ji gị",
+  "wallet_earningsHeroCarried": "Ihe ị kpatara — a na-ezipụ ya ozugbo o ruru {minimum}",
+  "@wallet_earningsHeroCarried": {
+    "placeholders": {
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsHeroOnHold": "Akwụsịtụrụ",
   "game_gameCompleted": "Egwuregwu agwụla",
   "game_deleted": "Ehichapụla",
   "game_updated": "Emelitela",
@@ -17060,9 +17732,9 @@
   "manage_rulesWhatTeamsShouldKnow": "Iwu & ihe tiim kwesịrị ịma (ọ dịghị mkpa)",
   "manage_formatSquadSizeKitKick": "Ụdị, ọnụ ọgụgụ squad, uwe, mmalite, iwu nkwụghachi ego…",
   "manage_entryFee": "Ego ntinye",
-  "manage_optionalEachTeamPaysThis": "Ọ dịghị mkpa. Tiim ọ bụla na-akwụ nke a n’obere akpa ego otu gị mgbe ọ debanyere aha.",
-  "manage_optionalEachInvitedTeamPays": "Ọ dịghị mkpa. Tiim ọ bụla a kpọrọ òkù na-akwụ nke a n’obere akpa ego otu gị mgbe ha nabatara.",
-  "manage_optionalTheInvitedTeamPays": "Ọ dịghị mkpa. Tiim a kpọrọ òkù na-akwụ nke a n’obere akpa ego otu gị mgbe ha nabatara.",
+  "manage_optionalEachTeamPaysThis": "Nhọrọ. Tiim ọ bụla na-akwụ nke a nye otu gị mgbe ọ debanyere aha.",
+  "manage_optionalEachInvitedTeamPays": "Nhọrọ. Tiim ọ bụla a kpọrọ òkù na-akwụ nke a nye otu gị mgbe ha nabatara.",
+  "manage_optionalTheInvitedTeamPays": "Nhọrọ. Tiim a kpọrọ òkù na-akwụ nke a nye otu gị mgbe ha nabatara.",
   "manage_creating": "Na-emepụta…",
   "manage_team2": "Tiim",
   "manage_player": "Onye egwuregwu",
@@ -17107,8 +17779,8 @@
     }
   },
   "manage_fines": "Ntaramahụhụ",
-  "manage_finesNeedTheWalletFeature": "Ntaramahụhụ chọrọ obere akpa ego",
-  "manage_finesAreCollectedIntoThe": "A na-anakọta ntaramahụhụ n’obere akpa ego otu, ya mere ha na-abịa n’atụmatụ ndị gụnyere ya.",
+  "manage_finesNeedTheWalletFeature": "Ntaramahụhụ chọrọ njirimara ịkwụ ụgwọ otu",
+  "manage_finesAreCollectedIntoThe": "A na-anakọta ntaramahụhụ site n’ịkwụ ụgwọ otu gị, ya mere ha na-abịa na atụmatụ ndị nwere ya.",
   "manage_outstanding": "A kwụbeghị",
   "manage_nothingOwed": "Enweghị ụgwọ",
   "manage_unpaid": "A kwụbeghị",
@@ -17126,7 +17798,7 @@
   "manage_pickAtLeastOnePerson": "Họrọ opekata mpe otu onye a ga-enye ntaramahụhụ.",
   "manage_fineName": "Aha ntaramahụhụ",
   "manage_eGMissedMatchLate": "dịka Ọ bịaghị egwuregwu, Ọ bịara n’azụ",
-  "manage_amountWalletCurrency": "Ego (ego obere akpa ego)",
+  "manage_amountWalletCurrency": "Ego (ego otu)",
   "manage_whoToFine": "Onye a ga-enye ntaramahụhụ{value}",
   "@manage_whoToFine": {
     "placeholders": {
@@ -17156,9 +17828,9 @@
   "manage_hidden": "Ezoro ezo",
   "manage_sold": "Erela",
   "manage_newTicket": "Tiketi ọhụrụ",
-  "manage_activateYourWalletToSell": "Gbanye obere akpa ego gị ka ị ree tiketi",
-  "manage_ticketPricesUseYourWallets": "Ọnụahịa tiketi na-eji ego obere akpa ego gị, ya mere ị chọrọ obere akpa ego tupu ị mepụta tiketi.",
-  "manage_goToWallet": "Gaa n’obere akpa ego",
+  "manage_activateYourWalletToSell": "Hazie ịkwụ ụgwọ iji ree tiketi",
+  "manage_ticketPricesUseYourWallets": "Ọnụahịa tiketi na-eji ego ịkwụ ego otu gị, ya mere a ga-ahazi ịkwụ ụgwọ tupu ị mepụta tiketi.",
+  "manage_goToWallet": "Hazie ịkwụ ụgwọ",
   "manage_noTicketsYet": "Enwebeghị tiketi",
   "manage_createAPaidTicketFor": "Mepụta tiketi a na-akwụ ụgwọ maka mmemme, ụtụ, ma ọ bụ ihe otu ugboro dịka BBQ.",
   "manage_yourTickets": "Tiketi gị",
@@ -17371,7 +18043,7 @@
   "manage_whatsThisTicketFor": "Gịnị ka tiketi a bụ maka ya?",
   "manage_flierOptional": "Akwụkwọ mgbasa (ọ dịghị mkpa)",
   "manage_price": "Ọnụahịa",
-  "manage_ticketsAreSoldInYour": "A na-ere tiketi n’ego obere akpa ego gị ({currency}).",
+  "manage_ticketsAreSoldInYour": "A na-ere tiketi n’ego otu gị ({currency}).",
   "@manage_ticketsAreSoldInYour": {
     "placeholders": {
       "currency": {
@@ -17441,8 +18113,8 @@
   "manage_uploadAFlier": "Bulite akwụkwọ mgbasa",
   "manage_shownToPlayers169": "A na-egosi ndị egwuregwu · 16:9 kacha mma",
   "manage_thisPriceIsTooLow": "Ọnụahịa a dị ala nke ukwuu — ego ọrụ ga-ewe ihe karịrị ọkara ya. Bulie ọnụahịa.",
-  "manage_yourGroupPaysTheFees": "Otu gị na-akwụ ego ọrụ, ya mere ọ na-esi n’ihe ị na-anata. Gbanwee nke a n’Obere akpa ego.",
-  "manage_buyersPayTheFeesOn": "Ndị zụrụ na-akwụ ego ọrụ n’elu ọnụahịa gị. Tọọ onye na-akwụ n’Obere akpa ego.",
+  "manage_yourGroupPaysTheFees": "Otu gị na-akwụ ụgwọ ọrụ, ya mere a na-ebelata ya n’ihe ị na-anata. Gbanwee nke a na ntọala ụgwọ ọrụ otu ahụ.",
+  "manage_buyersPayTheFeesOn": "Ndị zụrụ na-akwụ ụgwọ ọrụ n’elu ọnụahịa gị. Họrọ onye ga-akwụ na ntọala ụgwọ ọrụ otu ahụ.",
   "manage_buyersPay": "Ndị zụrụ na-akwụ",
   "manage_youReceive": "· ị na-anata",
   "manage_invitationCancelled": "Akagbuola ọkpụkpọ òkù.",
@@ -17789,8 +18461,8 @@
   "league_goDown": "Na-arịda",
   "league_entryFeePerTeam": "Ego ntinye n’otu tiim",
   "league_free": "N’efu",
-  "league_activateYourGroupWalletTo": "Gbanye obere akpa ego otu gị ka ị nwee ike ịnara ego ntinye.",
-  "league_invitedTeamsPayItTo": "Tiim a kpọrọ òkù na-akwụ ya site na kaadị n’obere akpa ego otu gị iji nabata. Tiim sitere n’otu gị anaghị akwụ. Tiim ị wepụrụ tupu oge egwuregwu amalite ga-enweta ego ya azụ.",
+  "league_activateYourGroupWalletTo": "Hazie ịkwụ ụgwọ otu gị iji nara ego ndebanye aha.",
+  "league_invitedTeamsPayItTo": "Tiim a kpọrọ òkù na-akwụ ya site na kaadị nye otu gị iji nabata. Tiim sitere n’otu gị anaghị akwụ. Tiim ị wezugara tupu oge egwuregwu amalite ga-enweta ego ya azụ.",
   "league_mvpPoll": "Vootu MVP",
   "league_afterEachResultAVote": "Mgbe nsonaazụ ọ bụla gasịrị, a na-eme vootu maka MVP egwuregwu ahụ. Ọ na-enye aro gị ozi — ị ka na-ahọrọ ma bipụta.",
   "league_whoVotes": "Ndị na-atụ vootu",
@@ -17817,7 +18489,7 @@
     }
   },
   "league_inThisLeague": "Na liigi a",
-  "league_entryFeePerInvitedTeam": "Ego ntinye {value} n’otu tiim a kpọrọ òkù — a na-akwụ ya iji nabata, n’obere akpa ego otu gị.",
+  "league_entryFeePerInvitedTeam": "Ego ndebanye aha {value} maka tiim ọ bụla a kpọrọ òkù — a na-akwụ ya nye otu gị iji nabata.",
   "@league_entryFeePerInvitedTeam": {
     "placeholders": {
       "value": {
@@ -18832,9 +19504,9 @@
   "league_partner": "Onye mmekọ",
   "league_buySponsorSpots": "Zụta ọnọdụ nkwado",
   "league_oneSpotOneSponsorOn": "Otu ọnọdụ = otu onye nkwado n’oge egwuregwu liigi a (onye nkwado isi ma ọ bụ onye mmekọ). A na-akwụ SportPadi site na kaadị.",
-  "league_setUpYourGroupWallet": "Buru ụzọ hazie obere akpa ego otu gị — ọ na-etọ ego ị ga-eji kwụọ na otu ị ga-esi kwụọ.",
-  "league_setUpTheWallet": "Hazie obere akpa ego",
-  "league_sponsorSpotsArentOnSale": "A naghị ere ọnọdụ nkwado n’ego obere akpa ego gị ka ugbu a. Lelee ọzọ n’oge na-adịghị anya.",
+  "league_setUpYourGroupWallet": "Buru ụzọ hazie ịkwụ ụgwọ otu gị — ọ na-ekpebi ego ị ga-eji kwụọ na otu ị ga-esi kwụọ.",
+  "league_setUpTheWallet": "Hazie ịkwụ ụgwọ",
+  "league_sponsorSpotsArentOnSale": "A naghị ere ohere nkwado n’ego otu gị ugbu a. Lọghachi n’oge na-adịghị anya.",
   "league_thisSeasonAlreadyHasThe": "Oge egwuregwu a nweelarị ọnọdụ nkwado kachasị ọ nwere ike iwe ({max}).",
   "@league_thisSeasonAlreadyHasThe": {
     "placeholders": {
@@ -18892,8 +19564,8 @@
   "league_everyPublishedFixtureAlreadyHas": "Egwuregwu ọ bụla e bipụtara nweelarị tiketi",
   "league_matchTickets": "Tiketi egwuregwu",
   "league_sellTickets": "Ree tiketi",
-  "league_activateYourGroupWalletFirst": "Buru ụzọ gbanye obere akpa ego otu gị — ọ na-etọ ego a ga-eji ree tiketi.",
-  "league_openWallet": "Mepee obere akpa ego",
+  "league_activateYourGroupWalletFirst": "Buru ụzọ hazie ịkwụ ụgwọ otu gị — ọ na-ekpebi ego a na-eji ere tiketi.",
+  "league_openWallet": "Hazie ịkwụ ụgwọ",
   "league_eachFixtureGetsASpectator": "Egwuregwu ọ bụla na-enweta tiketi ndị nkiri mgbe e bipụtara ya — a na-ere ya na ibe egwuregwu, nyochaa ya n’ọnụ ụzọ. Ndị egwuregwu achọghị ya iji gwuo egwu.",
   "league_ticketName": "Aha tiketi",
   "league_price": "Ọnụahịa ({currency})",
@@ -19267,8 +19939,8 @@
   "league_leaguesPlayingNow": "Liigi — na-egwu ugbu a",
   "league_pastLeagueSeasons": "Oge egwuregwu liigi gara aga",
   "league_noNewPaymentYetIt": "Enwebeghị ụgwọ ọhụrụ — ọ nwere ike iwe otu nkeji.",
-  "league_setUpYourGroupWallet2": "Buru ụzọ hazie obere akpa ego otu gị — ọ na-etọ ego ị ga-eji na otu ị ga-esi kwụọ.",
-  "league_sponsorSpotsArentOnSale2": "A naghị ere ọnọdụ nkwado n’ego obere akpa ego gị ka ugbu a.",
+  "league_setUpYourGroupWallet2": "Buru ụzọ hazie ịkwụ ụgwọ otu gị — ọ na-ekpebi ego na otu ị ga-esi kwụọ.",
+  "league_sponsorSpotsArentOnSale2": "A naghị ere ohere nkwado n’ego otu gị ugbu a.",
   "league_showATitleSponsorPresented2": "Gosi onye nkwado isi (“site n’aka”) na ndị mmekọ n’oge egwuregwu a — na ibe liigi, widget websaịtị, foto tebụl na paasị liigi. Onye nkwado ọ bụla na-ewe ọnọdụ nkwado a zụrụ n’aka SportPadi. Iji malite, nabata Usoro Nkwado maka otu gị.",
   "league_theTitleSponsorShowsAs": "Onye nkwado isi na-apụta dịka “site n’aka” na ibe liigi, widget websaịtị, foto tebụl na paasị liigi. Ndị mmekọ na-apụta na ibe liigi.",
   "league_sportPadiHasSuspendedThisLeagues2": "SportPadi akwụsịtụla ndị nkwado liigi a: {suspended}. Ha agaghị apụta ruo mgbe e wepụrụ nkwụsịtụ ahụ — kpọtụrụ support@sportpadi.com ma ọ bụrụ na i chere na nke a bụ njehie.",

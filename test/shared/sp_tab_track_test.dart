@@ -6,7 +6,7 @@
 //
 // Widths are derived from the labels' measured size (the test font isn't the
 // app font), so each case sits just either side of "fits".
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:sportpadi_mobile/shared/widgets/sp_tab_track.dart';

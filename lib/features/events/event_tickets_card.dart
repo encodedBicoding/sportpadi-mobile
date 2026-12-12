@@ -1,5 +1,5 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -91,13 +91,14 @@ class _EventTicketsCardState extends ConsumerState<EventTicketsCard> {
       if (!mounted) return;
       final done = await runHostedCheckout(context, co.url);
       if (done && co.code.isNotEmpty) {
-        final status =
-            await ref.read(paymentsRepositoryProvider).verify(co.code);
+        final v = await ref.read(paymentsRepositoryProvider).verify(co.code);
+        final status = v.status;
         if (!mounted) return;
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-            content: Text(status == 'paid'
-                ? l10n.event_paymentConfirmedYouCanCheck
-                : l10n.event_paymentPullToRefreshIn(status))));
+            content: Text(v.note ??
+                (status == 'paid'
+                    ? l10n.event_paymentConfirmedYouCanCheck
+                    : l10n.event_paymentPullToRefreshIn(status)))));
       }
       ref.invalidate(eventTicketsProvider(widget.eventId));
     } catch (e) {

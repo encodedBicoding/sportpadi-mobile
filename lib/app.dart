@@ -1,8 +1,12 @@
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:flutter_localizations/flutter_localizations.dart';
+// Material and Cupertino delegates now come from material_ui / cupertino_ui;
+// flutter_localizations only supplies the widgets one.
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 
 import 'package:sportpadi_mobile/core/ads/admob.dart';
 import 'package:sportpadi_mobile/core/i18n/date_locale.dart' show applyDateLocale;

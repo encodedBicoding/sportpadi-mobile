@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:go_router/go_router.dart';
@@ -572,7 +572,8 @@ class _HeaderState extends ConsumerState<_Header> with WidgetsBindingObserver {
           // Admins tap the description to change it (web: Edit group).
           GestureDetector(
             behavior: HitTestBehavior.opaque,
-            onTap: canManage ? () => _editDescription(context, ref, desc) : null,
+            onTap:
+                canManage ? () => _editDescription(context, ref, desc) : null,
             child: Text(desc,
                 maxLines: 3,
                 overflow: TextOverflow.ellipsis,
@@ -667,7 +668,8 @@ class _HeaderState extends ConsumerState<_Header> with WidgetsBindingObserver {
                   ? Icons.arrow_back_ios_new_rounded
                   : Icons.home_outlined,
               iconSize: canPop ? 18 : 21,
-              tooltip: canPop ? context.l10n.group_back : context.l10n.group_home,
+              tooltip:
+                  canPop ? context.l10n.group_back : context.l10n.group_home,
               onTap: () =>
                   context.canPop() ? context.pop() : context.go('/home'),
             ),
@@ -769,7 +771,9 @@ class _HeaderState extends ConsumerState<_Header> with WidgetsBindingObserver {
           mainAxisSize: MainAxisSize.min,
           children: [
             SpSheetHeader(
-              title: current.isEmpty ? l10n.group_addADescription2 : l10n.group_editDescription,
+              title: current.isEmpty
+                  ? l10n.group_addADescription2
+                  : l10n.group_editDescription,
               subtitle: l10n.group_whatTheGroupIsAbout,
               icon: Icons.notes_rounded,
             ),
@@ -779,8 +783,7 @@ class _HeaderState extends ConsumerState<_Header> with WidgetsBindingObserver {
               minLines: 3,
               maxLines: 6,
               maxLength: 600,
-              decoration: InputDecoration(
-                  hintText: l10n.group_eGSunday7A),
+              decoration: InputDecoration(hintText: l10n.group_eGSunday7A),
             ),
             const SizedBox(height: 8),
             Row(children: [
@@ -812,11 +815,14 @@ class _HeaderState extends ConsumerState<_Header> with WidgetsBindingObserver {
       ref.invalidate(groupProvider(groupId));
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-            content: Text(saved.isEmpty ? l10n.group_descriptionRemoved : l10n.group_descriptionSaved)));
+            content: Text(saved.isEmpty
+                ? l10n.group_descriptionRemoved
+                : l10n.group_descriptionSaved)));
       }
     } catch (e) {
       if (context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('$e')));
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text('$e')));
       }
     }
   }
@@ -950,8 +956,8 @@ class _ManageMenu extends ConsumerWidget {
         // Android: the plan is bought on the web (Stripe). Opened in a
         // Custom Tab so the return trip lands back in the app.
         // Signed in already (one-tap hand-off), no second login.
-        signedInWebUriFor(ref, webPayPath(groupId, 'upgrade')).then(
-            (url) => launchUrl(url, mode: LaunchMode.inAppBrowserView));
+        signedInWebUriFor(ref, webPayPath(groupId, 'upgrade'))
+            .then((url) => launchUrl(url, mode: LaunchMode.inAppBrowserView));
         break;
       case 'promo':
         showPromoCodesSheet(context, groupId);
@@ -967,8 +973,12 @@ class _ManageMenu extends ConsumerWidget {
         if (isOwner) {
           showTransferOwnershipSheet(context, groupId);
         } else {
-          confirmLeaveGroup(context, ref, groupId,
-              ref.read(groupProvider(groupId)).valueOrNull?.name ?? 'this group');
+          confirmLeaveGroup(
+              context,
+              ref,
+              groupId,
+              ref.read(groupProvider(groupId)).valueOrNull?.name ??
+                  'this group');
         }
         break;
       case 'requests':
@@ -977,6 +987,12 @@ class _ManageMenu extends ConsumerWidget {
     }
   }
 }
+
+/// The server's Earnings answer for an admin's way into the group's money
+/// (payments 2A, D31: "Earnings" for a group SportPadi pays automatically,
+/// "Wallet" for everyone else) — the group overview's `wallet.wording` (2A
+/// step 6). Absent (a member, an older server) keeps today's "Wallet".
+bool _walletEarnings(GroupOverview? ov) => ov?.walletWording == 'earnings';
 
 /// The group's manage menu as a bottom sheet — same design as the profile
 /// menu: the group's crest and name, three quick actions, then grouped rows.
@@ -1007,7 +1023,8 @@ class _ManageMenuSheet extends ConsumerWidget {
         ref.watch(teamAllowanceProvider(groupId)).valueOrNull?.canBuild ?? true;
     final ios = IapRepository.supportedPlatform;
     // The Free plan's "Try Pro features for free" (Android; not once on).
-    final offer = ios ? null : ref.watch(freeOfferProvider(groupId)).valueOrNull;
+    final offer =
+        ios ? null : ref.watch(freeOfferProvider(groupId)).valueOrNull;
     final showOffer = offer != null && !offer.isOn;
 
     Widget quick(String value, IconData icon, String label) => Expanded(
@@ -1105,7 +1122,10 @@ class _ManageMenuSheet extends ConsumerWidget {
                               color: p.ink,
                               fontSize: 17,
                               fontWeight: FontWeight.w800)),
-                      Text(isOwner ? context.l10n.group_ownerManageThisGroup : context.l10n.group_adminManageThisGroup,
+                      Text(
+                          isOwner
+                              ? context.l10n.group_ownerManageThisGroup
+                              : context.l10n.group_adminManageThisGroup,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: p.muted, fontSize: 12.5)),
@@ -1120,11 +1140,18 @@ class _ManageMenuSheet extends ConsumerWidget {
               ]),
               const SizedBox(height: 18),
               Row(children: [
-                quick('wallet', Icons.account_balance_wallet_outlined, context.l10n.group_wallet),
+                quick(
+                    'wallet',
+                    Icons.account_balance_wallet_outlined,
+                    _walletEarnings(ov)
+                        ? context.l10n.group_walletEarnings
+                        : context.l10n.group_wallet),
                 const SizedBox(width: 8),
                 quick('fines', Icons.gavel_rounded, context.l10n.group_fines),
                 const SizedBox(width: 8),
-                quick(ios ? 'plan' : 'upgrade', Icons.workspace_premium_outlined,
+                quick(
+                    ios ? 'plan' : 'upgrade',
+                    Icons.workspace_premium_outlined,
                     ios ? context.l10n.group_plan : context.l10n.group_upgrade),
               ]),
               const SizedBox(height: 18),
@@ -1143,26 +1170,47 @@ class _ManageMenuSheet extends ConsumerWidget {
                       context.l10n.group_freeWhileSportPadiRunsThe,
                       p.accentTint,
                       p.greenText),
-                row('edit', Icons.edit_outlined, context.l10n.group_editGroup,
-                    context.l10n.group_nameLogoDescriptionAndSettings, p.surface2, p.ink),
-                row('link', Icons.link_rounded, context.l10n.share_shareMembershipLink,
-                    context.l10n.group_anyoneWithItCanJoin, p.accentTint, p.greenText),
+                row(
+                    'edit',
+                    Icons.edit_outlined,
+                    context.l10n.group_editGroup,
+                    context.l10n.group_nameLogoDescriptionAndSettings,
+                    p.surface2,
+                    p.ink),
+                row(
+                    'link',
+                    Icons.link_rounded,
+                    context.l10n.share_shareMembershipLink,
+                    context.l10n.group_anyoneWithItCanJoin,
+                    p.accentTint,
+                    p.greenText),
                 if (!ios)
-                  row('promo', Icons.confirmation_number_outlined,
-                      context.l10n.group_promoCodes, context.l10n.group_applyACodeToThis,
-                      p.orangeTint, p.orangeInk),
+                  row(
+                      'promo',
+                      Icons.confirmation_number_outlined,
+                      context.l10n.group_promoCodes,
+                      context.l10n.group_applyACodeToThis,
+                      p.orangeTint,
+                      p.orangeInk),
                 if (isOwner)
-                  row('requests', Icons.how_to_reg_outlined,
+                  row(
+                      'requests',
+                      Icons.how_to_reg_outlined,
                       context.l10n.group_membershipRequests,
                       pending > 0
                           ? '$pending waiting for you'
                           : context.l10n.group_peopleAskingToJoin,
-                      p.surface2, p.ink,
+                      p.surface2,
+                      p.ink,
                       badge: pending),
                 if (isOwner)
-                  row('transfer', Icons.swap_horiz_rounded,
-                      context.l10n.group_transferOwnership, context.l10n.group_handTheGroupToAnother,
-                      p.surface2, p.ink),
+                  row(
+                      'transfer',
+                      Icons.swap_horiz_rounded,
+                      context.l10n.group_transferOwnership,
+                      context.l10n.group_handTheGroupToAnother,
+                      p.surface2,
+                      p.ink),
               ]),
               const SizedBox(height: 16),
               Padding(
@@ -1171,8 +1219,12 @@ class _ManageMenuSheet extends ConsumerWidget {
               ),
               SpListCard(children: [
                 if (canTeams)
-                  row('team', Icons.shield_outlined, context.l10n.group_newTeam,
-                      context.l10n.group_buildATeamFromYour, p.accentTint,
+                  row(
+                      'team',
+                      Icons.shield_outlined,
+                      context.l10n.group_newTeam,
+                      context.l10n.group_buildATeamFromYour,
+                      p.accentTint,
                       p.greenText),
                 // Tournaments are a plan feature. On a tier without them the
                 // row is offered only where tapping it can lead somewhere —
@@ -1188,9 +1240,13 @@ class _ManageMenuSheet extends ConsumerWidget {
                           : context.l10n.group_notOnThisPlan,
                       p.orangeTint,
                       p.orangeInk),
-                row('invites', Icons.mail_outline_rounded,
-                    context.l10n.group_tournamentInvites, context.l10n.group_invitationsFromOtherGroups,
-                    p.surface2, p.ink),
+                row(
+                    'invites',
+                    Icons.mail_outline_rounded,
+                    context.l10n.group_tournamentInvites,
+                    context.l10n.group_invitationsFromOtherGroups,
+                    p.surface2,
+                    p.ink),
               ]),
               const SizedBox(height: 16),
               // The owner hands the group over before leaving.
@@ -1388,11 +1444,15 @@ class _TeamsTabState extends ConsumerState<_TeamsTab> {
         final sports = {for (final t in list) t.categoryId}.length;
         return Padding(
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 32),
-          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          child:
+              Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             if (list.isNotEmpty) ...[
               Text(
                   '${list.length} team${list.length == 1 ? '' : 's'} · $sports sport${sports == 1 ? '' : 's'}',
-                  style: TextStyle(color: p.muted, fontSize: 13, fontWeight: FontWeight.w600)),
+                  style: TextStyle(
+                      color: p.muted,
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600)),
               const SizedBox(height: 10),
             ],
             SportCardsGrid(
@@ -1422,8 +1482,11 @@ class _TournamentsTab extends ConsumerWidget {
     // Admins whose plan has neither tournaments nor leagues see a locked card
     // (its tap explains / offers the plan — _handleNewTournament).
     final ov = ref.watch(groupOverviewProvider(groupId)).valueOrNull;
-    final leaguesOn = ref.watch(leagueSetupProvider(groupId)).valueOrNull?.b('enabled') ?? false;
-    final locked = canManage && ov != null && !ov.canCreateTournaments && !leaguesOn;
+    final leaguesOn =
+        ref.watch(leagueSetupProvider(groupId)).valueOrNull?.b('enabled') ??
+            false;
+    final locked =
+        canManage && ov != null && !ov.canCreateTournaments && !leaguesOn;
     // Web shows pending invites inline on this tab; on mobile they live on
     // their own screen, so at least say how many are waiting.
     final pending = canManage
@@ -1442,7 +1505,9 @@ class _TournamentsTab extends ConsumerWidget {
         TournamentModeCards(
           groupId: groupId,
           locked: locked,
-          onNew: canManage ? () => _handleNewTournament(context, ref, groupId) : null,
+          onNew: canManage
+              ? () => _handleNewTournament(context, ref, groupId)
+              : null,
         ),
       ]),
     );
@@ -1591,7 +1656,9 @@ class _FollowButtonState extends ConsumerState<_FollowButton> {
                 size: 18, color: following ? p.ink : p.onHero),
             const SizedBox(width: 6),
             Text(
-              following ? context.l10n.group_following : context.l10n.group_followGroup,
+              following
+                  ? context.l10n.group_following
+                  : context.l10n.group_followGroup,
               style: TextStyle(
                 color: following ? p.ink : p.onHero,
                 fontSize: 14,
@@ -1694,7 +1761,9 @@ class _JoinRequestControlState extends ConsumerState<_JoinRequestControl> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         _OutlineButton(
-          label: declined ? context.l10n.group_requestToJoinAgain : context.l10n.group_requestToJoin,
+          label: declined
+              ? context.l10n.group_requestToJoinAgain
+              : context.l10n.group_requestToJoin,
           icon: Icons.how_to_reg_outlined,
           onTap: _busy ? null : _request,
         ),
@@ -1757,8 +1826,7 @@ class _RequestToJoinSheetState extends ConsumerState<_RequestToJoinSheet> {
           title: context.l10n.group_requestToJoin,
           subtitle: widget.groupName,
         ),
-        Text(
-            context.l10n.group_theGroupsOwnerGetsYour,
+        Text(context.l10n.group_theGroupsOwnerGetsYour,
             style: TextStyle(color: p.muted, fontSize: 13, height: 1.45)),
         const SizedBox(height: 14),
         TextField(
@@ -1776,7 +1844,9 @@ class _RequestToJoinSheetState extends ConsumerState<_RequestToJoinSheet> {
         ),
         const SizedBox(height: 12),
         SpButton(
-          label: _sending ? context.l10n.group_sending : context.l10n.group_sendRequest,
+          label: _sending
+              ? context.l10n.group_sending
+              : context.l10n.group_sendRequest,
           icon: Icons.send_rounded,
           expand: true,
           onTap: _sending ? null : _send,
@@ -1856,8 +1926,10 @@ class _OverviewSection extends ConsumerWidget {
                 icon: Icons.credit_card_rounded,
                 iconTone: p.orangeInk,
                 title: context.l10n.group_outstanding,
-                subtitle:
-                    context.l10n.group_unpaid(ov.outstandingCount, formatMoney(ov.outstandingTotalMinor, ov.outstandingCurrency, ov.outstandingExponent)),
+                subtitle: context.l10n.group_unpaid(
+                    ov.outstandingCount,
+                    formatMoney(ov.outstandingTotalMinor,
+                        ov.outstandingCurrency, ov.outstandingExponent)),
                 highlighted: true,
                 onTap: () => context.push('/groups/$groupId/outstanding'),
               ),
@@ -1879,17 +1951,22 @@ class _OverviewSection extends ConsumerWidget {
                     : (ov.walletFrozen || ov.walletActionNeeded)
                         ? p.orangeInk
                         : p.greenText,
-                title: context.l10n.group_wallet,
+                title: _walletEarnings(ov)
+                    ? context.l10n.group_walletEarnings
+                    : context.l10n.group_wallet,
                 subtitle: ov.showUnlockBanner
                     ? context.l10n.group_notEnabledForThisGroup
                     : ov.walletFrozen
                         ? context.l10n.group_pausedViewRecords
                         : ov.walletActionNeeded
                             ? (ov.walletOnboardingStep == 'verify_identity'
-                                ? context.l10n.group_actionNeededVerifyYourIdentity
-                                : context.l10n.group_actionNeededFinishStripeSetup)
+                                ? context
+                                    .l10n.group_actionNeededVerifyYourIdentity
+                                : context
+                                    .l10n.group_actionNeededFinishStripeSetup)
                             : ov.walletUnderReview
-                                ? context.l10n.group_stripeIsReviewingYourDetails
+                                ? context
+                                    .l10n.group_stripeIsReviewingYourDetails
                                 : context.l10n.group_collectWithdraw,
                 highlighted: ov.walletActionNeeded,
                 onTap: () => context.push('/groups/$groupId/wallet'),
@@ -2218,7 +2295,9 @@ class _InviteSheetState extends ConsumerState<_InviteSheet> {
                     trailing: _invited.contains(u.userId)
                         ? Icon(Icons.check_circle_rounded,
                             color: p.accent, size: 20)
-                        : SpButton(label: context.l10n.group_invite, onTap: () => _invite(u)),
+                        : SpButton(
+                            label: context.l10n.group_invite,
+                            onTap: () => _invite(u)),
                   ),
               ]),
             ),
@@ -2317,8 +2396,7 @@ class _EditGroupSheetState extends ConsumerState<_EditGroupSheet> {
       ref.invalidate(groupProvider(widget.groupId));
       if (mounted) Navigator.of(context).pop();
       if (classChanged) {
-        messenger.showSnackBar(
-            SnackBar(content: Text(l10n.group_classSaved)));
+        messenger.showSnackBar(SnackBar(content: Text(l10n.group_classSaved)));
       }
     } catch (e) {
       // The name may have saved before the type failed — show what's there.
@@ -2361,9 +2439,7 @@ class _EditGroupSheetState extends ConsumerState<_EditGroupSheet> {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
-                      color: p.ink,
-                      fontSize: 14,
-                      fontWeight: FontWeight.w700)),
+                      color: p.ink, fontSize: 14, fontWeight: FontWeight.w700)),
             ),
             const SizedBox(width: 8),
             Icon(Icons.verified_rounded, size: 16, color: p.greenText),
@@ -2448,13 +2524,16 @@ class _EditGroupSheetState extends ConsumerState<_EditGroupSheet> {
                 maxLines: 3,
                 minLines: 2,
                 decoration: InputDecoration(
-                    labelText: context.l10n.group_description, alignLabelWithHint: true),
+                    labelText: context.l10n.group_description,
+                    alignLabelWithHint: true),
               ),
               const SizedBox(height: 12),
               _classField(p, group),
               const SizedBox(height: 16),
               SpButton(
-                label: _busy ? context.l10n.group_saving : context.l10n.group_saveChanges,
+                label: _busy
+                    ? context.l10n.group_saving
+                    : context.l10n.group_saveChanges,
                 expand: true,
                 onTap: _busy ? null : _save,
               ),

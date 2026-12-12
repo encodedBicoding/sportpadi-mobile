@@ -18,10 +18,25 @@ String feePhrase(int netBps) => netBps == 0
 
 /// "Pro plan rate" / "platform rate".
 String feeSourcePhrase(String source, String? tierName) =>
-    source == 'tier' && tierName != null ? '$tierName plan rate' : 'platform rate';
+    source == 'tier' && tierName != null
+        ? '$tierName plan rate'
+        : 'platform rate';
 
 String fmtEffectiveDay(DateTime d) {
-  const m = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const m = [
+    'Jan',
+    'Feb',
+    'Mar',
+    'Apr',
+    'May',
+    'Jun',
+    'Jul',
+    'Aug',
+    'Sep',
+    'Oct',
+    'Nov',
+    'Dec'
+  ];
   final u = d.toUtc();
   return '${m[u.month - 1]} ${u.day}, ${u.year}';
 }
@@ -40,12 +55,17 @@ class PendingFee {
     return PendingFee(newBps: bps, effectiveAt: at);
   }
 
-  String get phrase => 'becomes ${feePhrase(newBps)} on ${fmtEffectiveDay(effectiveAt)}';
+  String get phrase =>
+      'becomes ${feePhrase(newBps)} on ${fmtEffectiveDay(effectiveAt)}';
 }
 
 /// A plan's fee, as `/api/mobile/iap` describes it per tier.
 class PlanFee {
-  const PlanFee({required this.bps, required this.source, required this.hasWallet, this.pending});
+  const PlanFee(
+      {required this.bps,
+      required this.source,
+      required this.hasWallet,
+      this.pending});
   final int bps;
   final String source; // tier | default
   final bool hasWallet;
@@ -71,8 +91,16 @@ class PlanFee {
     ];
     final note = notes.isEmpty ? null : notes.join(' · ');
     return hasWallet
-        ? (label: 'Fee on payments you collect', value: feePhrase(bps), note: note)
-        : (label: 'Collecting payments', value: 'By promo code only · ${feePhrase(bps)}', note: note);
+        ? (
+            label: 'Fee on payments you collect',
+            value: feePhrase(bps),
+            note: note
+          )
+        : (
+            label: 'Collecting payments',
+            value: 'By promo code only · ${feePhrase(bps)}',
+            note: note
+          );
   }
 }
 
@@ -266,9 +294,14 @@ class GroupStatement {
           if (parseStr(m) != null) parseStr(m)!,
       ],
       rateChanges: [
-        for (final c in (j['rateChanges'] is List ? j['rateChanges'] as List : const []))
+        for (final c
+            in (j['rateChanges'] is List ? j['rateChanges'] as List : const []))
           if (c is Map && parseDate(c['at']) != null)
-            (at: parseDate(c['at'])!, fromBps: parseInt(c['fromBps']), toBps: parseInt(c['toBps'])),
+            (
+              at: parseDate(c['at'])!,
+              fromBps: parseInt(c['fromBps']),
+              toBps: parseInt(c['toBps'])
+            ),
       ],
     );
   }
@@ -281,6 +314,19 @@ String statementMonthLabel(String key) {
   final y = int.tryParse(parts[0]);
   final m = int.tryParse(parts[1]);
   if (y == null || m == null || m < 1 || m > 12) return key;
-  const names = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const names = [
+    'January',
+    'February',
+    'March',
+    'April',
+    'May',
+    'June',
+    'July',
+    'August',
+    'September',
+    'October',
+    'November',
+    'December'
+  ];
   return '${names[m - 1]} $y';
 }

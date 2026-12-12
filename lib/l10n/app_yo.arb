@@ -1194,7 +1194,7 @@
     }
   },
   "event_eventCancelled": "A ti fagilé ìṣẹ̀lẹ̀",
-  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{Ìdápadà owó {count} kò ṣeé ṣe — ṣàyẹ̀wò àpamọ́wọ́.} other{Ìdápadà owó {count} kò ṣeé ṣe — ṣàyẹ̀wò àpamọ́wọ́.}}",
+  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{A kò lè ṣe ìdápadà owó {count} — ṣàyẹ̀wò ìsanwó tíkẹ́ẹ̀tì ẹgbẹ́.} other{A kò lè ṣe ìdápadà owó {count} — ṣàyẹ̀wò ìsanwó tíkẹ́ẹ̀tì ẹgbẹ́.}}",
   "@event_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -3169,7 +3169,7 @@
   "group_manage": "Ṣàkóso",
   "group_following": "Ò ń tẹ̀lé",
   "group_followGroup": "Tẹ̀lé ẹgbẹ́",
-  "group_unlockTheWalletToReceive": "Ṣí àpamọ́wọ́ láti gba owó",
+  "group_unlockTheWalletToReceive": "Ṣí ìsanwó ẹgbẹ́ sílẹ̀ láti gba owó",
   "group_sellTicketsCollectDuesAnd": "Ta tíkẹ́ẹ̀tì, gba owó ọmọ ẹgbẹ́, kí owó sì wọ báǹkì rẹ tààrà.",
   "group_rankingsRecords": "Ipò & àkọsílẹ̀",
   "group_membershipRequests": "Ìbéèrè ọmọ ẹgbẹ́",
@@ -3209,7 +3209,7 @@
   "group_actionNeededVerifyYourIdentity": "Ìgbésẹ̀ pọndandan — fìdí ìdánimọ̀ rẹ múlẹ̀ pẹ̀lú Stripe",
   "group_actionNeededFinishStripeSetup": "Ìgbésẹ̀ pọndandan — parí ìṣètò Stripe",
   "group_stripeIsReviewingYourDetails": "Stripe ń ṣàyẹ̀wò àlàyé rẹ",
-  "group_collectWithdraw": "Gba owó & yọ owó",
+  "group_collectWithdraw": "Gba owó, kí a sì san án fún ọ",
   "group_plan": "Ètò",
   "group_upgradeUnlockMore": "Gbé e sókè & ṣí púpọ̀ sí i",
   "group_tickets": "Tíkẹ́ẹ̀tì",
@@ -3238,7 +3238,7 @@
     }
   },
   "group_pastEvents": "Ìṣẹ̀lẹ̀ tí ó ti kọjá",
-  "group_getPaidWithTheGroup": "Gba owó pẹ̀lú àpamọ́wọ́ ẹgbẹ́",
+  "group_getPaidWithTheGroup": "Gba owó rẹ nípasẹ̀ ẹgbẹ́ rẹ",
   "group_upgradeToAPaidPlan": "Gbé e sókè sí ètò olówó láti tan ìsanwó fún ẹgbẹ́ rẹ.",
   "group_maybeLater": "Bóyá lẹ́yìn náà",
   "group_proceed": "Tẹ̀síwájú",
@@ -3378,7 +3378,7 @@
   "group_confirm": "Fìdí rẹ̀ múlẹ̀",
   "group_yourFee": "Owó iṣẹ́ rẹ",
   "group_howTheFeeWorks": "Bí owó iṣẹ́ ṣe ń ṣiṣẹ́",
-  "group_yourWalletComesFromA": "— àpamọ́wọ́ rẹ wá láti inú kóòdù ìpolówó, owó iṣẹ́ sì ń tẹ̀lé ètò {name} rẹ, kì í ṣe kóòdù náà",
+  "group_yourWalletComesFromA": "— ìsanwó ẹgbẹ́ rẹ wá láti kóòdù ìpolówó, owó iṣẹ́ sì ń tẹ̀lé ètò {name} rẹ, kì í ṣe kóòdù náà",
   "@group_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -3481,7 +3481,7 @@
   "group_current": "tí ó wà báyìí",
   "group_planSportPadiKeeps": ", SportPadi máa ń gba",
   "group_ofEachPayment": "nínú ìsanwó kọ̀ọ̀kan (",
-  "group_theFeeFollowsYourPlan": "). Owó iṣẹ́ ń tẹ̀lé ètò rẹ, kì í ṣe kóòdù ìpolówó — gbogbo ìsanwó ló ń fi hàn, ìwé-ìṣirò àpamọ́wọ́ rẹ sì ń ṣe àròpọ̀ rẹ̀ lóṣooṣù.",
+  "group_theFeeFollowsYourPlan": "). Owó iṣẹ́ ń tẹ̀lé ètò rẹ, kì í ṣe kóòdù ìpolówó — gbogbo ìsanwó ló ń fi hàn, ìwé-ìṣirò oṣooṣù rẹ sì ń ṣe àròpọ̀ rẹ̀.",
   "group_yourCodes": "Àwọn kóòdù rẹ",
   "group_noPromoCodesActivatedYet": "Kò tíì sí kóòdù ìpolówó tí ó ń ṣiṣẹ́.",
   "group_active": "Ń ṣiṣẹ́",
@@ -3868,11 +3868,11 @@
   "group_rulesWhatTeamsShouldKnow": "Òfin & ohun tí àwọn ikọ̀ gbọ́dọ̀ mọ̀",
   "group_formatSquadSizeKitKick": "Irú eré, iye ẹgbẹ́-òṣèré, aṣọ, àkókò ìbẹ̀rẹ̀, òfin ìdápadà owó…",
   "group_entryFee": "Owó ìwọlé",
-  "group_activateYourGroupWalletTo": "Mú àpamọ́wọ́ ẹgbẹ́ rẹ ṣiṣẹ́ láti gba owó ìwọlé lọ́wọ́ àwọn ikọ̀ tí a pè.",
-  "group_eachTeamPaysThisInto": "Ikọ̀ kọ̀ọ̀kan yóò san èyí sínú àpamọ́wọ́ rẹ nígbà tí ó bá forúkọ sílẹ̀.",
+  "group_activateYourGroupWalletTo": "Ṣètò ìsanwó ẹgbẹ́ rẹ láti gba owó ìforúkọsílẹ̀ lọ́wọ́ àwọn ikọ̀ tí a pè.",
+  "group_eachTeamPaysThisInto": "Ikọ̀ kọ̀ọ̀kan máa ń san èyí fún ẹgbẹ́ rẹ nígbà tí ó bá forúkọ sílẹ̀.",
   "group_eachInvitedTeamPays": "Ikọ̀ kọ̀ọ̀kan tí a pè yóò san",
   "group_theInvitedTeamPays": "Ikọ̀ tí a pè yóò san",
-  "group_thisIntoYourWalletAs": "{value} èyí sínú àpamọ́wọ́ rẹ gẹ́gẹ́ bí ara gbígba ìpè.",
+  "group_thisIntoYourWalletAs": "{value} èyí fún ẹgbẹ́ rẹ gẹ́gẹ́ bí ara gbígba ìpè.",
   "@group_thisIntoYourWalletAs": {
     "placeholders": {
       "value": {
@@ -3958,7 +3958,7 @@
   "group_gotACodeFromSportPadi": "Ṣé o ní kóòdù láti ọ̀dọ̀ SportPadi? Lò ó fún ẹgbẹ́ yìí.",
   "group_applying": "Ń lò ó…",
   "group_applyCode": "Lo kóòdù",
-  "group_onThePlanSportPadiKeeps": "Lórí ètò {value}, SportPadi máa ń gba {value2} nínú ìsanwó kọ̀ọ̀kan ({value3}). Owó iṣẹ́ ń tẹ̀lé ètò rẹ, kì í ṣe kóòdù ìpolówó — gbogbo ìsanwó ló ń fi hàn, ìwé-ìṣirò àpamọ́wọ́ rẹ sì ń ṣe àròpọ̀ rẹ̀ lóṣooṣù.",
+  "group_onThePlanSportPadiKeeps": "Lórí ètò {value}, SportPadi máa ń mú {value2} nínú ìsanwó kọ̀ọ̀kan ({value3}). Owó iṣẹ́ ń tẹ̀lé ètò rẹ, kì í ṣe kóòdù ìpolówó — gbogbo ìsanwó ló ń fi hàn, ìwé-ìṣirò oṣooṣù rẹ sì ń ṣe àròpọ̀ rẹ̀.",
   "@group_onThePlanSportPadiKeeps": {
     "placeholders": {
       "value": {
@@ -4644,7 +4644,7 @@
   "group_sellTicketsForEvents": "Ta tíkẹ́ẹ̀tì fún àwọn ìṣẹ̀lẹ̀",
   "group_chargeForEntryDuesOr": "Gba owó ìwọlé, owó ẹgbẹ́, tàbí fún nǹkan ẹ̀ẹ̀kan bíi àpèjẹ BBQ.",
   "group_moneyLandsInYourBank": "Owó yóò wọ inú báǹkì rẹ",
-  "group_paymentsCollectInYourGroup": "Ìsanwó ń kó jọ sínú àpamọ́wọ́ ẹgbẹ́ rẹ, o sì lè yọ ọ́ sí báǹkì rẹ.",
+  "group_paymentsCollectInYourGroup": "A ń gba ìsanwó fún ẹgbẹ́ rẹ, a sì ń san án sí báǹkì rẹ.",
   "group_qrCheckIn": "Ìforúkọsílẹ̀ QR",
   "group_everyPaidTicketGetsA": "Gbogbo tíkẹ́ẹ̀tì tí a sanwó fún ló ní ìwé-ẹ̀rí QR tí o máa ṣe àyẹ̀wò rẹ̀ ní ẹnu-ọ̀nà.",
   "group_fullPaymentRecords": "Àkọsílẹ̀ ìsanwó pípé",
@@ -4753,6 +4753,7 @@
       }
     }
   },
+  "group_walletEarnings": "Owó Tó Wọlé",
   "team_teamLogoUpdated": "A ti ṣàtúnṣe àmì ikọ̀",
   "team_couldNotUpdateLogo": "A kò lè ṣàtúnṣe àmì",
   "team_imageMustBeUnder5mb": "Àwòrán gbọ́dọ̀ kéré sí 5MB",
@@ -5270,7 +5271,7 @@
     }
   },
   "tournament_tournamentCancelled": "A ti fagilé ìdíje",
-  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{Ìdápadà owó {count} kò ṣeé ṣe — ṣàyẹ̀wò àpamọ́wọ́.} other{Ìdápadà owó {count} kò ṣeé ṣe — ṣàyẹ̀wò àpamọ́wọ́.}}",
+  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{A kò lè ṣe ìdápadà owó {count} — ṣàyẹ̀wò ìsanwó tíkẹ́ẹ̀tì ẹgbẹ́.} other{A kò lè ṣe ìdápadà owó {count} — ṣàyẹ̀wò ìsanwó tíkẹ́ẹ̀tì ẹgbẹ́.}}",
   "@tournament_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -7272,7 +7273,7 @@
   "auth_whatGetsDeleted": "Ohun tí a ó pa rẹ́",
   "auth_immediatelyYourNameUsernameProfile": "Lẹ́sẹ̀kẹsẹ̀: orúkọ rẹ, orúkọ olùmúlò, àwòrán pírófáìlì, ìtàn-ṣókí, ọjọ́ ìbí, àdírẹ́sì ímeèlì, àwọn ẹ̀rí ìwọlé àti ìgbà ìwọlé, káàdì ìsanwó tí o fi pamọ́, ọmọ ẹgbẹ́ àti àwọn ẹgbẹ́ tí o ń tẹ̀lé, ìfẹ́ ìṣẹ̀lẹ̀, àmì push àti ìfitónilétí. A ó tọ́jú ẹ̀dà ìmúpadàbọ̀sípò fún ọgbọ̀n ọjọ́ tí ìparẹ́ bá ṣẹlẹ̀ láìmọ̀ọ́mọ̀ — kàn sí ìrànlọ́wọ́ láàárín àkókò yẹn láti mú àkáǹtì rẹ padà. Lẹ́yìn ọgbọ̀n ọjọ́, a ó pa ẹ̀dà náà run, ìparẹ́ náà yóò sì wà títí láé láìṣeé yí padà.",
   "auth_whatIsKept": "Ohun tí a ó tọ́jú",
-  "auth_paymentAndAttendanceRecordsTicket": "Àkọsílẹ̀ ìsanwó àti wíwá (rírà tíkẹ́ẹ̀tì, ìtanràn, yíyọ owó) jẹ́ àkọsílẹ̀ owó tí àwọn ẹgbẹ́ tí o sanwó fún gbọ́dọ̀ tọ́jú; wọn yóò wà nínú ìwé owó àwọn ẹgbẹ́ náà lábẹ́ “Olùmúlò tí a ti pa rẹ́”, láìsí orúkọ, orúkọ olùmúlò, àwòrán tàbí ímeèlì kankan.",
+  "auth_paymentAndAttendanceRecordsTicket": "Àkọsílẹ̀ ìsanwó àti wíwá (rírà tíkẹ́ẹ̀tì, ìtanràn, ìsanwó jáde) jẹ́ àkọsílẹ̀ owó tí àwọn ẹgbẹ́ tí o sanwó fún gbọ́dọ̀ tọ́jú; wọn yóò wà nínú ìwé owó àwọn ẹgbẹ́ náà lábẹ́ “Olùmúlò tí a ti pa rẹ́”, láìsí orúkọ, orúkọ olùmúlò, àwòrán tàbí ímeèlì kankan.",
   "auth_couldNotSendResetLink": "A kò lè fi ìjápọ̀ àtúntò ránṣẹ́",
   "auth_aNewLinkIsOn": "Ìjápọ̀ tuntun ń bọ̀ lọ́nà.",
   "auth_checkYourInbox": "Ṣàyẹ̀wò àpótí ìwọlé rẹ",
@@ -7429,7 +7430,7 @@
   "auth_myTickets": "Tíkẹ́ẹ̀tì mi",
   "auth_myFines": "Àwọn ìtanràn mi",
   "auth_planBilling": "Ètò & ìsanwó",
-  "auth_wallet": "Àpamọ́wọ́",
+  "auth_wallet": "Ìsanwó ẹgbẹ́",
   "auth_ticketSales": "Títà tíkẹ́ẹ̀tì",
   "auth_promoCodes": "Kóòdù ìpolówó",
   "auth_sportPadiNowLivesInThe": "SportPadi ti wà nínú áàpù báyìí",
@@ -12244,7 +12245,7 @@
   "inbox_ticketsPayments": "Tíkẹ́ẹ̀tì & ìsanwó",
   "inbox_purchaseConfirmationsRefundsAndCheck": "Ìfìdímúlẹ̀ rírà, ìdápadà owó àti ìròyìn ìforúkọsílẹ̀.",
   "inbox_groupAdminAlerts": "Ìkìlọ̀ alákóso ẹgbẹ́",
-  "inbox_withdrawalApprovalsAndNewFollowers": "Ìfọwọ́sí yíyọ owó àti olùtẹ̀lé tuntun fún àwọn ẹgbẹ́ tí o ń ṣàkóso.",
+  "inbox_withdrawalApprovalsAndNewFollowers": "Ìfitónilétí ìsanwó jáde àti àwọn olùtẹ̀lé tuntun fún àwọn ẹgbẹ́ tí o ń darí.",
   "inbox_openSettings": "Ṣí Ètò",
   "inbox_turnOnNotifications": "Tan ìfitónilétí",
   "inbox_notNow": "Kì í ṣe báyìí",
@@ -12564,9 +12565,9 @@
   "wallet_enterAnAmount": "Tẹ iye owó",
   "wallet_addAtLeastOneUser": "Fi olùmúlò kan kún un ó kéré tán",
   "wallet_fines": "Ìtanràn",
-  "wallet_finesNeedTheWalletFeature": "Ìtanràn nílò ẹ̀yà àpamọ́wọ́",
+  "wallet_finesNeedTheWalletFeature": "Owó ìtanràn nílò ẹ̀yà ìsanwó ẹgbẹ́",
   "wallet_upgradePlan": "Gbé ètò sókè",
-  "wallet_finesAreCollectedIntoThe": "A ń gba ìtanràn sínú àpamọ́wọ́ ẹgbẹ́, nítorí náà wọ́n wà pẹ̀lú àwọn ètò tí ó ní i. Gbé ètò ẹgbẹ́ sókè láti fi ìtanràn lélẹ̀ ní owó àpamọ́wọ́ rẹ.",
+  "wallet_finesAreCollectedIntoThe": "A máa ń gba owó ìtanràn nípasẹ̀ ìsanwó ẹgbẹ́ rẹ, nítorí náà ó máa ń wá pẹ̀lú àwọn ètò tó ní in. Gòkè ètò ẹgbẹ́ láti fi owó ìtanràn lélẹ̀ ní owó ẹgbẹ́ rẹ.",
   "wallet_onlyGroupAdminsCanManage2": "Àwọn alákóso ẹgbẹ́ nìkan ló lè ṣàkóso ìtanràn.",
   "wallet_outstanding": "Gbèsè tí ó kù",
   "wallet_nothingOwed": "Kò sí gbèsè",
@@ -12577,7 +12578,7 @@
   "wallet_pardon": "Dáríjì",
   "wallet_fineName": "Orúkọ ìtanràn",
   "wallet_eGMissedMatchLate": "àpẹẹrẹ: Kò wá síbi eré, Ó pẹ́ dé",
-  "wallet_amountWalletCurrency": "Iye owó (owó àpamọ́wọ́)",
+  "wallet_amountWalletCurrency": "Iye (owó ẹgbẹ́)",
   "wallet_whoToFine": "Ta ni kí a bù ìtanràn fún",
   "wallet_remove": "Yọ {displayName} kúrò",
   "@wallet_remove": {
@@ -12676,7 +12677,7 @@
   "wallet_couldNotUpdateTicket": "A kò lè ṣe àtúnṣe tíkẹ́ẹ̀tì",
   "wallet_ticketDeleted": "A ti pa tíkẹ́ẹ̀tì rẹ́",
   "wallet_couldNotDeleteTicket": "A kò lè pa tíkẹ́ẹ̀tì rẹ́",
-  "wallet_activateYourGroupWalletFirst": "Kọ́kọ́ mú àpamọ́wọ́ ẹgbẹ́ rẹ ṣiṣẹ́ — òun ló ń pinnu owó tí a ó fi ta tíkẹ́ẹ̀tì.",
+  "wallet_activateYourGroupWalletFirst": "Kọ́kọ́ ṣètò ìsanwó ẹgbẹ́ rẹ — ó máa ń pinnu owó tíkẹ́ẹ̀tì.",
   "wallet_giveTheTicketATitle": "Fún tíkẹ́ẹ̀tì náà ní àkọlé",
   "wallet_enterAPriceGreaterThan": "Tẹ iye owó tí ó ju òdo lọ",
   "wallet_pickTheTournamentThisTicket": "Yan ìdíje tí tíkẹ́ẹ̀tì yìí wà fún",
@@ -12711,7 +12712,7 @@
   "wallet_event": "Ìṣẹ̀lẹ̀",
   "wallet_tournament": "Ìdíje",
   "wallet_nextCycleOnSale": "Àyíká tí ó kàn · ó wà fún títà",
-  "wallet_pausedNeedsGroupWallet": "Ó dúró · ó nílò àpamọ́wọ́ ẹgbẹ́",
+  "wallet_pausedNeedsGroupWallet": "A dá a dúró · ó nílò ìsanwó ẹgbẹ́",
   "wallet_endedCycle": "Àyíká tí ó ti parí",
   "wallet_hidden": "Ó farapamọ́",
   "wallet_tickets": "Tíkẹ́ẹ̀tì",
@@ -12719,9 +12720,9 @@
   "wallet_active": "Ń ṣiṣẹ́",
   "wallet_sold3": "A ti tà",
   "wallet_newTicket": "Tíkẹ́ẹ̀tì tuntun",
-  "wallet_activateYourWalletToSell": "Mú àpamọ́wọ́ rẹ ṣiṣẹ́ láti ta tíkẹ́ẹ̀tì",
-  "wallet_goToWallet": "Lọ sí àpamọ́wọ́",
-  "wallet_ticketPricesUseYourWallets": "Iye owó tíkẹ́ẹ̀tì ń lo owó ìsanwó àpamọ́wọ́ rẹ, nítorí náà o nílò àpamọ́wọ́ kí o tó ṣẹ̀dá tíkẹ́ẹ̀tì.",
+  "wallet_activateYourWalletToSell": "Ṣètò ìsanwó láti ta tíkẹ́ẹ̀tì",
+  "wallet_goToWallet": "Ṣètò ìsanwó",
+  "wallet_ticketPricesUseYourWallets": "Iye tíkẹ́ẹ̀tì ń lo owó ìsanwó jáde ẹgbẹ́ rẹ, nítorí náà a gbọ́dọ̀ ṣètò ìsanwó kí o tó ṣẹ̀dá tíkẹ́ẹ̀tì.",
   "wallet_noTicketsYet": "Kò tíì sí tíkẹ́ẹ̀tì",
   "wallet_createAPaidTicketFor": "Ṣẹ̀dá tíkẹ́ẹ̀tì ìsanwó fún ìṣẹ̀lẹ̀, owó ẹgbẹ́, tàbí nǹkan ẹ̀ẹ̀kan bíi àpèjẹ BBQ.",
   "wallet_createYourFirstTicket": "Ṣẹ̀dá tíkẹ́ẹ̀tì àkọ́kọ́ rẹ",
@@ -12740,7 +12741,7 @@
   "wallet_uploadAFlier": "Gbé ìwé ìpolówó wọlé",
   "wallet_shownToPlayers169": "A ń fi han àwọn òṣèré · 16:9 ló dára jùlọ",
   "wallet_price": "Iye owó",
-  "wallet_ticketsAreSoldInYour": "A ń ta tíkẹ́ẹ̀tì ní owó àpamọ́wọ́ rẹ ({walletCurrency}).",
+  "wallet_ticketsAreSoldInYour": "A ń ta tíkẹ́ẹ̀tì ní owó ẹgbẹ́ rẹ ({walletCurrency}).",
   "@wallet_ticketsAreSoldInYour": {
     "placeholders": {
       "walletCurrency": {
@@ -13070,7 +13071,7 @@
   "wallet_theFreePlanHasNo": "Ètò Ọ̀fẹ́ kò ní ìsanwó — o lè yí padà sí i nígbàkígbà.",
   "wallet_chooseABillingCycle": "Yan àyíká ìsanwó",
   "wallet_secureCheckoutViaStripeCancel": "Ìsanwó tí ó ní ààbò nípasẹ̀ Stripe · fagilé nígbàkígbà",
-  "wallet_upgradeYourPlanToEnable": "Gbé ètò rẹ sókè láti mú àpamọ́wọ́ ẹgbẹ́ ṣiṣẹ́",
+  "wallet_upgradeYourPlanToEnable": "Gòkè ètò rẹ láti tan ìsanwó ẹgbẹ́",
   "wallet_enterABankAndAccount": "Kọ́kọ́ tẹ báǹkì àti nọ́mbà àkáǹtì",
   "wallet_accountVerified": "A ti jẹ́rìí àkáǹtì: {accountName}",
   "@wallet_accountVerified": {
@@ -13088,13 +13089,13 @@
   "wallet_selectABankAndEnter": "Yan báǹkì kan kí o sì tẹ nọ́mbà àkáǹtì",
   "wallet_enterTheOrganizersFirstAnd": "Tẹ orúkọ àkọ́kọ́ àti orúkọ ìdílé olùṣètò",
   "wallet_accountSavedFinishingSetupWith": "A ti fi àkáǹtì pamọ́ — ń parí ìṣètò pẹ̀lú ilé-iṣẹ́ ìsanwó…",
-  "wallet_walletActivated": "Àpamọ́wọ́ ti ṣiṣẹ́! 🎉",
-  "wallet_couldNotActivateWallet": "A kò lè mú àpamọ́wọ́ ṣiṣẹ́",
+  "wallet_walletActivated": "A ti ṣètò ìsanwó! 🎉",
+  "wallet_couldNotActivateWallet": "A kò lè ṣètò ìsanwó",
   "wallet_addPayoutAccount": "Fi àkáǹtì ìgbowó kún un",
   "wallet_loadingCountries": "Ń gbé àwọn orílẹ̀-èdè wọlé…",
   "wallet_noCountriesEnabledYet": "Kò tíì sí orílẹ̀-èdè tí a mú ṣiṣẹ́",
-  "wallet_noCountriesAreEnabledFor": "Kò tíì sí orílẹ̀-èdè tí a mú ṣiṣẹ́ fún ìmúṣiṣẹ́ àpamọ́wọ́. Alákóso pẹpẹ lè mú àwọn orílẹ̀-èdè ṣiṣẹ́ nínú pátákó olùní.",
-  "wallet_whereThisGroupsMoneyIs": "Ibi tí a ó ti yọ owó ẹgbẹ́ yìí sí. Àlàyé báǹkì ń lọ tààrà sọ́dọ̀ ilé-iṣẹ́ ìsanwó; owó tí ń wọlé ń kó jọ sínú àpamọ́wọ́ rẹ, o sì lè yọ ọ́ níbí.",
+  "wallet_noCountriesAreEnabledFor": "Kò sí orílẹ̀-èdè kankan tí a ti ṣí sílẹ̀ fún ìsanwó ẹgbẹ́ síbẹ̀. Alábòójútó pẹpẹ lè ṣí àwọn orílẹ̀-èdè sílẹ̀ nínú kọ́ńsólù olóhun.",
+  "wallet_whereThisGroupsMoneyIs": "Ibi tí a ń san owó ẹgbẹ́ yìí sí. Àlàyé báǹkì ń lọ tààrà sí olùpèsè ìsanwó.",
   "wallet_payoutDetails": "Àlàyé ìgbowó",
   "wallet_country": "Orílẹ̀-èdè",
   "wallet_selectCountry": "Yan orílẹ̀-èdè",
@@ -13121,7 +13122,7 @@
   "wallet_stateRegion": "Ìpínlẹ̀/Agbègbè",
   "wallet_postalCode": "Kóòdù ìfìwéránṣẹ́",
   "wallet_wePreFillTheseInto": "A ń kọ wọ̀nyí sínú àkáǹtì Stripe rẹ ṣáájú kí àwọn ìgbésẹ̀ tí ó kàn lè kúrú. Lẹ́yìn tí o bá fi ránṣẹ́, Stripe yóò gbà á ní apá méjì: àkọ́kọ́ fọ́ọ̀mù rẹ̀ (gba òfin, fi báǹkì rẹ kún un), lẹ́yìn náà àyẹ̀wò ìdánimọ̀ — káàdì ìdánimọ̀ olóòótọ́ àti selfie tààrà. Ìgbowó yóò ṣiṣẹ́ nìkan nígbà tí méjèèjì bá parí; ojú-ìwé àpamọ́wọ́ rẹ ń tọpa ibi tí o dé. Ìgbowó ń lọ tààrà sí báǹkì rẹ — sportpadi kì í di owó rẹ mú láé.",
-  "wallet_activateWallet": "Mú àpamọ́wọ́ ṣiṣẹ́",
+  "wallet_activateWallet": "Ṣètò ìsanwó",
   "wallet_createAccountContinue": "Ṣí àkáǹtì & tẹ̀síwájú",
   "wallet_onlyGroupAdminsCanReview": "Àwọn alákóso ẹgbẹ́ nìkan ló lè ṣàyẹ̀wò yíyọ owó",
   "wallet_approvedProcessingThePayout": "A ti fọwọ́ sí i — ń ṣe ìgbowó náà.",
@@ -13182,7 +13183,7 @@
   "wallet_approved": "A ti fọwọ́ sí i",
   "wallet_rejected": "A ti kọ̀ ọ́",
   "wallet_by": "láti ọwọ́",
-  "wallet_walletActivated2": "Àpamọ́wọ́ ti ṣiṣẹ́ 🎉",
+  "wallet_walletActivated2": "A ti ṣètò ìsanwó 🎉",
   "wallet_stripeStillNeedsTakingYou": "Stripe ṣì nílò {value} — ń mú ọ lọ síbẹ̀…",
   "@wallet_stripeStillNeedsTakingYou": {
     "placeholders": {
@@ -13208,8 +13209,8 @@
   "wallet_addAPrimaryCard": "Fi káàdì àkọ́kọ́ kún un",
   "wallet_planRenewalsAreTakenFrom": "A máa ń kọ́kọ́ gba owó ìsọdọ̀tun ètò láti inú àpamọ́wọ́ yìí — ṣùgbọ́n tí owó inú rẹ̀ kò bá tó, a nílò káàdì láti fi rọ́pò. Láìsí i, ìsọdọ̀tun tí ó kùnà léraléra yóò sọ ẹgbẹ́ náà kalẹ̀ sí ìpele ọ̀fẹ́.",
   "wallet_loadingWallet": "Ń gbé àpamọ́wọ́ wọlé…",
-  "wallet_theWalletIsAPaid": "Àpamọ́wọ́ jẹ́ ẹ̀yà tí a ń sanwó fún",
-  "wallet_yourGroupsCurrentPlanDoesnt": "Ètò lọ́wọ́lọ́wọ́ ẹgbẹ́ rẹ kò ní àpamọ́wọ́ ẹgbẹ́. Gbé e sókè sí Basic tàbí Pro láti ta tíkẹ́ẹ̀tì àti láti gba owó.",
+  "wallet_theWalletIsAPaid": "Ìsanwó ẹgbẹ́ jẹ́ ẹ̀yà tí a ń sanwó fún",
+  "wallet_yourGroupsCurrentPlanDoesnt": "Ètò ẹgbẹ́ rẹ lọ́wọ́lọ́wọ́ kò ní ìsanwó ẹgbẹ́ nínú. Gòkè sí Basic tàbí Pro láti ta tíkẹ́ẹ̀tì àti gba ìsanwó.",
   "wallet_seePlans": "Wo ètò",
   "wallet_accountDetails": "Àlàyé àkáǹtì",
   "wallet_identityCheck": "Àyẹ̀wò ìdánimọ̀",
@@ -13282,7 +13283,7 @@
   "wallet_checksAgainAutomatically": "Yóò tún ṣàyẹ̀wò láìfọwọ́yí",
   "wallet_orStartOverWithDifferent": "Tàbí bẹ̀rẹ̀ lọ́tun pẹ̀lú àlàyé míràn",
   "wallet_setUpPaymentCollection": "Ṣètò gbígba owó",
-  "wallet_connectYourGroupsBankOnce": "So báǹkì ẹgbẹ́ rẹ pọ̀ lẹ́ẹ̀kan. Owó tíkẹ́ẹ̀tì ń kó jọ sínú àpamọ́wọ́ rẹ, ó ń dúró fún ìgbà díẹ̀ kí ìdápadà owó lè ní ààbò, o sì lè yọ ọ́ sí báǹkì náà — SportPadi ń gba owó iṣẹ́ rẹ̀ nígbà ìsanwó (ìwọ̀n ètò rẹ pẹ̀lú owó iṣẹ́ káàdì, tí a ń fi hàn lórí gbogbo ìsanwó).",
+  "wallet_connectYourGroupsBankOnce": "So báǹkì ẹgbẹ́ rẹ pọ̀ lẹ́ẹ̀kan. A máa ń dá owó tíkẹ́ẹ̀tì dúró fún ìgbà díẹ̀ kí ìdápadà owó lè ní ààbò, lẹ́yìn náà a máa san án sí báǹkì náà — SportPadi máa ń gba owó iṣẹ́ rẹ̀ nígbà ìsanwó (ìdíyelé ètò rẹ àti owó ìlò káàdì, tó ń hàn lórí gbogbo ìsanwó).",
   "wallet_connectBank": "So báǹkì pọ̀",
   "wallet_testModeNoRealMoney": "Ipò àdánwò — kò sí owó gidi tí ń yí ọwọ́ padà",
   "wallet_paymentsPaused": "Ìsanwó ti dúró",
@@ -13691,7 +13692,7 @@
   "wallet_manageSubscription": "Ṣàkóso àsansílẹ̀",
   "wallet_withApplePrices": "Pẹ̀lú Apple, iye owó",
   "wallet_prices": "Iye owó",
-  "wallet_areSetAndBilledBy": "{value} ni Apple ń ṣètò, tí ó sì ń gbà ní owó orílẹ̀-èdè App Store rẹ — kì í ṣe owó àpamọ́wọ́ ẹgbẹ́. Àwọn ètò ń tún ara wọn ṣe láìfọwọ́yí títí a ó fi fagilé wọn. O lè fagilé nígbàkígbà nínú ètò àsansílẹ̀ Apple rẹ; fífagilé yóò dá ìsọdọ̀tun tí ó kàn dúró, ètò náà yóò sì máa ṣiṣẹ́ títí di òpin sáà tí o ti sanwó fún.",
+  "wallet_areSetAndBilledBy": "{value} ni Apple ń ṣètò, tí ó sì ń gbà ní owó orílẹ̀-èdè App Store rẹ — kì í ṣe owó ẹgbẹ́. Àwọn ètò ń tún ara wọn ṣe láìfọwọ́yí títí a ó fi fagilé wọn. O lè fagilé nígbàkígbà nínú ètò àsansílẹ̀ Apple rẹ; fífagilé yóò dá ìsọdọ̀tun tí ó kàn dúró, ètò náà yóò sì máa ṣiṣẹ́ títí di òpin sáà tí o ti sanwó fún.",
   "@wallet_areSetAndBilledBy": {
     "placeholders": {
       "value": {
@@ -13942,8 +13943,8 @@
   "wallet_everythingIsSubmittedTheProvider": "A ti fi gbogbo rẹ̀ ránṣẹ́ — olùpèsè ń ṣàyẹ̀wò rẹ̀ báyìí.",
   "wallet_theProviderDeclinedThisAccount": "Olùpèsè kọ àkáǹtì yìí. Kàn sí ìrànlọ́wọ́.",
   "wallet_withdrawalRequestedEveryGroupAdmin2": "A ti béèrè fún yíyọ owó — a ti fi tó gbogbo alákóso ẹgbẹ́ létí. Owó náà yóò wà ní títìpa títí a ó fi fọwọ́ sí i tàbí kọ̀ ọ́.",
-  "wallet_theWalletIsntEnabledFor": "Àpamọ́wọ́ kò tíì ṣiṣẹ́ fún ẹgbẹ́ yìí",
-  "wallet_ticketSalesAGroupBalance": "Títà tíkẹ́ẹ̀tì, owó ẹgbẹ́ àti yíyọ owó sí báǹkì rẹ kò tíì ṣí sílẹ̀ fún ẹgbẹ́ yìí.",
+  "wallet_theWalletIsntEnabledFor": "A kò tan ìsanwó fún ẹgbẹ́ yìí",
+  "wallet_ticketSalesAGroupBalance": "A kò tíì tan títà tíkẹ́ẹ̀tì àti ìsanwó jáde sí báǹkì rẹ fún ẹgbẹ́ yìí.",
   "wallet_connectBankOpensBrowser": "So báǹkì pọ̀ (yóò ṣí ẹ̀rọ aṣàwákiri)",
   "wallet_bankDetailsAreEnteredOn": "Ìwọ yóò tẹ àlàyé báǹkì sórí fọ́ọ̀mù wẹ́ẹ̀bù aláàbò. Padà síbí nígbà tí o bá parí.",
   "wallet_testModeNoRealMoney2": "🧪 Ipò ìdánwò — kò sí owó gidi tí ń lọ",
@@ -14349,7 +14350,7 @@
   "wallet_theGroupPaysTheFeesQ": "Kí ẹgbẹ́ san owó iṣẹ́?",
   "wallet_feesAreAddedOnTopOfYourPrice": "A ó fi owó iṣẹ́ kún iye owó rẹ nígbà ìsanwó. Wàá gba iye owó kíkún.",
   "wallet_buyersSeeAndPayExactly": "Àwọn olùrà yóò rí, wọn yóò sì san iye owó rẹ gangan. Owó iṣẹ́ yóò jáde láti inú ohun tí o gbà.",
-  "wallet_yourWalletComesFromA": "— àpamọ́wọ́ rẹ wá láti inú kóòdù ìpolówó, owó iṣẹ́ sì ń tẹ̀lé ètò {name} rẹ, kì í ṣe kóòdù náà",
+  "wallet_yourWalletComesFromA": "— ìsanwó ẹgbẹ́ rẹ wá láti kóòdù ìpolówó, owó iṣẹ́ sì ń tẹ̀lé ètò {name} rẹ, kì í ṣe kóòdù náà",
   "@wallet_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -14676,6 +14677,677 @@
       }
     }
   },
+  "wallet_heldByDispute": "Àríyànjiyàn dá a dúró",
+  "wallet_heldByDisputeTip": "Olùrà kan ta ko ìsanwó kan ní báǹkì rẹ̀. A dá iye owó yìí dúró títí a ó fi yanjú àríyànjiyàn náà.",
+  "wallet_payoutsPausedUntil": "A dá ìgbowó dúró títí di {date} nítorí pé a yí àkáǹtì ìgbowó padà.",
+  "@wallet_payoutsPausedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_withdrawalWithSportpadi": "{amount} ń dúró de àyẹ̀wò SportPadi.",
+  "@wallet_withdrawalWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutsAreAutomatic": "SportPadi ló ń ṣe ìgbowó ẹgbẹ́ yìí fúnra rẹ̀.",
+  "wallet_bankChangePending": "{name} béèrè láti yí àkáǹtì ìgbowó padà sí {bank} tí ó parí pẹ̀lú {last4}. Kò ní ṣiṣẹ́ àfi tí alákóso mìíràn bá fìdí rẹ̀ múlẹ̀ kí ó tó di {date}.",
+  "@wallet_bankChangePending": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeConfirm": "Fìdí rẹ̀ múlẹ̀",
+  "wallet_bankChangeReject": "Kọ̀ ọ́",
+  "wallet_bankChangePendingMine": "Àyípadà àkáǹtì ìgbowó rẹ ń dúró de alákóso mìíràn láti fìdí rẹ̀ múlẹ̀. Títí di ìgbà náà, ìgbowó yóò máa lọ sí àkáǹtì tí a ń lò lọ́wọ́lọ́wọ́.",
+  "wallet_bankChangeApplied": "A ti fìdí àkáǹtì ìgbowó tuntun múlẹ̀.",
+  "wallet_bankChangeWasRejected": "A kọ àyípadà náà. Ìgbowó yóò máa lọ sí àkáǹtì tí a ń lò lọ́wọ́lọ́wọ́.",
+  "wallet_payoutsUnavailable": "Ìgbowó kò sí fún ìgbà díẹ̀ — SportPadi ń ṣètò rẹ̀ pẹ̀lú olùpèsè ìsanwó. A kò yọ owó kankan.",
+  "wallet_frozenCanStillWithdraw": "Ètò yìí kò ní ìsanwó mọ́, nítorí náà ẹgbẹ́ náà kò lè tà — ṣùgbọ́n owó tí a ti tú sílẹ̀ ṣì lè jáde.",
+  "wallet_bankChangeWarning": "Yíyí àkáǹtì ìgbowó padà yóò fagilé ìgbowó èyíkéyìí tí ó ń dúró, a ó sì sọ fún gbogbo alákóso.",
+  "wallet_bankChangeNeedsConfirm": "A ti fi pamọ́. Alákóso mìíràn gbọ́dọ̀ fìdí àyípadà náà múlẹ̀ kí ó tó ṣiṣẹ́.",
+  "wallet_bankChangePendingHolder": "{name} béèrè láti yí àlàyé ẹni tí ó ni àkáǹtì ìgbowó {bank} tí ó parí pẹ̀lú {last4} padà — àkáǹtì báǹkì náà kò ní yí padà. Kò ní ṣiṣẹ́ àfi tí alákóso mìíràn bá fìdí rẹ̀ múlẹ̀ kí ó tó di {date}.",
+  "@wallet_bankChangePendingHolder": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangePendingOther": "{name} béèrè láti yí àkáǹtì ìgbowó padà. Alákóso tí ó ti jẹ́ alákóso nígbà tí a béèrè rẹ̀, tí ó sì ti jẹ́ alákóso fún ọjọ́ 7 ó kéré tán, nìkan ló lè fìdí rẹ̀ múlẹ̀.",
+  "@wallet_bankChangePendingOther": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeAccount": "Àkáǹtì: {bank} tí ó parí pẹ̀lú {last4}",
+  "@wallet_bankChangeAccount": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeWhatChanges": "Ohun tí ó ń yí padà:",
+  "wallet_bankChangeChangedDestination": "Àkáǹtì báǹkì",
+  "wallet_bankChangeNameEntered": "Orúkọ tí alákóso tẹ̀: {name}",
+  "@wallet_bankChangeNameEntered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBank": "Orúkọ ní báǹkì: {name}",
+  "@wallet_bankChangeNameAtBank": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBankUnknown": "Orúkọ ní báǹkì: kò sí",
+  "wallet_bankChangeNewEmail": "Ímeèlì olùbásọ̀rọ̀ tuntun: {email}",
+  "@wallet_bankChangeNewEmail": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameMismatch": "Orúkọ ní báǹkì kò bá orúkọ tí a tẹ̀ mu. Ṣàyẹ̀wò pé àkáǹtì yìí jẹ́ ti ẹgbẹ́ kí a tó fìdí rẹ̀ múlẹ̀.",
+  "wallet_withdrawalNameMismatch": "Orúkọ ní báǹkì kò bá orúkọ tí a tẹ̀ fún àkáǹtì yìí mu. Ṣàyẹ̀wò pé ó jẹ́ ti ẹgbẹ́.",
+  "wallet_waitingForSportpadiReview": "Ó ń dúró de àyẹ̀wò SportPadi",
+  "wallet_waitingForSportpadiReviewLine": "SportPadi ń ṣàyẹ̀wò ìgbowó yìí kí ó tó lọ. {value} yóò wà ní ìpamọ́ nígbà náà.",
+  "@wallet_waitingForSportpadiReviewLine": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_notApprovedBySportpadi": "SportPadi kò fọwọ́ sí i{note}",
+  "@wallet_notApprovedBySportpadi": {
+    "placeholders": {
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_cancelledBankChanged": "A fagilé e — àkáǹtì ìgbowó yí padà",
+  "wallet_cancelledNotProcessed": "A fagilé e — a kò lè ṣe é. A kò yọ owó kankan.",
+  "wallet_approvedWaitingForSportpadi": "A ti fọwọ́ sí i — ó ń dúró de àyẹ̀wò SportPadi",
+  "wallet_payoutBeingChecked": "A ń ṣàyẹ̀wò ìgbowó sí báǹkì pẹ̀lú olùpèsè ìsanwó.",
+  "wallet_refundRequested": "A ti béèrè ìdápadà owó",
+  "wallet_refundRequestedLine": "A ti béèrè ìdápadà {amount}. Ó sábà máa ń dé láàárín ọjọ́ iṣẹ́ mẹ́wàá.",
+  "@wallet_refundRequestedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundSent": "A ti fi ìdápadà owó ránṣẹ́",
+  "wallet_refundSentLine": "A ti dá {amount} padà sí ọ̀nà ìsanwó tí a lò.",
+  "@wallet_refundSentLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundFailed": "Ìdápadà owó kùnà",
+  "wallet_refundFailedLine": "Ìdápadà {amount} kò lọ. A ti sọ fún olùṣètò, ó sì lè tún gbìyànjú.",
+  "@wallet_refundFailedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundsHeading": "Ìdápadà owó",
+  "wallet_paymentRefundedNoTicket": "A kò fún ọ ní tíkẹ́ẹ̀tì fún ìsanwó yìí — a ń dá owó náà padà sí ọ̀nà ìsanwó tí o lò.",
+  "wallet_purchaseCancelledNoTicket": "A fagilé ríra yìí, nítorí náà a kò fún ọ ní tíkẹ́ẹ̀tì. Bí a bá ti gba owó lọ́wọ́ rẹ, SportPadi yóò kàn sí ọ nípa ọ̀rọ̀ náà.",
+  "wallet_paymentConfirmedNotIssued": "A ti fìdí ìsanwó múlẹ̀. {notIssued, plural, other{Iye tíkẹ́ẹ̀tì tí a kò lè fún ọ: {notIssued}. SportPadi ń dá owó tí a san padà, tàbí yóò kàn sí ọ nípa ọ̀rọ̀ náà.}}",
+  "@wallet_paymentConfirmedNotIssued": {
+    "placeholders": {
+      "notIssued": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_waitingForSportpadiCount": "{withSportpadi, plural, other{{withSportpadi} ń dúró de àyẹ̀wò SportPadi}}",
+  "@wallet_waitingForSportpadiCount": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_withSportpadiShort": "{withSportpadi, plural, other{{withSportpadi} wà lọ́dọ̀ SportPadi}}",
+  "@wallet_withSportpadiShort": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_ofWhichWithSportpadi": "Nínú iye yẹn, {amount} ń dúró de àyẹ̀wò SportPadi.",
+  "@wallet_ofWhichWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_walletEarnings": "Owó Tó Wọlé",
+  "wallet_loadingWalletEarnings": "À ń gbé owó tó wọlé wá…",
+  "wallet_onlyGroupAdminsCanManage3Earnings": "Àwọn alábòójútó ẹgbẹ́ nìkan ló lè rí owó tó wọlé fún ẹgbẹ́",
+  "wallet_availableToWithdrawEarnings": "Owó tí a jẹ ọ́ — nínú ìsanwó jáde rẹ tó kàn",
+  "wallet_availableToWithdraw2Earnings": "OWÓ TÍ A JẸ Ọ́ — NÍNÚ ÌSANWÓ JÁDE RẸ TÓ KÀN",
+  "wallet_tipAvailableToWithdrawEarnings": "{count, plural, =0{Owó tíkẹ́ẹ̀tì tí àkókò ìdúró rẹ̀ ti parí. SportPadi máa ń fi ránṣẹ́ sí báǹkì rẹ nínú ìsanwó jáde rẹ tó kàn.} other{Owó tíkẹ́ẹ̀tì tí ìdúró ọjọ́ {count} rẹ̀ ti parí. SportPadi máa ń fi ránṣẹ́ sí báǹkì rẹ nínú ìsanwó jáde rẹ tó kàn.}}",
+  "@wallet_tipAvailableToWithdrawEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_maturingEarnings": "Ń bọ̀",
+  "wallet_maturingDHoldEarnings": "Ń bọ̀ (ìdúró ọjọ́ {maturationDays})",
+  "@wallet_maturingDHoldEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_maturingDaysEarnings": "Ń bọ̀ (ọjọ́ {maturationDays})",
+  "@wallet_maturingDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_recentRevenueMaturesOverDaysEarnings": "Owó tó wọlé láìpẹ́ yìí máa ń wà lójú ọ̀nà fún ọjọ́ {maturationDays} kí ìdápadà owó lè ní ààbò, lẹ́yìn náà a máa jẹ ọ́ ní i nínú ìsanwó jáde rẹ tó kàn.",
+  "@wallet_recentRevenueMaturesOverDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipMaturingEarnings": "{count, plural, =0{Owó tíkẹ́ẹ̀tì láìpẹ́ yìí tó ṣì wà nínú àkókò ìdúró. A máa ń dá a dúró kí ìdápadà owó lè ní ààbò, lẹ́yìn náà a máa jẹ ọ́ ní i nínú ìsanwó jáde rẹ tó kàn.} other{Owó tíkẹ́ẹ̀tì láìpẹ́ yìí tó ṣì wà nínú ìdúró ọjọ́ {count}. A máa ń dá a dúró kí ìdápadà owó lè ní ààbò, lẹ́yìn náà a máa jẹ ọ́ ní i nínú ìsanwó jáde rẹ tó kàn.}}",
+  "@wallet_tipMaturingEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_settledToBankEarnings": "A ti san án",
+  "wallet_settledToYourBankEarnings": "A ti san án sí báǹkì rẹ",
+  "wallet_tipSettledToBankEarnings": "Gbogbo ohun tí SportPadi ti san sí báǹkì rẹ.",
+  "wallet_withdrawalsEarnings": "Ìsanwó jáde",
+  "wallet_withdrawalRequestsEarnings": "Ìsanwó jáde",
+  "wallet_loadingWithdrawalsEarnings": "À ń gbé ìsanwó jáde wá…",
+  "wallet_noWithdrawalsYetEarnings": "Kò sí ìsanwó jáde kankan síbẹ̀",
+  "wallet_noWithdrawalsYet2Earnings": "Kò sí ìsanwó jáde kankan síbẹ̀.",
+  "wallet_onlyGroupAdminsCanReviewEarnings": "Àwọn alábòójútó ẹgbẹ́ nìkan ló lè rí ìsanwó jáde",
+  "wallet_requestsToPayTheWalletEarnings": "Àwọn ìsanwó jáde SportPadi sí báǹkì rẹ ń hàn níbí, pẹ̀lú ohun tí ọ̀kọ̀ọ̀kan sanwó fún.",
+  "wallet_whoRequestedWhoApprovedOrEarnings": "Ohun tí ìsanwó jáde kọ̀ọ̀kan sanwó fún, owó iṣẹ́ tí a dín kù, àti ìgbà tí ó dé báǹkì.",
+  "wallet_everyRequestWillShowUpEarnings": "Gbogbo ìsanwó jáde yóò hàn níbí pẹ̀lú ohun tí ó sanwó fún àti ìgbà tí ó dé báǹkì.",
+  "wallet_tipWithdrawalRequestsEarnings": "Àkọsílẹ̀ ìsanwó jáde. SportPadi máa ń san owó tí a jẹ́ ní gbogbo ọjọ́ ìsanwó jáde; ìsanwó jáde kọ̀ọ̀kan máa ń kọ ohun tí ó sanwó fún sílẹ̀, owó gbígbé owó tí a dín kù, àti ìgbà tí báǹkì gbà á.",
+  "wallet_tipActivityEarnings": "Gbogbo ìṣípòpadà nínú owó tó wọlé fún ọ: owó tíkẹ́ẹ̀tì, ìdápadà owó, owó iṣẹ́ àti ìsanwó jáde — ìwé ìṣirò pípé.",
+  "wallet_tipSettlementAccountEarnings": "Àkáǹtì báǹkì tí SportPadi ń san ìsanwó jáde rẹ sí. Ọ̀kan ṣoṣo ló wà fún ẹgbẹ́ kọ̀ọ̀kan; yíyí i padà máa ń tún àyẹ̀wò {provider} ṣe, ó sì máa ń dá ìsanwó jáde dúró fún wákàtí 72 ó kéré tán.",
+  "@wallet_tipSettlementAccountEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipTestModeEarnings": "A so ẹgbẹ́ yìí pọ̀ ní ìpò ìdánwò {provider} — ìsanwó àti ìsanwó jáde jẹ́ àfarawé, kò sì sí owó gidi tó ń lọ.",
+  "@wallet_tipTestModeEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_connectAPayoutEnabledBankEarnings": "Fi àlàyé báǹkì rẹ kún un kí a lè san owó fún ọ.",
+  "wallet_ticketRevenueCollectsInYourEarnings": "Owó tíkẹ́ẹ̀tì máa ń kà sí owó tó wọlé fún ọ ní iye kíkún tí o fi lélẹ̀ — àwọn olùrà máa ń san owó iṣẹ́ lórí rẹ̀, owó ìlò káàdì sì máa ń wá láti inú owó iṣẹ́ náà, kì í ṣe láti inú ohun tí o jèrè. SportPadi máa ń san án sí báǹkì rẹ ní ọjọ́ ìsanwó jáde.",
+  "wallet_ticketRevenueCollectsInYour2Earnings": "Owó tíkẹ́ẹ̀tì máa ń kà sí owó tó wọlé fún ọ ní iye kíkún tí o fi lélẹ̀ — àwọn olùrà máa ń san owó iṣẹ́ lórí rẹ̀, owó ìlò káàdì sì máa ń wá láti inú owó iṣẹ́ náà, kì í ṣe láti inú ohun tí o jèrè.{value}",
+  "@wallet_ticketRevenueCollectsInYour2Earnings": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_yourGroupsPlanHasEndedEarnings": "Ètò ẹgbẹ́ rẹ ti parí, nítorí náà ó wà lórí ètò ọ̀fẹ́, a sì ti dá ìsanwó tíkẹ́ẹ̀tì tuntun àti owó ìtanràn dúró. A ṣì ń san ohun tí o ti jèrè sí báǹkì rẹ, àwọn àkọsílẹ̀ rẹ sì wà ní àìléwu — tún ètò náà bẹ̀rẹ̀ láti máa gba owó padà.",
+  "wallet_newPaymentsAndWithdrawalsAreEarnings": "A ti dá ìsanwó tuntun àti ìsanwó jáde dúró fún ẹgbẹ́ yìí. Gbogbo ohun tí a ti san jáde wà ní báǹkì rẹ, àwọn àkọsílẹ̀ rẹ sì wà ní àìléwu. Fà á sísàlẹ̀ láti sọ ọ́ dọ̀tun — tí ó bá ṣì dúró, kàn sí ìrànlọ́wọ́.",
+  "wallet_liveSalesAndWithdrawalsAreEarnings": "Ó ń ṣiṣẹ́ — títà àti ìsanwó jáde ń lọ.",
+  "wallet_pausedRecordsStayVisibleSalesEarnings": "A dá a dúró — àwọn àkọsílẹ̀ ṣì ń hàn; títà àti ìsanwó jáde dúró.",
+  "wallet_planRenewalsAreTakenFromEarnings": "A máa ń kọ́kọ́ san ìsọdọ̀tun ètò láti inú ohun tí ẹgbẹ́ ti jèrè — ṣùgbọ́n tí kò bá tó nígbà kan, a nílò káàdì gẹ́gẹ́ bí ìrànwọ́. Láìsí rẹ̀, ìsọdọ̀tun tí kò ṣeé ṣe léraléra yóò dá ẹgbẹ́ padà sí ìpele ọ̀fẹ́.",
+  "wallet_walletDebitedEarnings": "A ti ṣètò ìsanwó jáde",
+  "wallet_earningsNextPayout": "Ìsanwó jáde tó kàn: {date} · {amount}",
+  "@wallet_earningsNextPayout": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsInReview": "Ó ń dúró de àyẹ̀wò SportPadi",
+  "wallet_earningsDelayed": "Ó ti pẹ́ — SportPadi ń ṣètò rẹ̀",
+  "wallet_earningsOnHold": "A dá a dúró: {reason}",
+  "@wallet_earningsOnHold": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsOnHoldBySportPadi": "SportPadi ti dá ìsanwó jáde ẹgbẹ́ yìí dúró.",
+  "wallet_earningsBankProblem": "A kò lè san owó sí àkáǹtì báǹkì rẹ",
+  "wallet_earningsDetailsAreRight": "Àwọn àlàyé yìí tọ̀nà",
+  "wallet_earningsCarried": "A jẹ ọ́ ní {amount} — a máa ń fi ránṣẹ́ nígbà tí ó bá tó {minimum}, tàbí lẹ́yìn ọjọ́ 30 láìsí ohun tuntun",
+  "@wallet_earningsCarried": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRefundsSinceLastPayout": "Ìdápadà owó láti ìsanwó jáde rẹ tó kẹ́yìn: {amount}",
+  "@wallet_earningsRefundsSinceLastPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRunPaused": "A ti dá ìsanwó jáde aládàáṣe dúró",
+  "wallet_earningsNextPayoutNothingDue": "Ìsanwó jáde tó kàn: {date} · kò sí owó tí a jẹ ọ́ báyìí",
+  "@wallet_earningsNextPayoutNothingDue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsAutomaticNote": "SportPadi máa ń san owó tí a jẹ ọ́ sí báǹkì rẹ ní gbogbo ọjọ́ ìsanwó jáde — kò sí ohun tí o nílò láti béèrè.",
+  "wallet_earningsInDebt": "Ìdápadà owó àti owó iṣẹ́ ti ju ohun tí o jèrè lọ, nítorí náà kò sí owó tí a jẹ ọ́ báyìí. Títà tuntun ni yóò kọ́kọ́ bo ìyàtọ̀ náà.",
+  "wallet_earningsOpenPayoutRef": "Ìsanwó jáde {reference}",
+  "@wallet_earningsOpenPayoutRef": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsBankProblemHelp": "Báǹkì dá ìsanwó jáde tó kẹ́yìn padà. Tí àkáǹtì ìsanwó jáde ìsàlẹ̀ yìí bá tọ̀nà, jẹ́rìí sí i, SportPadi yóò sì ṣàyẹ̀wò ìsanwó náà kí ó tó tún fi ránṣẹ́. Tí kò bá tọ̀nà, yí àkáǹtì náà padà.",
+  "wallet_earningsConfirmTitle": "Ṣé àlàyé àkáǹtì ìsanwó jáde tọ̀nà?",
+  "wallet_earningsConfirmBody": "Jẹ́rìí sí i nìkan tí àkáǹtì {bank} tó parí pẹ̀lú {last4} bá jẹ́ ti ẹgbẹ́, tí orúkọ tó wà ní báǹkì sì tọ̀nà. SportPadi máa ń ṣàyẹ̀wò ìsanwó náà kí ó tó tún fi ránṣẹ́.",
+  "@wallet_earningsConfirmBody": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsConfirmDone": "O ṣé — SportPadi yóò ṣàyẹ̀wò ìsanwó náà kí ó tó tún fi ránṣẹ́.",
+  "wallet_earningsConfirmNothing": "Kò sí ìṣòro báǹkì kankan láti jẹ́rìí sí — ojú-ìwé yìí ń fi bí nǹkan ṣe rí báyìí hàn.",
+  "wallet_payoutOutcomePaid": "A ti san án",
+  "wallet_payoutOutcomeSending": "À ń fi ránṣẹ́",
+  "wallet_payoutOutcomeConfirming": "À ń jẹ́rìí sí i pẹ̀lú báǹkì",
+  "wallet_payoutOutcomeFailed": "Kò ṣeé ṣe ní báǹkì",
+  "wallet_payoutOutcomePartlyFailed": "Apá kan kò ṣeé ṣe ní báǹkì",
+  "wallet_payoutOutcomeCancelled": "A fagi lé e",
+  "wallet_payoutOutcomeWaiting": "Ó ń dúró",
+  "wallet_payoutWaitFreeze": "A dá a dúró lẹ́yìn ìyípadà àkáǹtì ìsanwó jáde",
+  "wallet_payoutWaitOwnerHold": "SportPadi ti dá a dúró",
+  "wallet_payoutWaitAccount": "Ó ń dúró de àlàyé báǹkì rẹ",
+  "wallet_payoutWaitNone": "À ń ṣètò rẹ̀ fún fífi ránṣẹ́",
+  "wallet_payoutCancelBankChange": "A fagi lé e nítorí pé a yí àkáǹtì ìsanwó jáde padà. A ṣì jẹ ọ́ ní owó náà.",
+  "wallet_payoutCancelNothingDue": "A fagi lé e — kò sí owó tí a jẹ ọ́ nígbà tí ó tó àkókò láti fi ránṣẹ́.",
+  "wallet_payoutCancelBelowMinimum": "A kò fi ránṣẹ́ — owó tí a jẹ ọ́ kò tó ìsanwó jáde tó kéré jù. A ṣì jẹ ọ́ ní owó náà.",
+  "wallet_payoutCancelOwnerRejected": "SportPadi kò fọwọ́ sí i. A ti dá ìsanwó jáde dúró — ojú-ìwé Owó Tó Wọlé sọ ìdí rẹ̀.",
+  "wallet_payoutCancelPilotUndone": "A fagi lé e — SportPadi dáwọ́ sísan owó fún ẹgbẹ́ yìí fúnra rẹ̀ dúró. A ṣì jẹ ọ́ ní owó náà.",
+  "wallet_payoutAmountLine": "Iye {amount} · owó iṣẹ́ {fee} · sí báǹkì rẹ {net}",
+  "@wallet_payoutAmountLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "fee": {
+        "type": "Object"
+      },
+      "net": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountOnly": "Iye {amount} — owó iṣẹ́ àti ohun tí yóò dé báǹkì rẹ máa ń hàn lẹ́yìn tí a bá fi ránṣẹ́",
+  "@wallet_payoutAmountOnly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountNotYet": "Iye náà máa ń dájú nígbà tí a bá fi ìsanwó jáde ránṣẹ́",
+  "wallet_payoutTo": "Sí {bank} tó parí pẹ̀lú {last4}",
+  "@wallet_payoutTo": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutWhen": "{date}, {time} àkókò Lagos",
+  "@wallet_appPayoutWhen": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutPreparedAt": "A ṣètò rẹ̀ {date}, {time}",
+  "@wallet_appPayoutPreparedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutSentAt": "A fi lé báǹkì lọ́wọ́ {date}, {time}",
+  "@wallet_appPayoutSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appCouldNotLoadThisPage": "A kò lè gbé ojú-ìwé yìí wọlé.",
+  "wallet_appCouldNotLoadPayouts": "A kò lè gbé àwọn ìsanwó jáde wọlé.",
+  "wallet_payoutTransferCount": "{count, plural, =0{Kò sí gbígbé owó kankan} other{Gbígbé owó {count}}}",
+  "@wallet_payoutTransferCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_payoutStatementOpen": "Ohun tí ó sanwó fún",
+  "wallet_payoutStatementTitle": "Ìsanwó jáde {reference}",
+  "@wallet_payoutStatementTitle": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutStatementEmpty": "Kò sí ìlà kankan tí a kọ sílẹ̀ fún ìsanwó jáde yìí síbẹ̀.",
+  "wallet_payoutItemBroughtForward": "Èyí tí a gbé wá láti ẹ̀yìn",
+  "wallet_payoutItemSale": "Títà",
+  "wallet_payoutItemRefund": "Ìdápadà owó",
+  "wallet_payoutItemReturned": "Báǹkì dá a padà",
+  "wallet_payoutItemOther": "Òmíràn",
+  "wallet_payoutItemDisputeHeld": "A dá a dúró nítorí àríyànjiyàn",
+  "wallet_payoutItemTransferFee": "Owó gbígbé owó",
+  "wallet_payoutItemSetOff": "Ìyọkúrò ẹ̀tọ́",
+  "wallet_payoutItemRetention": "Owó tí a dá dúró",
+  "wallet_payoutItemTax": "Owó orí",
+  "wallet_payoutTotalAmount": "Iye ìsanwó jáde",
+  "wallet_payoutTotalFee": "Owó gbígbé owó",
+  "wallet_payoutTotalNet": "Sí báǹkì rẹ",
+  "wallet_payoutTransfersHeading": "Gbígbé owó",
+  "wallet_payoutsShowOlder": "Fi àwọn ìsanwó jáde àtijọ́ hàn",
+  "wallet_payoutCouldNotLoad": "A kò lè gbé ìsanwó jáde yìí wá. Gbìyànjú lẹ́ẹ̀kan sí i.",
+  "wallet_ticketSupportLine": "Ṣé o ní ìbéèrè nípa ìsanwó yìí, tàbí o nílò ìdápadà owó? Kàn sí SportPadi ní {email}.",
+  "@wallet_ticketSupportLine": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundButton": "Béèrè ìdápadà owó",
+  "wallet_askRefundTitle": "Béèrè ìdápadà owó lọ́wọ́ SportPadi",
+  "wallet_askRefundIntro": "SportPadi ló ta tíkẹ́ẹ̀tì yìí, nítorí náà SportPadi ló ń pinnu ìdápadà owó. Olùṣètò lè kọ́kọ́ fi àlàyé kan kún un.",
+  "wallet_askRefundClock": "SportPadi máa ń dáhùn kí ọjọ́ iṣẹ́ kẹta (Ajé sí Ẹtì) lẹ́yìn ọjọ́ tí o béèrè tó parí.",
+  "wallet_askRefundReasonLabel": "Kí ló dé tí o fi ń béèrè ìdápadà owó?",
+  "wallet_askRefundReasonTooShort": "Kọ ó kéré tán lẹ́tà 10.",
+  "wallet_askRefundPrivacy": "Olùṣètò yóò rí orúkọ rẹ àti ìdí rẹ. Má ṣe kọ àlàyé báǹkì tàbí nọ́ńbà fóònù — ìdápadà owó máa ń padà sí káàdì tàbí àkáǹtì tí o fi sanwó nígbà gbogbo.",
+  "wallet_askRefundSend": "Fi ìbéèrè ránṣẹ́",
+  "wallet_askRefundSent": "A ti fi ìbéèrè rẹ ránṣẹ́. SportPadi yóò dáhùn kí {due} tó parí.",
+  "@wallet_askRefundSent": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundHeading": "Ìbéèrè ìdápadà owó",
+  "wallet_askRefundStatusOpen": "SportPadi yóò dáhùn kí {due} tó parí.",
+  "@wallet_askRefundStatusOpen": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusOpenShort": "A béèrè ìdápadà · ìdáhùn kí {due} tó parí",
+  "@wallet_askRefundStatusOpenShort": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusRefunded": "SportPadi gbà láti dá {amount} padà.",
+  "@wallet_askRefundStatusRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusPartly": "SportPadi gbà láti dá apá kan nínú ìsanwó yìí padà: {amount}.",
+  "@wallet_askRefundStatusPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusDeclined": "SportPadi pinnu láti má dá owó ìsanwó yìí padà.",
+  "wallet_askRefundStatusWithdrawn": "O fagi lé ìbéèrè ìdápadà owó rẹ.",
+  "wallet_askRefundStatusClosed": "A ti dá owó ìsanwó yìí padà ní ọ̀nà mìíràn, nítorí náà a ti pa ìbéèrè náà dé.",
+  "wallet_askRefundDecidedShort": "A ti ṣe ìpinnu lórí ìbéèrè ìdápadà owó",
+  "wallet_askRefundMessage": "Ọ̀rọ̀ SportPadi: {message}",
+  "@wallet_askRefundMessage": {
+    "placeholders": {
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundYourReason": "Ìdí rẹ: {reason}",
+  "@wallet_askRefundYourReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundCancel": "Fagi lé ìbéèrè mi",
+  "wallet_askRefundCancelConfirm": "Ṣé o fẹ́ fagi lé ìbéèrè ìdápadà owó rẹ? SportPadi yóò dáwọ́ wíwò ó dúró.",
+  "wallet_askRefundCancelled": "A ti fagi lé ìbéèrè ìdápadà owó rẹ.",
+  "wallet_askRefundKeep": "Fi sílẹ̀",
+  "wallet_refundRequestsTitle": "Àwọn ìbéèrè ìdápadà owó",
+  "wallet_refundRequestsIntro": "Àwọn tó ra tíkẹ́ẹ̀tì rẹ lè béèrè ìdápadà owó lọ́wọ́ SportPadi. SportPadi ló ń pinnu; o lè kọ́kọ́ fi àlàyé kan sílẹ̀ fún SportPadi.",
+  "wallet_refundRequestsOpenTab": "Ó ṣí sílẹ̀",
+  "wallet_refundRequestsDecidedTab": "Èyí tí a ti pinnu (ọjọ́ 30)",
+  "wallet_refundRequestsLoading": "À ń gbé àwọn ìbéèrè ìdápadà owó wá…",
+  "wallet_refundRequestsEmptyOpen": "Kò sí ìbéèrè ìdápadà owó tó ṣí sílẹ̀.",
+  "wallet_refundRequestsEmptyDecided": "A kò pinnu ìbéèrè kankan ní ọjọ́ 30 sẹ́yìn.",
+  "wallet_refundRequestsOnlyAdmins": "Àwọn alábòójútó ẹgbẹ́ nìkan ló lè rí àwọn ìbéèrè ìdápadà owó.",
+  "wallet_refundRequestsLinkSub": "{count, plural, =0{Kò sí èyí tó ṣí sílẹ̀} other{{count} ló ṣí sílẹ̀}}",
+  "@wallet_refundRequestsLinkSub": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_refundRequestsDue": "SportPadi yóò dáhùn kí {due} tó parí",
+  "@wallet_refundRequestsDue": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_refundRequestsBuyer": "Láti ọ̀dọ̀ {name}",
+  "@wallet_refundRequestsBuyer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsRefundable": "Èyí tí a lè dá padà: {amount}",
+  "@wallet_refundRequestsRefundable": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsReason": "Ìdí: “{reason}”",
+  "@wallet_refundRequestsReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsMaskedNote": "A máa ń fi nọ́ńbà fóònù àti àdírẹ́sì ímeèlì inú ìdí pamọ́.",
+  "wallet_refundRequestsCommentLabel": "Àlàyé rẹ fún SportPadi",
+  "wallet_refundRequestsCommentHint": "SportPadi ló ń ka èyí; olùrà kò ní rí i.",
+  "wallet_refundRequestsRecommendRefund": "Dábàá ìdápadà owó",
+  "wallet_refundRequestsRecommendNoRefund": "Dábàá pé kí a má dá owó padà",
+  "wallet_refundRequestsRecommendNone": "Kò sí àbá",
+  "wallet_refundRequestsSendComment": "Fi àlàyé ránṣẹ́",
+  "wallet_refundRequestsCommentSent": "A ti fi àlàyé ránṣẹ́ sí SportPadi.",
+  "wallet_refundRequestsCommentOnFile": "Àlàyé ẹgbẹ́ rẹ: “{comment}”",
+  "@wallet_refundRequestsCommentOnFile": {
+    "placeholders": {
+      "comment": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionRefunded": "SportPadi pinnu láti dá {amount} padà.",
+  "@wallet_refundRequestsDecisionRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionPartly": "SportPadi pinnu láti dá apá kan rẹ̀ padà: {amount}.",
+  "@wallet_refundRequestsDecisionPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionDeclined": "SportPadi pinnu láti má dá owó náà padà.",
+  "wallet_refundRequestsDecisionWithdrawn": "Olùrà fagi lé ìbéèrè náà.",
+  "wallet_refundRequestsDecisionClosed": "A ti pa á dé — a ti dá owó ìsanwó náà padà ní ọ̀nà mìíràn.",
+  "wallet_refundRequestsDecidedOn": "A pinnu rẹ̀ {at}",
+  "@wallet_refundRequestsDecidedOn": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_payoutLineDate": "{at}",
+  "@wallet_payoutLineDate": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_earningsHeroDue": "Owó tí a jẹ ọ́",
+  "wallet_earningsHeroCarried": "Owó tí o ti jèrè — a máa fi ránṣẹ́ nígbà tí ó bá tó {minimum}",
+  "@wallet_earningsHeroCarried": {
+    "placeholders": {
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsHeroOnHold": "A dá a dúró",
   "game_gameCompleted": "Eré ti parí",
   "game_deleted": "A ti pa á rẹ́",
   "game_updated": "A ti ṣe àtúnṣe",
@@ -17060,9 +17732,9 @@
   "manage_rulesWhatTeamsShouldKnow": "Òfin & ohun tí àwọn ikọ̀ gbọ́dọ̀ mọ̀ (kò pọndandan)",
   "manage_formatSquadSizeKitKick": "Irú eré, iye ẹgbẹ́-òṣèré, aṣọ, àkókò ìbẹ̀rẹ̀, òfin ìdápadà owó…",
   "manage_entryFee": "Owó ìwọlé",
-  "manage_optionalEachTeamPaysThis": "Kò pọndandan. Ikọ̀ kọ̀ọ̀kan yóò san èyí sínú àpamọ́wọ́ ẹgbẹ́ rẹ nígbà tí ó bá forúkọ sílẹ̀.",
-  "manage_optionalEachInvitedTeamPays": "Kò pọndandan. Ikọ̀ kọ̀ọ̀kan tí a pè yóò san èyí sínú àpamọ́wọ́ ẹgbẹ́ rẹ nígbà tí wọ́n bá gba ìpè.",
-  "manage_optionalTheInvitedTeamPays": "Kò pọndandan. Ikọ̀ tí a pè yóò san èyí sínú àpamọ́wọ́ ẹgbẹ́ rẹ nígbà tí wọ́n bá gba ìpè.",
+  "manage_optionalEachTeamPaysThis": "Àṣàyàn. Ikọ̀ kọ̀ọ̀kan máa ń san èyí fún ẹgbẹ́ rẹ nígbà tí ó bá forúkọ sílẹ̀.",
+  "manage_optionalEachInvitedTeamPays": "Àṣàyàn. Ikọ̀ kọ̀ọ̀kan tí a pè máa ń san èyí fún ẹgbẹ́ rẹ nígbà tí wọ́n bá gbà.",
+  "manage_optionalTheInvitedTeamPays": "Àṣàyàn. Ikọ̀ tí a pè máa ń san èyí fún ẹgbẹ́ rẹ nígbà tí wọ́n bá gbà.",
   "manage_creating": "Ń ṣẹ̀dá…",
   "manage_team2": "Ikọ̀",
   "manage_player": "Òṣèré",
@@ -17107,8 +17779,8 @@
     }
   },
   "manage_fines": "Ìtanràn",
-  "manage_finesNeedTheWalletFeature": "Ìtanràn nílò ẹ̀yà àpamọ́wọ́",
-  "manage_finesAreCollectedIntoThe": "A ń gba ìtanràn sínú àpamọ́wọ́ ẹgbẹ́, nítorí náà ó wà pẹ̀lú àwọn ètò tí ó ní i.",
+  "manage_finesNeedTheWalletFeature": "Owó ìtanràn nílò ẹ̀yà ìsanwó ẹgbẹ́",
+  "manage_finesAreCollectedIntoThe": "A máa ń gba owó ìtanràn nípasẹ̀ ìsanwó ẹgbẹ́ rẹ, nítorí náà ó máa ń wá pẹ̀lú àwọn ètò tó ní in.",
   "manage_outstanding": "Gbèsè tí ó kù",
   "manage_nothingOwed": "Kò sí gbèsè",
   "manage_unpaid": "A kò tíì san án",
@@ -17126,7 +17798,7 @@
   "manage_pickAtLeastOnePerson": "Yan ó kéré tán ènìyàn kan láti fún ní ìtanràn.",
   "manage_fineName": "Orúkọ ìtanràn",
   "manage_eGMissedMatchLate": "àpẹẹrẹ Kò wá sí eré, Pípẹ́ dé",
-  "manage_amountWalletCurrency": "Iye owó (owó àpamọ́wọ́)",
+  "manage_amountWalletCurrency": "Iye (owó ẹgbẹ́)",
   "manage_whoToFine": "Ẹni tí a ó fún ní ìtanràn{value}",
   "@manage_whoToFine": {
     "placeholders": {
@@ -17156,9 +17828,9 @@
   "manage_hidden": "Ó farapamọ́",
   "manage_sold": "A ti tà",
   "manage_newTicket": "Tíkẹ́ẹ̀tì tuntun",
-  "manage_activateYourWalletToSell": "Ṣí àpamọ́wọ́ rẹ láti ta tíkẹ́ẹ̀tì",
-  "manage_ticketPricesUseYourWallets": "Iye owó tíkẹ́ẹ̀tì ń lo owó àpamọ́wọ́ rẹ, nítorí náà o nílò àpamọ́wọ́ kí o tó ṣẹ̀dá tíkẹ́ẹ̀tì.",
-  "manage_goToWallet": "Lọ sí àpamọ́wọ́",
+  "manage_activateYourWalletToSell": "Ṣètò ìsanwó láti ta tíkẹ́ẹ̀tì",
+  "manage_ticketPricesUseYourWallets": "Iye tíkẹ́ẹ̀tì ń lo owó ìsanwó jáde ẹgbẹ́ rẹ, nítorí náà a gbọ́dọ̀ ṣètò ìsanwó kí o tó ṣẹ̀dá tíkẹ́ẹ̀tì.",
+  "manage_goToWallet": "Ṣètò ìsanwó",
   "manage_noTicketsYet": "Kò tíì sí tíkẹ́ẹ̀tì",
   "manage_createAPaidTicketFor": "Ṣẹ̀dá tíkẹ́ẹ̀tì olówó fún ìṣẹ̀lẹ̀ kan, owó ẹgbẹ́, tàbí nǹkan ẹ̀ẹ̀kan bí àsè BBQ.",
   "manage_yourTickets": "Àwọn tíkẹ́ẹ̀tì rẹ",
@@ -17371,7 +18043,7 @@
   "manage_whatsThisTicketFor": "Kí ni tíkẹ́ẹ̀tì yìí wà fún?",
   "manage_flierOptional": "Ìwé ìpolówó (kò pọndandan)",
   "manage_price": "Iye owó",
-  "manage_ticketsAreSoldInYour": "A ń ta tíkẹ́ẹ̀tì ní owó àpamọ́wọ́ rẹ ({currency}).",
+  "manage_ticketsAreSoldInYour": "A ń ta tíkẹ́ẹ̀tì ní owó ẹgbẹ́ rẹ ({currency}).",
   "@manage_ticketsAreSoldInYour": {
     "placeholders": {
       "currency": {
@@ -17441,8 +18113,8 @@
   "manage_uploadAFlier": "Gbé ìwé ìpolówó sókè",
   "manage_shownToPlayers169": "Àwọn òṣèré yóò rí i · 16:9 ló dára jùlọ",
   "manage_thisPriceIsTooLow": "Iye owó yìí ti kéré jù — owó iṣẹ́ yóò gba ju ìdajì rẹ̀ lọ. Gbé iye owó sókè.",
-  "manage_yourGroupPaysTheFees": "Ẹgbẹ́ rẹ ló ń san owó iṣẹ́, nítorí náà yóò jáde láti inú ohun tí o gbà. Yí èyí padà nínú Àpamọ́wọ́.",
-  "manage_buyersPayTheFeesOn": "Àwọn olùrà ló ń san owó iṣẹ́ lé iye owó rẹ lórí. Ṣètò ẹni tí ó ń sanwó nínú Àpamọ́wọ́.",
+  "manage_yourGroupPaysTheFees": "Ẹgbẹ́ rẹ ló ń san owó iṣẹ́, nítorí náà a máa ń dín in kù nínú ohun tí o ń gbà. Yí èyí padà nínú ètò owó iṣẹ́ ẹgbẹ́.",
+  "manage_buyersPayTheFeesOn": "Àwọn olùrà ń san owó iṣẹ́ lórí iye rẹ. Yan ẹni tí yóò sanwó nínú ètò owó iṣẹ́ ẹgbẹ́.",
   "manage_buyersPay": "Àwọn olùrà yóò san",
   "manage_youReceive": "· o gbà",
   "manage_invitationCancelled": "A ti fagilé ìpè.",
@@ -17789,8 +18461,8 @@
   "league_goDown": "Sọ̀kalẹ̀",
   "league_entryFeePerTeam": "Owó ìwọlé fún ikọ̀ kọ̀ọ̀kan",
   "league_free": "Ọ̀fẹ́",
-  "league_activateYourGroupWalletTo": "Ṣí àpamọ́wọ́ ẹgbẹ́ rẹ láti gba owó ìwọlé.",
-  "league_invitedTeamsPayItTo": "Àwọn ikọ̀ tí a pè yóò san án láti gba ìpè, pẹ̀lú káàdì, sínú àpamọ́wọ́ ẹgbẹ́ rẹ. Àwọn ikọ̀ láti inú ẹgbẹ́ tìrẹ kì í sanwó. Ikọ̀ tí o bá yọ kúrò kí sáà tó bẹ̀rẹ̀ yóò gba owó rẹ̀ padà.",
+  "league_activateYourGroupWalletTo": "Ṣètò ìsanwó ẹgbẹ́ rẹ láti gba owó ìforúkọsílẹ̀.",
+  "league_invitedTeamsPayItTo": "Àwọn ikọ̀ tí a pè yóò san án láti gba ìpè, pẹ̀lú káàdì, fún ẹgbẹ́ rẹ. Àwọn ikọ̀ láti inú ẹgbẹ́ tìrẹ kì í sanwó. Ikọ̀ tí o bá mú kúrò kí sáà tó bẹ̀rẹ̀ yóò gba owó rẹ̀ padà.",
   "league_mvpPoll": "Ìbò MVP",
   "league_afterEachResultAVote": "Lẹ́yìn àbájáde kọ̀ọ̀kan, ìbò lórí MVP eré. Ó ń ṣe àfikún sí àbá rẹ — ìwọ ló ṣì ń yàn, tí o sì ń gbé e jáde.",
   "league_whoVotes": "Ta ló ń dìbò",
@@ -17817,7 +18489,7 @@
     }
   },
   "league_inThisLeague": "Nínú líígì yìí",
-  "league_entryFeePerInvitedTeam": "Owó ìwọlé {value} fún ikọ̀ kọ̀ọ̀kan tí a pè — wọn yóò san án láti gba ìpè, sínú àpamọ́wọ́ ẹgbẹ́ rẹ.",
+  "league_entryFeePerInvitedTeam": "Owó ìforúkọsílẹ̀ {value} fún ikọ̀ kọ̀ọ̀kan tí a pè — a ń san án fún ẹgbẹ́ rẹ láti gba ìpè.",
   "@league_entryFeePerInvitedTeam": {
     "placeholders": {
       "value": {
@@ -18832,9 +19504,9 @@
   "league_partner": "Alábàáṣiṣẹ́pọ̀",
   "league_buySponsorSpots": "Ra àyè onígbọ̀wọ́",
   "league_oneSpotOneSponsorOn": "Àyè kan = onígbọ̀wọ́ kan lórí sáà líígì yìí (onígbọ̀wọ́ àkọ́kọ́ tàbí alábàáṣiṣẹ́pọ̀). A ń san án fún SportPadi pẹ̀lú káàdì.",
-  "league_setUpYourGroupWallet": "Kọ́kọ́ ṣètò àpamọ́wọ́ ẹgbẹ́ rẹ — òun ló ń ṣètò owó tí o fi ń sanwó àti bí o ṣe ń sanwó.",
-  "league_setUpTheWallet": "Ṣètò àpamọ́wọ́",
-  "league_sponsorSpotsArentOnSale": "Àyè onígbọ̀wọ́ kò tíì wà fún títà ní owó àpamọ́wọ́ rẹ. Padà wò ó láìpẹ́.",
+  "league_setUpYourGroupWallet": "Kọ́kọ́ ṣètò ìsanwó ẹgbẹ́ rẹ — ó máa ń pinnu owó tí o fi ń sanwó àti bí o ṣe ń sanwó.",
+  "league_setUpTheWallet": "Ṣètò ìsanwó",
+  "league_sponsorSpotsArentOnSale": "Àwọn ààyè onígbọ̀wọ́ kò tíì wà fún títà ní owó ẹgbẹ́ rẹ. Padà wá láìpẹ́.",
   "league_thisSeasonAlreadyHasThe": "Sáà yìí ti ní iye àyè onígbọ̀wọ́ tí ó pọ̀ jùlọ tí ó lè gbà ({max}).",
   "@league_thisSeasonAlreadyHasThe": {
     "placeholders": {
@@ -18892,8 +19564,8 @@
   "league_everyPublishedFixtureAlreadyHas": "Gbogbo eré tí a ti gbé jáde ti ní tíkẹ́ẹ̀tì tẹ́lẹ̀",
   "league_matchTickets": "Tíkẹ́ẹ̀tì eré",
   "league_sellTickets": "Ta tíkẹ́ẹ̀tì",
-  "league_activateYourGroupWalletFirst": "Kọ́kọ́ ṣí àpamọ́wọ́ ẹgbẹ́ rẹ — òun ló ń ṣètò owó tí a fi ń ta tíkẹ́ẹ̀tì.",
-  "league_openWallet": "Ṣí àpamọ́wọ́",
+  "league_activateYourGroupWalletFirst": "Kọ́kọ́ ṣètò ìsanwó ẹgbẹ́ rẹ — ó máa ń pinnu owó tí a fi ń ta tíkẹ́ẹ̀tì.",
+  "league_openWallet": "Ṣètò ìsanwó",
   "league_eachFixtureGetsASpectator": "Eré kọ̀ọ̀kan yóò gba tíkẹ́ẹ̀tì òǹwòran nígbà tí a bá gbé e jáde — a ń tà á lójú-ìwé eré, a sì ń ṣàyẹ̀wò rẹ̀ ní ẹnu ọ̀nà. Àwọn òṣèré kò nílò rẹ̀ láti ṣeré.",
   "league_ticketName": "Orúkọ tíkẹ́ẹ̀tì",
   "league_price": "Iye owó ({currency})",
@@ -19267,8 +19939,8 @@
   "league_leaguesPlayingNow": "Líígì — ń lọ lọ́wọ́ báyìí",
   "league_pastLeagueSeasons": "Àwọn sáà líígì tí ó ti kọjá",
   "league_noNewPaymentYetIt": "Kò tíì sí ìsanwó tuntun — ó lè gba ìṣẹ́jú kan.",
-  "league_setUpYourGroupWallet2": "Kọ́kọ́ ṣètò àpamọ́wọ́ ẹgbẹ́ rẹ — òun ló ń ṣètò owó àti bí o ṣe ń sanwó.",
-  "league_sponsorSpotsArentOnSale2": "Àyè onígbọ̀wọ́ kò tíì wà fún títà ní owó àpamọ́wọ́ rẹ.",
+  "league_setUpYourGroupWallet2": "Kọ́kọ́ ṣètò ìsanwó ẹgbẹ́ rẹ — ó máa ń pinnu owó àti bí o ṣe ń sanwó.",
+  "league_sponsorSpotsArentOnSale2": "Àwọn ààyè onígbọ̀wọ́ kò tíì wà fún títà ní owó ẹgbẹ́ rẹ.",
   "league_showATitleSponsorPresented2": "Fi onígbọ̀wọ́ àkọ́kọ́ (“ìgbékalẹ̀ láti ọwọ́”) àti àwọn alábàáṣiṣẹ́pọ̀ hàn lórí sáà yìí — lójú-ìwé líígì, wíjẹ́ẹ̀tì wẹ́ẹ̀bùsáìtì, àwòrán tábìlì àti ìwé-àṣẹ líígì. Onígbọ̀wọ́ kọ̀ọ̀kan ń gba àyè onígbọ̀wọ́ tí a rà lọ́wọ́ SportPadi. Láti bẹ̀rẹ̀, gba Òfin Ìgbọ̀wọ́ fún ẹgbẹ́ rẹ.",
   "league_theTitleSponsorShowsAs": "Onígbọ̀wọ́ àkọ́kọ́ ń hàn gẹ́gẹ́ bí “ìgbékalẹ̀ láti ọwọ́” lójú-ìwé líígì, wíjẹ́ẹ̀tì wẹ́ẹ̀bùsáìtì, àwòrán tábìlì àti ìwé-àṣẹ líígì. Àwọn alábàáṣiṣẹ́pọ̀ ń hàn lójú-ìwé líígì.",
   "league_sportPadiHasSuspendedThisLeagues2": "SportPadi ti dá àwọn onígbọ̀wọ́ líígì yìí dúró: {suspended}. Wọn kò ní hàn títí a ó fi gbé ìdádúró náà kúrò — kàn sí support@sportpadi.com tí o bá rò pé àṣìṣe ni.",

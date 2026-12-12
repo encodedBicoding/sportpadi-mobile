@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Scrollable body for a modal bottom sheet that still closes on a pull-down.
 ///

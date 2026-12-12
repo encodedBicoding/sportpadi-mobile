@@ -1194,7 +1194,7 @@
     }
   },
   "event_eventCancelled": "Event don cancel",
-  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{{count} refund no go through — check the wallet.} other{{count} refunds no go through — check the wallet.}}",
+  "event_refundsCouldntBeProcessedCheck": "{count, plural, one{{count} refund no fit process — check the group ticket payments.} other{{count} refunds no fit process — check the group ticket payments.}}",
   "@event_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -3169,7 +3169,7 @@
   "group_manage": "Manage",
   "group_following": "You dey follow",
   "group_followGroup": "Follow group",
-  "group_unlockTheWalletToReceive": "Unlock the wallet make you dey receive payments",
+  "group_unlockTheWalletToReceive": "Open group payments to receive money",
   "group_sellTicketsCollectDuesAnd": "Sell tickets, collect dues, and collect your money straight for your bank.",
   "group_rankingsRecords": "Rankings & records",
   "group_membershipRequests": "Membership requests",
@@ -3209,7 +3209,7 @@
   "group_actionNeededVerifyYourIdentity": "You need do something — verify who you be with Stripe",
   "group_actionNeededFinishStripeSetup": "You need do something — finish Stripe setup",
   "group_stripeIsReviewingYourDetails": "Stripe dey check your details",
-  "group_collectWithdraw": "Collect & withdraw",
+  "group_collectWithdraw": "Collect & get paid",
   "group_plan": "Plan",
   "group_upgradeUnlockMore": "Upgrade & unlock more",
   "group_tickets": "Tickets",
@@ -3238,7 +3238,7 @@
     }
   },
   "group_pastEvents": "Events wey don pass",
-  "group_getPaidWithTheGroup": "Collect money with the group wallet",
+  "group_getPaidWithTheGroup": "Get paid through your group",
   "group_upgradeToAPaidPlan": "Upgrade to paid plan make you on payments for your group.",
   "group_maybeLater": "Maybe later",
   "group_proceed": "Continue",
@@ -3378,7 +3378,7 @@
   "group_confirm": "Confam",
   "group_yourFee": "Your fee",
   "group_howTheFeeWorks": "How the fee dey work",
-  "group_yourWalletComesFromA": "— your wallet come from promo code, and the fee dey follow your {name} plan, no be the code",
+  "group_yourWalletComesFromA": "— your group payments come from promo code, and the fee dey follow your {name} plan, no be the code",
   "@group_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -3481,7 +3481,7 @@
   "group_current": "current",
   "group_planSportPadiKeeps": "plan, SportPadi dey keep",
   "group_ofEachPayment": "of each payment (",
-  "group_theFeeFollowsYourPlan": "). The fee dey follow your plan, no be the promo code — every payment dey show am, and your wallet statement dey add am up every month.",
+  "group_theFeeFollowsYourPlan": "). The fee dey follow your plan, no be the promo code — every payment dey show am, and your monthly statement dey add am up.",
   "group_yourCodes": "Your codes",
   "group_noPromoCodesActivatedYet": "No promo code don activate yet.",
   "group_active": "Active",
@@ -3868,11 +3868,11 @@
   "group_rulesWhatTeamsShouldKnow": "Rules & wetin teams suppose know",
   "group_formatSquadSizeKitKick": "Format, squad size, kit, kick-off, refund policy…",
   "group_entryFee": "Entry fee",
-  "group_activateYourGroupWalletTo": "Activate your group wallet make you fit charge teams wey you invite entry fee.",
-  "group_eachTeamPaysThisInto": "Each team go pay this one enter your wallet when e register.",
+  "group_activateYourGroupWalletTo": "Set up payments for your group to charge invited teams entry fee.",
+  "group_eachTeamPaysThisInto": "Every team go pay this to your group when e register.",
   "group_eachInvitedTeamPays": "Each team wey you invite go pay",
   "group_theInvitedTeamPays": "The team wey you invite go pay",
-  "group_thisIntoYourWalletAs": "{value} this one enter your wallet as part of accepting.",
+  "group_thisIntoYourWalletAs": "{value} this one to your group as part of accepting.",
   "@group_thisIntoYourWalletAs": {
     "placeholders": {
       "value": {
@@ -3958,7 +3958,7 @@
   "group_gotACodeFromSportPadi": "You get code from SportPadi? Use am for this group.",
   "group_applying": "E dey apply…",
   "group_applyCode": "Use code",
-  "group_onThePlanSportPadiKeeps": "For the {value} plan, SportPadi dey keep {value2} of each payment ({value3}). The fee dey follow your plan, no be the promo code — every payment dey show am, and your wallet statement dey add am up every month.",
+  "group_onThePlanSportPadiKeeps": "For the {value} plan, SportPadi dey keep {value2} of every payment ({value3}). The fee dey follow your plan, no be the promo code — every payment dey show am, and your monthly statement dey add am up.",
   "@group_onThePlanSportPadiKeeps": {
     "placeholders": {
       "value": {
@@ -4644,7 +4644,7 @@
   "group_sellTicketsForEvents": "Sell tickets for events",
   "group_chargeForEntryDuesOr": "Collect money for entry, dues, or one-time things like BBQ.",
   "group_moneyLandsInYourBank": "Money go land for your bank",
-  "group_paymentsCollectInYourGroup": "Payments go gather for your group wallet and you go withdraw dem to your bank.",
+  "group_paymentsCollectInYourGroup": "Dem dey collect payments for your group and pay am enter your bank.",
   "group_qrCheckIn": "QR check-in",
   "group_everyPaidTicketGetsA": "Every ticket wey dem pay for go get QR receipt wey you go scan for gate.",
   "group_fullPaymentRecords": "Full payment records",
@@ -4753,6 +4753,7 @@
       }
     }
   },
+  "group_walletEarnings": "Earnings",
   "team_teamLogoUpdated": "Team logo don update",
   "team_couldNotUpdateLogo": "We no fit update the logo",
   "team_imageMustBeUnder5mb": "Image must dey under 5MB",
@@ -5270,7 +5271,7 @@
     }
   },
   "tournament_tournamentCancelled": "Tournament don cancel",
-  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{{count} refund no go through — check the wallet.} other{{count} refunds no go through — check the wallet.}}",
+  "tournament_refundsCouldntBeProcessedCheck": "{count, plural, one{{count} refund no fit process — check the group ticket payments.} other{{count} refunds no fit process — check the group ticket payments.}}",
   "@tournament_refundsCouldntBeProcessedCheck": {
     "placeholders": {
       "count": {
@@ -7272,7 +7273,7 @@
   "auth_whatGetsDeleted": "Wetin we go delete",
   "auth_immediatelyYourNameUsernameProfile": "Sharp sharp: your name, username, profile photo, bio, date of birth, email address, sign-in details and sessions, payment cards wey you save, group memberships and follows, event interests, push tokens and notifications. We go keep recovery copy for 30 days in case you delete am by mistake — contact support inside that time make we restore your account. After 30 days, we go destroy the copy and the delete go final — you no fit bring am back again.",
   "auth_whatIsKept": "Wetin we go keep",
-  "auth_paymentAndAttendanceRecordsTicket": "Payment and attendance records (ticket wey you buy, fines, withdrawals) na money records wey the groups wey you pay must keep; dem go remain for those groups books under “Deleted user”, with no name, username, photo or email.",
+  "auth_paymentAndAttendanceRecordsTicket": "Payment and attendance records (ticket wey you buy, fines, payouts) na money records wey the groups wey you pay must keep; dem go remain for those groups books under “Deleted user”, with no name, username, photo or email.",
   "auth_couldNotSendResetLink": "We no fit send reset link",
   "auth_aNewLinkIsOn": "New link dey come.",
   "auth_checkYourInbox": "Check your inbox",
@@ -7429,7 +7430,7 @@
   "auth_myTickets": "My tickets",
   "auth_myFines": "My fines",
   "auth_planBilling": "Plan & billing",
-  "auth_wallet": "Wallet",
+  "auth_wallet": "Group payments",
   "auth_ticketSales": "Ticket sales",
   "auth_promoCodes": "Promo codes",
   "auth_sportPadiNowLivesInThe": "SportPadi don move enter the app",
@@ -12244,7 +12245,7 @@
   "inbox_ticketsPayments": "Tickets & payments",
   "inbox_purchaseConfirmationsRefundsAndCheck": "Purchase confirmations, refunds and check-in updates.",
   "inbox_groupAdminAlerts": "Group admin alerts",
-  "inbox_withdrawalApprovalsAndNewFollowers": "Withdrawal approvals and new followers for groups wey you dey run.",
+  "inbox_withdrawalApprovalsAndNewFollowers": "Payout notices and new followers for groups wey you dey run.",
   "inbox_openSettings": "Open Settings",
   "inbox_turnOnNotifications": "On notifications",
   "inbox_notNow": "No be now",
@@ -12564,9 +12565,9 @@
   "wallet_enterAnAmount": "Put amount",
   "wallet_addAtLeastOneUser": "Add at least one user",
   "wallet_fines": "Fines",
-  "wallet_finesNeedTheWalletFeature": "Fines need the wallet feature",
+  "wallet_finesNeedTheWalletFeature": "Fines need the group payments feature",
   "wallet_upgradePlan": "Upgrade plan",
-  "wallet_finesAreCollectedIntoThe": "Fines dey enter the group wallet, so dem dey come with the plans wey get am. Upgrade the group plan make you fit give fines for your wallet currency.",
+  "wallet_finesAreCollectedIntoThe": "Dem dey collect fines through your group payments, so dem dey come with the plans wey get am. Upgrade the group plan to give fines for your group currency.",
   "wallet_onlyGroupAdminsCanManage2": "Na only group admins fit manage fines.",
   "wallet_outstanding": "Wetin dem never pay",
   "wallet_nothingOwed": "Nobody dey owe",
@@ -12577,7 +12578,7 @@
   "wallet_pardon": "Pardon",
   "wallet_fineName": "Fine name",
   "wallet_eGMissedMatchLate": "e.g. Miss match, Late coming",
-  "wallet_amountWalletCurrency": "Amount (wallet currency)",
+  "wallet_amountWalletCurrency": "Amount (group currency)",
   "wallet_whoToFine": "Who to fine",
   "wallet_remove": "Remove {displayName}",
   "@wallet_remove": {
@@ -12676,7 +12677,7 @@
   "wallet_couldNotUpdateTicket": "We no fit update ticket",
   "wallet_ticketDeleted": "Ticket don delete",
   "wallet_couldNotDeleteTicket": "We no fit delete ticket",
-  "wallet_activateYourGroupWalletFirst": "Activate your group wallet first — na im dey set the ticket currency.",
+  "wallet_activateYourGroupWalletFirst": "First set up payments for your group — e go set the ticket currency.",
   "wallet_giveTheTicketATitle": "Give the ticket title",
   "wallet_enterAPriceGreaterThan": "Put price wey pass zero",
   "wallet_pickTheTournamentThisTicket": "Pick the tournament wey this ticket dey for",
@@ -12711,7 +12712,7 @@
   "wallet_event": "Event",
   "wallet_tournament": "Tournament",
   "wallet_nextCycleOnSale": "Next cycle · e dey for sale",
-  "wallet_pausedNeedsGroupWallet": "E don pause · e need group wallet",
+  "wallet_pausedNeedsGroupWallet": "E don pause · e need group payments",
   "wallet_endedCycle": "Cycle wey don end",
   "wallet_hidden": "E dey hide",
   "wallet_tickets": "Tickets",
@@ -12719,9 +12720,9 @@
   "wallet_active": "Active",
   "wallet_sold3": "Don sell",
   "wallet_newTicket": "New ticket",
-  "wallet_activateYourWalletToSell": "Activate your wallet make you sell tickets",
-  "wallet_goToWallet": "Go wallet",
-  "wallet_ticketPricesUseYourWallets": "Ticket prices dey use your wallet settlement currency, so you need wallet before you create tickets.",
+  "wallet_activateYourWalletToSell": "Set up payments to sell tickets",
+  "wallet_goToWallet": "Set up payments",
+  "wallet_ticketPricesUseYourWallets": "Ticket prices dey use your group payout currency, so payments must set before you create tickets.",
   "wallet_noTicketsYet": "No tickets yet",
   "wallet_createAPaidTicketFor": "Create paid ticket for event, dues, or one-time thing like BBQ.",
   "wallet_createYourFirstTicket": "Create your first ticket",
@@ -12740,7 +12741,7 @@
   "wallet_uploadAFlier": "Upload flier",
   "wallet_shownToPlayers169": "Players go see am · 16:9 dey work best",
   "wallet_price": "Price",
-  "wallet_ticketsAreSoldInYour": "We dey sell tickets for your wallet currency ({walletCurrency}).",
+  "wallet_ticketsAreSoldInYour": "Dem dey sell tickets for your group currency ({walletCurrency}).",
   "@wallet_ticketsAreSoldInYour": {
     "placeholders": {
       "walletCurrency": {
@@ -13070,7 +13071,7 @@
   "wallet_theFreePlanHasNo": "Free plan no get billing — you fit change to am anytime.",
   "wallet_chooseABillingCycle": "Choose billing cycle",
   "wallet_secureCheckoutViaStripeCancel": "Secure checkout through Stripe · cancel anytime",
-  "wallet_upgradeYourPlanToEnable": "Upgrade your plan make you on the group wallet",
+  "wallet_upgradeYourPlanToEnable": "Upgrade your plan to on group payments",
   "wallet_enterABankAndAccount": "Put bank and account number first",
   "wallet_accountVerified": "Account don verify: {accountName}",
   "@wallet_accountVerified": {
@@ -13088,13 +13089,13 @@
   "wallet_selectABankAndEnter": "Select bank and put the account number",
   "wallet_enterTheOrganizersFirstAnd": "Put the organiser first name and surname",
   "wallet_accountSavedFinishingSetupWith": "Account don save — we dey finish setup with the provider…",
-  "wallet_walletActivated": "Wallet don activate! 🎉",
-  "wallet_couldNotActivateWallet": "We no fit activate wallet",
+  "wallet_walletActivated": "Payments don set! 🎉",
+  "wallet_couldNotActivateWallet": "We no fit set up payments",
   "wallet_addPayoutAccount": "Add payout account",
   "wallet_loadingCountries": "E dey load countries…",
   "wallet_noCountriesEnabledYet": "No country don on yet",
-  "wallet_noCountriesAreEnabledFor": "No country don on for wallet activation yet. Platform admin fit on countries for the owner console.",
-  "wallet_whereThisGroupsMoneyIs": "Where this group money go dey withdraw go. Bank details dey go straight to the payment provider; money wey come in go gather for your wallet and you go withdraw am here.",
+  "wallet_noCountriesAreEnabledFor": "No country don open for group payments yet. Platform admin fit open countries for the owner console.",
+  "wallet_whereThisGroupsMoneyIs": "Where dem dey pay this group money go. Bank details dey go straight to the payment provider.",
   "wallet_payoutDetails": "Payout details",
   "wallet_country": "Country",
   "wallet_selectCountry": "Select country",
@@ -13121,7 +13122,7 @@
   "wallet_stateRegion": "State/Region",
   "wallet_postalCode": "Postal code",
   "wallet_wePreFillTheseInto": "We go fill these ones for your Stripe account before, so the next steps go short. After you submit, Stripe go take over in two parts: first im form (accept terms, add your bank), then identity check — photo ID and live selfie. Payouts go on only when both don finish; your wallet page go show where you reach. Payouts dey go straight to your bank — sportpadi no dey ever hold your money.",
-  "wallet_activateWallet": "Activate wallet",
+  "wallet_activateWallet": "Set up payments",
   "wallet_createAccountContinue": "Create account & continue",
   "wallet_onlyGroupAdminsCanReview": "Na only group admins fit check withdrawals",
   "wallet_approvedProcessingThePayout": "E don approve — we dey process the payout.",
@@ -13182,7 +13183,7 @@
   "wallet_approved": "Don approve",
   "wallet_rejected": "Dem reject am",
   "wallet_by": "by",
-  "wallet_walletActivated2": "Wallet don activate 🎉",
+  "wallet_walletActivated2": "Payments don set 🎉",
   "wallet_stripeStillNeedsTakingYou": "Stripe still need {value} — we dey carry you go there…",
   "@wallet_stripeStillNeedsTakingYou": {
     "placeholders": {
@@ -13208,8 +13209,8 @@
   "wallet_addAPrimaryCard": "Add main card",
   "wallet_planRenewalsAreTakenFrom": "Plan renewals dey comot from this wallet first — but if the balance no reach, we need card to fall back on. If no card, when renewals fail many times, the group go drop to the free plan.",
   "wallet_loadingWallet": "E dey load wallet…",
-  "wallet_theWalletIsAPaid": "Wallet na paid feature",
-  "wallet_yourGroupsCurrentPlanDoesnt": "Your group current plan no get group wallet. Upgrade to Basic or Pro make you fit sell tickets and collect payments.",
+  "wallet_theWalletIsAPaid": "Group payments na paid feature",
+  "wallet_yourGroupsCurrentPlanDoesnt": "Your group current plan no get group payments. Upgrade to Basic or Pro to sell tickets and collect payments.",
   "wallet_seePlans": "See plans",
   "wallet_accountDetails": "Account details",
   "wallet_identityCheck": "Identity check",
@@ -13282,7 +13283,7 @@
   "wallet_checksAgainAutomatically": "E go check again by itself",
   "wallet_orStartOverWithDifferent": "Or start again with different details",
   "wallet_setUpPaymentCollection": "Set up payment collection",
-  "wallet_connectYourGroupsBankOnce": "Connect your group bank one time. Ticket money go gather for your wallet, wait small make refunds dey covered, and you go withdraw am to that bank — SportPadi dey take im fee for checkout (your plan rate plus card processing, e dey show for every payment).",
+  "wallet_connectYourGroupsBankOnce": "Connect your group bank one time. Ticket money dey hold small so refunds go dey covered, then e go enter that bank — SportPadi dey take im fee for checkout (your plan rate plus card processing, e dey show for every payment).",
   "wallet_connectBank": "Connect bank",
   "wallet_testModeNoRealMoney": "Test mode — no real money dey move",
   "wallet_paymentsPaused": "Payments don pause",
@@ -13691,7 +13692,7 @@
   "wallet_manageSubscription": "Manage subscription",
   "wallet_withApplePrices": "With Apple, prices",
   "wallet_prices": "Prices",
-  "wallet_areSetAndBilledBy": "{value} na Apple dey set and bill am for your App Store country currency — no be the group wallet currency. Plans go dey renew by themself until you cancel. You fit cancel anytime for your Apple subscription settings; if you cancel, the next renewal no go happen and the plan go run reach the end of the period wey you don pay for.",
+  "wallet_areSetAndBilledBy": "{value} na Apple dey set and bill am for your App Store country currency — no be the group currency. Plans go dey renew by themself until you cancel. You fit cancel anytime for your Apple subscription settings; if you cancel, the next renewal no go happen and the plan go run reach the end of the period wey you don pay for.",
   "@wallet_areSetAndBilledBy": {
     "placeholders": {
       "value": {
@@ -13942,8 +13943,8 @@
   "wallet_everythingIsSubmittedTheProvider": "Everything don submit — the provider dey check am now.",
   "wallet_theProviderDeclinedThisAccount": "The provider reject this account. Contact support.",
   "wallet_withdrawalRequestedEveryGroupAdmin2": "Withdrawal request don go — we don tell every group admin. The money go lock until dem approve or reject am.",
-  "wallet_theWalletIsntEnabledFor": "Wallet never on for this group",
-  "wallet_ticketSalesAGroupBalance": "Ticket sales, group balance and withdrawals to your bank never on for this group.",
+  "wallet_theWalletIsntEnabledFor": "Payments never on for this group",
+  "wallet_ticketSalesAGroupBalance": "Ticket sales and payouts to your bank never on for this group yet.",
   "wallet_connectBankOpensBrowser": "Connect bank (e go open browser)",
   "wallet_bankDetailsAreEnteredOn": "You go put bank details for one safe web form. Come back here when you finish.",
   "wallet_testModeNoRealMoney2": "🧪 Test mode — no real money dey move",
@@ -14349,7 +14350,7 @@
   "wallet_theGroupPaysTheFeesQ": "The group go pay the fees?",
   "wallet_feesAreAddedOnTopOfYourPrice": "We go add fees on top your price for checkout. You go receive the full price.",
   "wallet_buyersSeeAndPayExactly": "Buyers go see and pay exactly your price. Fees go comot from wetin you receive.",
-  "wallet_yourWalletComesFromA": "— your wallet come from promo code, and the fee dey follow your {name} plan, no be the code",
+  "wallet_yourWalletComesFromA": "— your group payments come from promo code, and the fee dey follow your {name} plan, no be the code",
   "@wallet_yourWalletComesFromA": {
     "placeholders": {
       "name": {
@@ -14676,6 +14677,677 @@
       }
     }
   },
+  "wallet_heldByDispute": "Dispute dey hold am",
+  "wallet_heldByDisputeTip": "One buyer don dispute payment with dem bank. This amount go dey hold until dem settle the dispute.",
+  "wallet_payoutsPausedUntil": "Payouts dey pause until {date} because dem change the payout account.",
+  "@wallet_payoutsPausedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_withdrawalWithSportpadi": "{amount} dey wait for SportPadi review.",
+  "@wallet_withdrawalWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutsAreAutomatic": "SportPadi dey make payouts for this group by itself.",
+  "wallet_bankChangePending": "{name} wan change the payout account to {bank} wey end with {last4}. E go work only if another admin confirm am before {date}.",
+  "@wallet_bankChangePending": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeConfirm": "Confirm",
+  "wallet_bankChangeReject": "Reject",
+  "wallet_bankChangePendingMine": "Your change of payout account dey wait for another admin to confirm am. Till then, payouts go still dey go to the current account.",
+  "wallet_bankChangeApplied": "The new payout account don confirm.",
+  "wallet_bankChangeWasRejected": "Dem reject the change. Payouts go still dey go to the current account.",
+  "wallet_payoutsUnavailable": "Payouts no dey available for now — SportPadi dey arrange am with the payment provider. Nothing comot.",
+  "wallet_frozenCanStillWithdraw": "This plan no get payments again, so the group no fit sell — but money wey don release fit still dey paid out.",
+  "wallet_bankChangeWarning": "If you change the payout account, any payout wey dey wait go cancel, and we go tell every admin.",
+  "wallet_bankChangeNeedsConfirm": "E don save. Another admin must confirm the change before e go work.",
+  "wallet_bankChangePendingHolder": "{name} wan change the account holder details for the payout account {bank} wey end with {last4} — the bank account no go change. E go work only if another admin confirm am before {date}.",
+  "@wallet_bankChangePendingHolder": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangePendingOther": "{name} wan change the payout account. Na only admin wey don be admin before dem ask for am, and don be admin for at least 7 days, fit confirm am.",
+  "@wallet_bankChangePendingOther": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeAccount": "Account: {bank} wey end with {last4}",
+  "@wallet_bankChangeAccount": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeWhatChanges": "Wetin go change:",
+  "wallet_bankChangeChangedDestination": "Bank account",
+  "wallet_bankChangeNameEntered": "Name wey the admin type: {name}",
+  "@wallet_bankChangeNameEntered": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBank": "Name for the bank: {name}",
+  "@wallet_bankChangeNameAtBank": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameAtBankUnknown": "Name for the bank: e no dey",
+  "wallet_bankChangeNewEmail": "New contact email: {email}",
+  "@wallet_bankChangeNewEmail": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_bankChangeNameMismatch": "The name for the bank no match the name wey dem type. Check say this account na the group own before dem confirm am.",
+  "wallet_withdrawalNameMismatch": "The name for the bank no match the name wey dem type for this account. Check say na the group own.",
+  "wallet_waitingForSportpadiReview": "E dey wait for SportPadi review",
+  "wallet_waitingForSportpadiReviewLine": "SportPadi dey check this payout before e go. {value} go dey set aside for now.",
+  "@wallet_waitingForSportpadiReviewLine": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_notApprovedBySportpadi": "SportPadi no approve am{note}",
+  "@wallet_notApprovedBySportpadi": {
+    "placeholders": {
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_cancelledBankChanged": "E don cancel — the payout account change",
+  "wallet_cancelledNotProcessed": "E don cancel — we no fit process am. Nothing comot.",
+  "wallet_approvedWaitingForSportpadi": "E don approve — e dey wait for SportPadi review",
+  "wallet_payoutBeingChecked": "Dem dey check the bank payout with the payment provider.",
+  "wallet_refundRequested": "Refund don request",
+  "wallet_refundRequestedLine": "We don request refund of {amount}. E dey usually land within 10 working days.",
+  "@wallet_refundRequestedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundSent": "Refund don send",
+  "wallet_refundSentLine": "{amount} don go back to the payment method wey you use first.",
+  "@wallet_refundSentLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundFailed": "Refund no work",
+  "wallet_refundFailedLine": "The refund of {amount} no work. We don tell the organiser and dem fit try again.",
+  "@wallet_refundFailedLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundsHeading": "Refunds",
+  "wallet_paymentRefundedNoTicket": "No ticket comot for this payment — dem dey refund am to the payment method wey you use first.",
+  "wallet_purchaseCancelledNoTicket": "Dem cancel this purchase, so no ticket comot. If dem charge you, SportPadi go reach you about am.",
+  "wallet_paymentConfirmedNotIssued": "Payment don confirm. {notIssued, plural, one{{notIssued} ticket no fit comot — SportPadi dey refund the money wey dem pay for am, or e go reach you.} other{{notIssued} tickets no fit comot — SportPadi dey refund the money wey dem pay for them, or e go reach you.}}",
+  "@wallet_paymentConfirmedNotIssued": {
+    "placeholders": {
+      "notIssued": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_waitingForSportpadiCount": "{withSportpadi, plural, one{{withSportpadi} dey wait for SportPadi review} other{{withSportpadi} dey wait for SportPadi review}}",
+  "@wallet_waitingForSportpadiCount": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_withSportpadiShort": "{withSportpadi, plural, one{{withSportpadi} dey with SportPadi} other{{withSportpadi} dey with SportPadi}}",
+  "@wallet_withSportpadiShort": {
+    "placeholders": {
+      "withSportpadi": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_ofWhichWithSportpadi": "Inside that money, {amount} dey wait for SportPadi review.",
+  "@wallet_ofWhichWithSportpadi": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_walletEarnings": "Earnings",
+  "wallet_loadingWalletEarnings": "Earnings dey load…",
+  "wallet_onlyGroupAdminsCanManage3Earnings": "Na only group admins fit see the group earnings",
+  "wallet_availableToWithdrawEarnings": "Due — e dey your next payout",
+  "wallet_availableToWithdraw2Earnings": "DUE — E DEY YOUR NEXT PAYOUT",
+  "wallet_tipAvailableToWithdrawEarnings": "{count, plural, =0{Ticket money wey don pass the hold. SportPadi go send am enter your bank for your next payout.} other{Ticket money wey don pass the {count}-day hold. SportPadi go send am enter your bank for your next payout.}}",
+  "@wallet_tipAvailableToWithdrawEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_maturingEarnings": "E dey come",
+  "wallet_maturingDHoldEarnings": "E dey come ({maturationDays}d hold)",
+  "@wallet_maturingDHoldEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_maturingDaysEarnings": "E dey come ({maturationDays} days)",
+  "@wallet_maturingDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_recentRevenueMaturesOverDaysEarnings": "New money dey come for {maturationDays} days so refunds go dey covered, then e go due for your next payout.",
+  "@wallet_recentRevenueMaturesOverDaysEarnings": {
+    "placeholders": {
+      "maturationDays": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipMaturingEarnings": "{count, plural, =0{New ticket money wey still dey inside the hold. Dem dey hold am so refunds go dey covered, then e go due for your next payout.} other{New ticket money wey still dey inside the {count}-day hold. Dem dey hold am so refunds go dey covered, then e go due for your next payout.}}",
+  "@wallet_tipMaturingEarnings": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_settledToBankEarnings": "Paid",
+  "wallet_settledToYourBankEarnings": "Dem don pay am enter your bank",
+  "wallet_tipSettledToBankEarnings": "Everything wey SportPadi don already pay enter your bank.",
+  "wallet_withdrawalsEarnings": "Payouts",
+  "wallet_withdrawalRequestsEarnings": "Payouts",
+  "wallet_loadingWithdrawalsEarnings": "Payouts dey load…",
+  "wallet_noWithdrawalsYetEarnings": "No payout yet",
+  "wallet_noWithdrawalsYet2Earnings": "No payout yet.",
+  "wallet_onlyGroupAdminsCanReviewEarnings": "Na only group admins fit see payouts",
+  "wallet_requestsToPayTheWalletEarnings": "SportPadi payouts to your bank dey show here, with wetin each one pay for.",
+  "wallet_whoRequestedWhoApprovedOrEarnings": "Wetin each payout pay for, the fee wey dem comot, and when e reach the bank.",
+  "wallet_everyRequestWillShowUpEarnings": "Every payout go show here with wetin e pay for and when e reach the bank.",
+  "wallet_tipWithdrawalRequestsEarnings": "The payout record. SportPadi dey pay wetin dey due every payout day; every payout dey record wetin e pay for, the transfer fee wey dem comot and when the bank collect am.",
+  "wallet_tipActivityEarnings": "Every movement for your earnings: ticket money wey enter, refunds, fees and payouts — the full record.",
+  "wallet_tipSettlementAccountEarnings": "The bank account wey SportPadi dey pay your payouts enter. Na only one per group; if you change am, {provider} go check am again and payouts go pause for at least 72 hours.",
+  "@wallet_tipSettlementAccountEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_tipTestModeEarnings": "This group connect for {provider} test mode — payments and payouts na just practice and no real money dey move.",
+  "@wallet_tipTestModeEarnings": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_connectAPayoutEnabledBankEarnings": "Add your bank details make dem fit pay you.",
+  "wallet_ticketRevenueCollectsInYourEarnings": "Ticket money dey count for your earnings with the full price wey you set — buyers dey pay the fees on top, and card charges dey come from those fees, never from wetin you earn. SportPadi dey pay am enter your bank on payout day.",
+  "wallet_ticketRevenueCollectsInYour2Earnings": "Ticket money dey count for your earnings with the full price wey you set — buyers dey pay the fees on top, and card charges dey come from those fees, never from wetin you earn.{value}",
+  "@wallet_ticketRevenueCollectsInYour2Earnings": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_yourGroupsPlanHasEndedEarnings": "Your group plan don end, so e dey Free plan and new ticket payments and fines dey on hold. Wetin you don already earn still dey go your bank, and your records safe — start the plan again to begin collect money again.",
+  "wallet_newPaymentsAndWithdrawalsAreEarnings": "New payments and payouts dey on hold for this group. Everything wey dem don already pay dey your bank and your records safe. Pull down to refresh — if e still dey paused, contact support.",
+  "wallet_liveSalesAndWithdrawalsAreEarnings": "E dey live — sales and payouts dey on.",
+  "wallet_pausedRecordsStayVisibleSalesEarnings": "E don pause — records still dey show; sales and payouts dey on hold.",
+  "wallet_planRenewalsAreTakenFromEarnings": "Plan renewal dey first comot from wetin the group don earn — but if e no reach one day, we need card to fall back on. If card no dey, renewal wey fail many times go drop the group to free tier.",
+  "wallet_walletDebitedEarnings": "Payout don ready",
+  "wallet_earningsNextPayout": "Next payout: {date} · {amount}",
+  "@wallet_earningsNextPayout": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsInReview": "E dey wait for SportPadi to check am",
+  "wallet_earningsDelayed": "E don delay — SportPadi dey arrange am",
+  "wallet_earningsOnHold": "E dey on hold: {reason}",
+  "@wallet_earningsOnHold": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsOnHoldBySportPadi": "SportPadi don pause payouts for this group.",
+  "wallet_earningsBankProblem": "We no fit pay your bank account",
+  "wallet_earningsDetailsAreRight": "These details correct",
+  "wallet_earningsCarried": "{amount} don due — e go comot once e reach {minimum}, or after 30 days wey nothing new happen",
+  "@wallet_earningsCarried": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRefundsSinceLastPayout": "Refunds since your last payout: {amount}",
+  "@wallet_earningsRefundsSinceLastPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsRunPaused": "Automatic payouts don pause",
+  "wallet_earningsNextPayoutNothingDue": "Next payout: {date} · nothing dey due yet",
+  "@wallet_earningsNextPayoutNothingDue": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsAutomaticNote": "SportPadi dey pay wetin dey due enter your bank every payout day — you no need request anything.",
+  "wallet_earningsInDebt": "Refunds and fees don pass wetin you earn, so nothing dey due yet. New sales go first cover the difference.",
+  "wallet_earningsOpenPayoutRef": "Payout {reference}",
+  "@wallet_earningsOpenPayoutRef": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsBankProblemHelp": "The bank return the last payout. If the payout account wey dey down here correct, talk am and SportPadi go check the payout before e send am again. If e no correct, change the account.",
+  "wallet_earningsConfirmTitle": "The payout account details correct?",
+  "wallet_earningsConfirmBody": "Only confirm if {bank} wey end with {last4} na the group account and the name for the bank correct. SportPadi dey check the payout before e send am again.",
+  "@wallet_earningsConfirmBody": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsConfirmDone": "Thank you — SportPadi go check the payout before e send am again.",
+  "wallet_earningsConfirmNothing": "No bank problem dey to confirm — this page dey show how things be now.",
+  "wallet_payoutOutcomePaid": "Paid",
+  "wallet_payoutOutcomeSending": "E dey go",
+  "wallet_payoutOutcomeConfirming": "Dem dey confirm with the bank",
+  "wallet_payoutOutcomeFailed": "E fail for the bank",
+  "wallet_payoutOutcomePartlyFailed": "Part of am fail for the bank",
+  "wallet_payoutOutcomeCancelled": "Dem cancel am",
+  "wallet_payoutOutcomeWaiting": "E dey wait",
+  "wallet_payoutWaitFreeze": "E pause after dem change the payout account",
+  "wallet_payoutWaitOwnerHold": "SportPadi put am on hold",
+  "wallet_payoutWaitAccount": "E dey wait for your bank details",
+  "wallet_payoutWaitNone": "Dem dey prepare am to send",
+  "wallet_payoutCancelBankChange": "Dem cancel am because the payout account change. The money still dey due.",
+  "wallet_payoutCancelNothingDue": "Dem cancel am — nothing dey due when time reach to send.",
+  "wallet_payoutCancelBelowMinimum": "E no comot — wetin dey due no reach the minimum payout. The money still dey due.",
+  "wallet_payoutCancelOwnerRejected": "SportPadi no approve am. Payouts dey on hold — the Earnings page go tell you why.",
+  "wallet_payoutCancelPilotUndone": "Dem cancel am — SportPadi don stop to pay this group by itself. The money still dey due.",
+  "wallet_payoutAmountLine": "Amount {amount} · fee {fee} · to your bank {net}",
+  "@wallet_payoutAmountLine": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      },
+      "fee": {
+        "type": "Object"
+      },
+      "net": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountOnly": "Amount {amount} — the fee and wetin go reach your bank go show once e comot",
+  "@wallet_payoutAmountOnly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutAmountNotYet": "Dem go know the amount when the payout comot",
+  "wallet_payoutTo": "To {bank} wey end with {last4}",
+  "@wallet_payoutTo": {
+    "placeholders": {
+      "bank": {
+        "type": "Object"
+      },
+      "last4": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutWhen": "{date}, {time} Lagos time",
+  "@wallet_appPayoutWhen": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutPreparedAt": "Dem prepare am {date}, {time}",
+  "@wallet_appPayoutPreparedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appPayoutSentAt": "Dem hand am give the bank {date}, {time}",
+  "@wallet_appPayoutSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_appCouldNotLoadThisPage": "We no fit load this page.",
+  "wallet_appCouldNotLoadPayouts": "We no fit load payouts.",
+  "wallet_payoutTransferCount": "{count, plural, =0{No transfer} one{{count} transfer} other{{count} transfers}}",
+  "@wallet_payoutTransferCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_payoutStatementOpen": "Wetin e pay for",
+  "wallet_payoutStatementTitle": "Payout {reference}",
+  "@wallet_payoutStatementTitle": {
+    "placeholders": {
+      "reference": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_payoutStatementEmpty": "No line dey for this payout yet.",
+  "wallet_payoutItemBroughtForward": "Carried from before",
+  "wallet_payoutItemSale": "Sale",
+  "wallet_payoutItemRefund": "Refund",
+  "wallet_payoutItemReturned": "Bank return am",
+  "wallet_payoutItemOther": "Other",
+  "wallet_payoutItemDisputeHeld": "Dem hold am because of dispute",
+  "wallet_payoutItemTransferFee": "Transfer fee",
+  "wallet_payoutItemSetOff": "Set off",
+  "wallet_payoutItemRetention": "Money wey dem hold",
+  "wallet_payoutItemTax": "Tax",
+  "wallet_payoutTotalAmount": "Payout amount",
+  "wallet_payoutTotalFee": "Transfer fee",
+  "wallet_payoutTotalNet": "To your bank",
+  "wallet_payoutTransfersHeading": "Transfers",
+  "wallet_payoutsShowOlder": "Show old payouts",
+  "wallet_payoutCouldNotLoad": "This payout no gree load. Try again.",
+  "wallet_ticketSupportLine": "You get question about this payment, or you need refund? Contact SportPadi for {email}.",
+  "@wallet_ticketSupportLine": {
+    "placeholders": {
+      "email": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundButton": "Ask for refund",
+  "wallet_askRefundTitle": "Ask SportPadi for refund",
+  "wallet_askRefundIntro": "Na SportPadi sell this ticket, so na SportPadi dey decide refund. The organiser fit first add comment.",
+  "wallet_askRefundClock": "SportPadi go answer before the 3rd working day (Monday to Friday) after the day wey you ask finish.",
+  "wallet_askRefundReasonLabel": "Why you dey ask for refund?",
+  "wallet_askRefundReasonTooShort": "Write at least 10 letters.",
+  "wallet_askRefundPrivacy": "The organiser go see your name and your reason. No put bank details or phone number — refund dey always go back to the card or account wey you take pay.",
+  "wallet_askRefundSend": "Send request",
+  "wallet_askRefundSent": "We don send your request. SportPadi go answer before {due} end.",
+  "@wallet_askRefundSent": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundHeading": "Refund request",
+  "wallet_askRefundStatusOpen": "SportPadi go answer before {due} end.",
+  "@wallet_askRefundStatusOpen": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusOpenShort": "Refund don ask · answer before {due} end",
+  "@wallet_askRefundStatusOpenShort": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_askRefundStatusRefunded": "SportPadi gree to refund {amount}.",
+  "@wallet_askRefundStatusRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusPartly": "SportPadi gree to refund part of this payment: {amount}.",
+  "@wallet_askRefundStatusPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundStatusDeclined": "SportPadi decide say e no go refund this payment.",
+  "wallet_askRefundStatusWithdrawn": "You don cancel your refund request.",
+  "wallet_askRefundStatusClosed": "Dem don refund this payment another way, so we close the request.",
+  "wallet_askRefundDecidedShort": "Dem don decide the refund request",
+  "wallet_askRefundMessage": "SportPadi message: {message}",
+  "@wallet_askRefundMessage": {
+    "placeholders": {
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundYourReason": "Your reason: {reason}",
+  "@wallet_askRefundYourReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_askRefundCancel": "Cancel my request",
+  "wallet_askRefundCancelConfirm": "You wan cancel your refund request? SportPadi go stop to look am.",
+  "wallet_askRefundCancelled": "We don cancel your refund request.",
+  "wallet_askRefundKeep": "Leave am",
+  "wallet_refundRequestsTitle": "Refund requests",
+  "wallet_refundRequestsIntro": "People wey buy your tickets fit ask SportPadi for refund. Na SportPadi dey decide; you fit first add comment for SportPadi.",
+  "wallet_refundRequestsOpenTab": "Open",
+  "wallet_refundRequestsDecidedTab": "Decided (30 days)",
+  "wallet_refundRequestsLoading": "Refund requests dey load…",
+  "wallet_refundRequestsEmptyOpen": "No open refund request.",
+  "wallet_refundRequestsEmptyDecided": "No request wey dem decide for the last 30 days.",
+  "wallet_refundRequestsOnlyAdmins": "Na only group admins fit see refund requests.",
+  "wallet_refundRequestsLinkSub": "{count, plural, =0{None dey open} one{{count} dey open} other{{count} dey open}}",
+  "@wallet_refundRequestsLinkSub": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "wallet_refundRequestsDue": "SportPadi go answer before {due} end",
+  "@wallet_refundRequestsDue": {
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_refundRequestsBuyer": "From {name}",
+  "@wallet_refundRequestsBuyer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsRefundable": "Wetin dem fit refund: {amount}",
+  "@wallet_refundRequestsRefundable": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsReason": "Reason: “{reason}”",
+  "@wallet_refundRequestsReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsMaskedNote": "We dey hide phone numbers and email address wey dey inside reason.",
+  "wallet_refundRequestsCommentLabel": "Your comment for SportPadi",
+  "wallet_refundRequestsCommentHint": "SportPadi dey read this; the buyer no dey see am.",
+  "wallet_refundRequestsRecommendRefund": "Talk say make dem refund",
+  "wallet_refundRequestsRecommendNoRefund": "Talk say make dem no refund",
+  "wallet_refundRequestsRecommendNone": "No recommendation",
+  "wallet_refundRequestsSendComment": "Send comment",
+  "wallet_refundRequestsCommentSent": "We don send the comment to SportPadi.",
+  "wallet_refundRequestsCommentOnFile": "Your group comment: “{comment}”",
+  "@wallet_refundRequestsCommentOnFile": {
+    "placeholders": {
+      "comment": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionRefunded": "SportPadi don decide to refund {amount}.",
+  "@wallet_refundRequestsDecisionRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionPartly": "SportPadi don decide to refund part of am: {amount}.",
+  "@wallet_refundRequestsDecisionPartly": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_refundRequestsDecisionDeclined": "SportPadi decide say e no go refund am.",
+  "wallet_refundRequestsDecisionWithdrawn": "The buyer cancel the request.",
+  "wallet_refundRequestsDecisionClosed": "E don close — dem refund the payment another way.",
+  "wallet_refundRequestsDecidedOn": "Dem decide am {at}",
+  "@wallet_refundRequestsDecidedOn": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_payoutLineDate": "{at}",
+  "@wallet_payoutLineDate": {
+    "placeholders": {
+      "at": {
+        "type": "String"
+      }
+    }
+  },
+  "wallet_earningsHeroDue": "Due",
+  "wallet_earningsHeroCarried": "E don earn — e go comot once e reach {minimum}",
+  "@wallet_earningsHeroCarried": {
+    "placeholders": {
+      "minimum": {
+        "type": "Object"
+      }
+    }
+  },
+  "wallet_earningsHeroOnHold": "E dey on hold",
   "game_gameCompleted": "Game don finish",
   "game_deleted": "E don delete",
   "game_updated": "E don update",
@@ -17060,9 +17732,9 @@
   "manage_rulesWhatTeamsShouldKnow": "Rules & wetin teams suppose know (if you want)",
   "manage_formatSquadSizeKitKick": "Format, squad size, kit, kick-off, refund policy…",
   "manage_entryFee": "Entry fee",
-  "manage_optionalEachTeamPaysThis": "If you like. Each team go pay this enter your group wallet when e register.",
-  "manage_optionalEachInvitedTeamPays": "If you like. Each team wey you invite go pay this enter your group wallet when dem accept.",
-  "manage_optionalTheInvitedTeamPays": "If you like. The team wey you invite go pay this enter your group wallet when dem accept.",
+  "manage_optionalEachTeamPaysThis": "Optional. Every team go pay this to your group when e register.",
+  "manage_optionalEachInvitedTeamPays": "Optional. Every invited team go pay this to your group when dem accept.",
+  "manage_optionalTheInvitedTeamPays": "Optional. The invited team go pay this to your group when dem accept.",
   "manage_creating": "E dey create…",
   "manage_team2": "Team",
   "manage_player": "Player",
@@ -17107,8 +17779,8 @@
     }
   },
   "manage_fines": "Fines",
-  "manage_finesNeedTheWalletFeature": "Fines need the wallet feature",
-  "manage_finesAreCollectedIntoThe": "Na group wallet fines dey enter, so dem dey come with the plans wey include am.",
+  "manage_finesNeedTheWalletFeature": "Fines need the group payments feature",
+  "manage_finesAreCollectedIntoThe": "Dem dey collect fines through your group payments, so dem dey come with the plans wey get am.",
   "manage_outstanding": "Wetin dem never pay",
   "manage_nothingOwed": "Nobody owe anything",
   "manage_unpaid": "Never pay",
@@ -17126,7 +17798,7 @@
   "manage_pickAtLeastOnePerson": "Pick at least one person to fine.",
   "manage_fineName": "Fine name",
   "manage_eGMissedMatchLate": "e.g. Missed match, Late coming",
-  "manage_amountWalletCurrency": "Amount (wallet currency)",
+  "manage_amountWalletCurrency": "Amount (group currency)",
   "manage_whoToFine": "Who to fine{value}",
   "@manage_whoToFine": {
     "placeholders": {
@@ -17156,9 +17828,9 @@
   "manage_hidden": "E dey hide",
   "manage_sold": "Don sell",
   "manage_newTicket": "New ticket",
-  "manage_activateYourWalletToSell": "Activate your wallet make you sell tickets",
-  "manage_ticketPricesUseYourWallets": "Ticket prices dey use your wallet settlement currency, so you need wallet before you create tickets.",
-  "manage_goToWallet": "Go to wallet",
+  "manage_activateYourWalletToSell": "Set up payments to sell tickets",
+  "manage_ticketPricesUseYourWallets": "Ticket prices dey use your group payout currency, so payments must set before you create tickets.",
+  "manage_goToWallet": "Set up payments",
   "manage_noTicketsYet": "No tickets yet",
   "manage_createAPaidTicketFor": "Create paid ticket for event, dues, or one-off thing like BBQ.",
   "manage_yourTickets": "Your tickets",
@@ -17371,7 +18043,7 @@
   "manage_whatsThisTicketFor": "Wetin this ticket be for?",
   "manage_flierOptional": "Flier (if you like)",
   "manage_price": "Price",
-  "manage_ticketsAreSoldInYour": "We dey sell tickets for your wallet currency ({currency}).",
+  "manage_ticketsAreSoldInYour": "Dem dey sell tickets for your group currency ({currency}).",
   "@manage_ticketsAreSoldInYour": {
     "placeholders": {
       "currency": {
@@ -17441,8 +18113,8 @@
   "manage_uploadAFlier": "Upload flier",
   "manage_shownToPlayers169": "Players go see am · 16:9 dey work best",
   "manage_thisPriceIsTooLow": "This price too low — the fees go take pass half of am. Increase the price.",
-  "manage_yourGroupPaysTheFees": "Na your group dey pay the fees, so dem go comot from wetin you receive. Change am for Wallet.",
-  "manage_buyersPayTheFeesOn": "Buyers dey pay the fees on top your price. Set who go pay for Wallet.",
+  "manage_yourGroupPaysTheFees": "Your group dey pay the fees, so dem dey comot from wetin you receive. Change am for the group fee setting.",
+  "manage_buyersPayTheFeesOn": "Buyers dey pay the fees on top your price. Choose who go pay for the group fee setting.",
   "manage_buyersPay": "Buyers go pay",
   "manage_youReceive": "· you go receive",
   "manage_invitationCancelled": "Invitation don cancel.",
@@ -17789,8 +18461,8 @@
   "league_goDown": "Go down",
   "league_entryFeePerTeam": "Entry fee for each team",
   "league_free": "Free",
-  "league_activateYourGroupWalletTo": "Activate your group wallet make you fit charge entry fee.",
-  "league_invitedTeamsPayItTo": "Teams wey you invite go pay am with card to accept, e go enter your group wallet. Teams from your own group no go pay. Team wey you remove before the season start go get the fee back.",
+  "league_activateYourGroupWalletTo": "Set up payments for your group to charge entry fee.",
+  "league_invitedTeamsPayItTo": "Teams wey you invite go pay am with card to accept, e go come your group. Teams from your own group no go pay. Team wey you remove before the season start go get the fee back.",
   "league_mvpPoll": "MVP poll",
   "league_afterEachResultAVote": "After each result, people go vote for the match MVP. E go help your recommendation — na still you go pick and publish.",
   "league_whoVotes": "Who go vote",
@@ -17817,7 +18489,7 @@
     }
   },
   "league_inThisLeague": "For this league",
-  "league_entryFeePerInvitedTeam": "Entry fee {value} for each team wey you invite — dem go pay am to accept, e go enter your group wallet.",
+  "league_entryFeePerInvitedTeam": "Entry fee {value} for every invited team — dem go pay am to your group to accept.",
   "@league_entryFeePerInvitedTeam": {
     "placeholders": {
       "value": {
@@ -18832,9 +19504,9 @@
   "league_partner": "Partner",
   "league_buySponsorSpots": "Buy sponsor spots",
   "league_oneSpotOneSponsorOn": "One spot = one sponsor for this league season (title sponsor or partner). You go pay SportPadi with card.",
-  "league_setUpYourGroupWallet": "Set up your group wallet first — e dey set the currency wey you go pay with and how you go pay.",
-  "league_setUpTheWallet": "Set up the wallet",
-  "league_sponsorSpotsArentOnSale": "Sponsor spots never dey sale for your wallet currency. Check back soon.",
+  "league_setUpYourGroupWallet": "First set up payments for your group — e go set the currency wey you go take pay and how you go pay.",
+  "league_setUpTheWallet": "Set up payments",
+  "league_sponsorSpotsArentOnSale": "Sponsor spots never dey for sale for your group currency yet. Check back soon.",
   "league_thisSeasonAlreadyHasThe": "This season don get the most sponsor spots wey e fit take ({max}).",
   "@league_thisSeasonAlreadyHasThe": {
     "placeholders": {
@@ -18892,8 +19564,8 @@
   "league_everyPublishedFixtureAlreadyHas": "Every published fixture don already get ticket",
   "league_matchTickets": "Match tickets",
   "league_sellTickets": "Sell tickets",
-  "league_activateYourGroupWalletFirst": "Activate your group wallet first — e dey set the currency wey we go take sell tickets.",
-  "league_openWallet": "Open wallet",
+  "league_activateYourGroupWalletFirst": "First set up payments for your group — e go set the currency wey dem go take sell tickets.",
+  "league_openWallet": "Set up payments",
   "league_eachFixtureGetsASpectator": "Each fixture go get spectator ticket when dem publish am — we go sell am for the match page, and dem go scan am for gate. Players no need am to play.",
   "league_ticketName": "Ticket name",
   "league_price": "Price ({currency})",
@@ -19267,8 +19939,8 @@
   "league_leaguesPlayingNow": "Leagues — wey dey play now",
   "league_pastLeagueSeasons": "League seasons wey don pass",
   "league_noNewPaymentYetIt": "No new payment yet — e fit take one minute.",
-  "league_setUpYourGroupWallet2": "Set up your group wallet first — e dey set the currency and how you go pay.",
-  "league_sponsorSpotsArentOnSale2": "Sponsor spots never dey sale for your wallet currency.",
+  "league_setUpYourGroupWallet2": "First set up payments for your group — e go set the currency and how you go pay.",
+  "league_sponsorSpotsArentOnSale2": "Sponsor spots never dey for sale for your group currency yet.",
   "league_showATitleSponsorPresented2": "Show title sponsor (“presented by”) and partners for this season — for the league page, website widget, table image and league passes. Each sponsor dey take one sponsor spot wey you buy from SportPadi. To start, accept the Sponsorship Terms for your group.",
   "league_theTitleSponsorShowsAs": "The title sponsor dey show as “presented by” for the league page, website widget, table image and league passes. Partners dey show for the league page.",
   "league_sportPadiHasSuspendedThisLeagues2": "SportPadi don suspend this league sponsors: {suspended}. Dem no go show until the suspension comot — contact support@sportpadi.com if you think say na mistake.",
